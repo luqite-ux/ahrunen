@@ -222,7 +222,7 @@ export default function MvrProcess3D({ capacity, metallurgy, step, forceStatic =
       roughness: 0.35,
     })
     accentMaterialRef.current = accentMat
-    const claddingMat = new THREE.MeshStandardMaterial({ color: '#cbd5e1', metalness: 0.22, roughness: 0.62 })
+    const claddingMat = new THREE.MeshStandardMaterial({ color: '#94a3b8', metalness: 0.35, roughness: 0.48 })
     const greenMat = new THREE.MeshStandardMaterial({ color: '#007a3d', metalness: 0.2, roughness: 0.5 })
     const darkMat = new THREE.MeshStandardMaterial({ color: '#334155', metalness: 0.3, roughness: 0.6 })
     const pipeMat = new THREE.MeshStandardMaterial({ color: '#cfd6dc', metalness: 0.2, roughness: 0.3, transparent: true, opacity: 0.38 })
@@ -479,14 +479,18 @@ export default function MvrProcess3D({ capacity, metallurgy, step, forceStatic =
       scene.add(plant)
       currentWidth = (right - (left - 2.2)) * scale + 2
       resize()
+      renderer.render(scene, camera)
     }
 
     const resize = () => {
       const w = mount.clientWidth || 1
       const h = mount.clientHeight || 1
-      renderer.setSize(w, h, false)
-      renderer.domElement.style.width = '100%'
-      renderer.domElement.style.height = '100%'
+      const dpr = renderer.getPixelRatio()
+      if (renderer.domElement.width !== Math.round(w * dpr) || renderer.domElement.height !== Math.round(h * dpr)) {
+        renderer.setSize(w, h, false)
+        renderer.domElement.style.width = '100%'
+        renderer.domElement.style.height = '100%'
+      }
       const aspect = w / h
       const viewW = Math.max(currentWidth * 1.05, 12)
       const viewH = viewW / aspect
