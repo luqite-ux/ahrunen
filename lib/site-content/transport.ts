@@ -46,8 +46,7 @@ export async function loadSiteSnapshot(config: AdapterConfig, locale: string, pr
         body: JSON.stringify({ domain: config.domain, session: previewSession, locale }),
       })
     : await fetcher(`${endpoint(config)}?locale=${encodeURIComponent(locale)}`, {
-        cache: 'force-cache',
-        next: { revalidate: 60 },
+        cache: 'no-store',
         redirect: 'error',
       })
   if (!previewSession && response.status === 404) return null
