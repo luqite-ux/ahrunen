@@ -1,15 +1,23 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
-import { SECTORS } from '@/lib/catalog-data'
+import { getSiteBundle, publicOriginFromHost } from '@/lib/cms'
 
-export const metadata: Metadata = {
-  title: 'Applications',
-  description:
-    'Industrial wastewater treatment, salt separation, solvent recovery and ZLD application sectors served by Runen Environment.',
+export const dynamic = 'force-dynamic'
+
+export async function generateMetadata(): Promise<Metadata> {
+  const origin = publicOriginFromHost()
+  return {
+    title: 'Applications',
+    description:
+      'Industrial wastewater treatment, salt separation, solvent recovery and ZLD application sectors served by Runen Environment.',
+    alternates: { canonical: `${origin}/applications` },
+  }
 }
 
-export default function ApplicationsPage() {
+export default async function ApplicationsPage() {
+  const bundle = await getSiteBundle('en')
+
   return (
     <div className="mx-auto w-full max-w-7xl bg-white px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
       <p className="tabular text-xs font-medium uppercase tracking-[0.2em] text-fluid">Applications</p>
@@ -21,7 +29,7 @@ export default function ApplicationsPage() {
       </p>
 
       <ul className="mt-12 grid gap-px border border-[#e5e5e5] bg-[#e5e5e5] md:grid-cols-2">
-        {SECTORS.map((s, idx) => (
+        {bundle.sectors.map((s, idx) => (
           <li key={s.id} className="flex flex-col justify-between bg-white p-6 sm:p-8">
             <div>
               <p className="tabular text-xs font-semibold text-fluid">Sector {String(idx + 1).padStart(2, '0')}</p>

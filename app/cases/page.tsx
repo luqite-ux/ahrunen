@@ -2,15 +2,23 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
-import { CASE_STUDIES, CLIENTS } from '@/lib/catalog-data'
+import { getSiteBundle, publicOriginFromHost } from '@/lib/cms'
 
-export const metadata: Metadata = {
-  title: 'Engineering Cases',
-  description:
-    'Engineering case studies, overseas FAT acceptances, and cooperative industrial client installations by Runen Environment.',
+export const dynamic = 'force-dynamic'
+
+export async function generateMetadata(): Promise<Metadata> {
+  const origin = publicOriginFromHost()
+  return {
+    title: 'Engineering Cases',
+    description:
+      'Engineering case studies, overseas FAT acceptances, and cooperative industrial client installations by Runen Environment.',
+    alternates: { canonical: `${origin}/cases` },
+  }
 }
 
-export default function CasesPage() {
+export default async function CasesPage() {
+  const bundle = await getSiteBundle('en')
+
   return (
     <div className="mx-auto w-full max-w-7xl bg-white px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
       <p className="tabular text-xs font-medium uppercase tracking-[0.2em] text-fluid">Cases</p>
@@ -22,7 +30,7 @@ export default function CasesPage() {
       </p>
 
       <ul className="mt-12 grid gap-px border border-[#e5e5e5] bg-[#e5e5e5] md:grid-cols-2 lg:grid-cols-3">
-        {CASE_STUDIES.map((cs) => (
+        {bundle.cases.map((cs) => (
           <li key={cs.id} className="flex flex-col bg-white">
             <div className="relative aspect-[4/3] w-full bg-white">
               <Image src={cs.img} alt={cs.alt} fill sizes="(min-width:1024px) 33vw, 50vw" className="object-cover" />
@@ -42,7 +50,7 @@ export default function CasesPage() {
           Cooperative clients &amp; reference deployments
         </h2>
         <ul className="mt-8 grid grid-cols-2 gap-px border border-[#e5e5e5] bg-[#e5e5e5] sm:grid-cols-3 lg:grid-cols-5">
-          {CLIENTS.map((c) => (
+          {bundle.clients.map((c) => (
             <li key={c} className="flex min-h-16 items-center justify-center bg-white px-4 text-center text-sm font-semibold text-ink">
               {c}
             </li>
@@ -53,8 +61,8 @@ export default function CasesPage() {
       <section className="mt-20 grid items-center gap-10 border-t border-[#e5e5e5] pt-16 lg:grid-cols-2" aria-labelledby="russia-h">
         <div className="relative aspect-[4/3] w-full border border-[#e5e5e5] bg-white">
           <Image
-            src="/images/cases/case-russia-fat-vessels.jpg"
-            alt="Fabricated titanium evaporator vessels inspected prior to Russia shipment"
+            src={bundle.russiaFatVesselsImage || '/images/cases/case-russia-fat-vessels.jpg'}
+            alt="Fabricated titanium evaporator vessels inspected prior to export delivery"
             fill
             sizes="(min-width:1024px) 50vw, 100vw"
             className="object-cover"

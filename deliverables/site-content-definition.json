@@ -1,0 +1,568 @@
+{
+  "version": 1,
+  "fontFamilies": [
+    {
+      "key": "site-sans",
+      "label": "Plus Jakarta Sans (Default UI)"
+    },
+    {
+      "key": "site-mono",
+      "label": "JetBrains Mono (Technical Data)"
+    }
+  ],
+  "pages": [
+    {
+      "key": "home",
+      "path": "/",
+      "label": "Homepage",
+      "modules": [
+        {
+          "key": "navigation",
+          "type": "navigation",
+          "label": "Top Navigation Links",
+          "canHide": false,
+          "canReorder": false,
+          "fields": [
+            {
+              "key": "items",
+              "type": "repeat",
+              "label": "Header Menu Links",
+              "maxItems": 12,
+              "fields": [
+                {
+                  "key": "label",
+                  "type": "text",
+                  "label": "Link Label",
+                  "localized": true,
+                  "required": true,
+                  "maxLength": 40,
+                  "typography": {
+                    "fontFamilies": [
+                      "site-sans"
+                    ],
+                    "fontWeights": [
+                      400,
+                      500,
+                      600,
+                      700
+                    ],
+                    "fontSize": {
+                      "min": 12,
+                      "max": 20
+                    },
+                    "defaults": {
+                      "fontFamily": "site-sans",
+                      "fontWeight": 500,
+                      "fontSizeDesktop": 14,
+                      "fontSizeMobile": 16
+                    }
+                  }
+                },
+                {
+                  "key": "href",
+                  "type": "link",
+                  "label": "Destination Path",
+                  "required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "hero",
+          "type": "hero",
+          "label": "Hero 3-Banner Carousel",
+          "canHide": false,
+          "canReorder": false,
+          "fields": [
+            {
+              "key": "slides",
+              "type": "repeat",
+              "label": "Banner Slides",
+              "maxItems": 6,
+              "fields": [
+                {
+                  "key": "title",
+                  "type": "text",
+                  "label": "Banner Headline",
+                  "localized": true,
+                  "required": true,
+                  "maxLength": 140,
+                  "typography": {
+                    "fontFamilies": [
+                      "site-sans"
+                    ],
+                    "fontWeights": [
+                      600,
+                      700
+                    ],
+                    "fontSize": {
+                      "min": 24,
+                      "max": 60
+                    },
+                    "defaults": {
+                      "fontFamily": "site-sans",
+                      "fontWeight": 700,
+                      "fontSizeDesktop": 44,
+                      "fontSizeMobile": 30
+                    }
+                  }
+                },
+                {
+                  "key": "cta_label",
+                  "type": "text",
+                  "label": "CTA Label",
+                  "localized": true,
+                  "required": true,
+                  "maxLength": 60
+                },
+                {
+                  "key": "cta_href",
+                  "type": "link",
+                  "label": "CTA Link",
+                  "required": true
+                },
+                {
+                  "key": "side",
+                  "type": "text",
+                  "label": "Copy Alignment Side",
+                  "required": true,
+                  "maxLength": 10
+                },
+                {
+                  "key": "desktop_image",
+                  "type": "image",
+                  "label": "Desktop Banner Image",
+                  "required": true
+                },
+                {
+                  "key": "mobile_image",
+                  "type": "image",
+                  "label": "Mobile Banner Image",
+                  "required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "simulator_intro",
+          "type": "simulator_intro",
+          "label": "3D Process Simulator Introduction",
+          "canHide": false,
+          "canReorder": false,
+          "fields": [
+            {
+              "key": "eyebrow",
+              "type": "text",
+              "label": "Section Eyebrow",
+              "localized": true,
+              "required": true,
+              "maxLength": 80,
+              "typography": {
+                "fontFamilies": [
+                  "site-mono",
+                  "site-sans"
+                ],
+                "fontWeights": [
+                  500,
+                  600
+                ],
+                "fontSize": {
+                  "min": 11,
+                  "max": 18
+                },
+                "defaults": {
+                  "fontFamily": "site-mono",
+                  "fontWeight": 500,
+                  "fontSizeDesktop": 12,
+                  "fontSizeMobile": 12
+                }
+              }
+            },
+            {
+              "key": "title",
+              "type": "text",
+              "label": "Section Main Heading",
+              "localized": true,
+              "required": true,
+              "maxLength": 160,
+              "typography": {
+                "fontFamilies": [
+                  "site-sans"
+                ],
+                "fontWeights": [
+                  600,
+                  700
+                ],
+                "fontSize": {
+                  "min": 24,
+                  "max": 48
+                },
+                "defaults": {
+                  "fontFamily": "site-sans",
+                  "fontWeight": 700,
+                  "fontSizeDesktop": 36,
+                  "fontSizeMobile": 30
+                }
+              }
+            },
+            {
+              "key": "lead",
+              "type": "textarea",
+              "label": "Section Subtitle Lead",
+              "localized": true,
+              "required": true,
+              "maxLength": 400,
+              "typography": {
+                "fontFamilies": [
+                  "site-sans"
+                ],
+                "fontWeights": [
+                  400,
+                  500
+                ],
+                "fontSize": {
+                  "min": 14,
+                  "max": 22
+                },
+                "defaults": {
+                  "fontFamily": "site-sans",
+                  "fontWeight": 400,
+                  "fontSizeDesktop": 16,
+                  "fontSizeMobile": 16
+                }
+              }
+            }
+          ]
+        },
+        {
+          "key": "featured_products",
+          "type": "featured_products",
+          "label": "Featured Equipment Platforms",
+          "canHide": false,
+          "canReorder": false,
+          "fields": [
+            {
+              "key": "primary_product",
+              "type": "product",
+              "label": "Flagship Product",
+              "required": true
+            },
+            {
+              "key": "secondary_product",
+              "type": "product",
+              "label": "Twin-Tower Featured Product",
+              "required": true
+            }
+          ]
+        },
+        {
+          "key": "about_intro",
+          "type": "about_intro",
+          "label": "Homepage About & Manufacturing Intro",
+          "canHide": false,
+          "canReorder": false,
+          "fields": [
+            {
+              "key": "title",
+              "type": "text",
+              "label": "Company Headline",
+              "localized": true,
+              "required": true,
+              "maxLength": 140
+            },
+            {
+              "key": "lead",
+              "type": "textarea",
+              "label": "Body Overview Copy",
+              "localized": true,
+              "required": true,
+              "maxLength": 600,
+              "typography": {
+                "fontFamilies": [
+                  "site-sans"
+                ],
+                "fontWeights": [
+                  400,
+                  500
+                ],
+                "fontSize": {
+                  "min": 14,
+                  "max": 20
+                },
+                "defaults": {
+                  "fontFamily": "site-sans",
+                  "fontWeight": 400,
+                  "fontSizeDesktop": 16,
+                  "fontSizeMobile": 16
+                }
+              }
+            },
+            {
+              "key": "facility_image",
+              "type": "image",
+              "label": "Facility Image",
+              "required": true
+            },
+            {
+              "key": "workshop_image",
+              "type": "image",
+              "label": "Workshop Image",
+              "required": true
+            }
+          ]
+        },
+        {
+          "key": "seo",
+          "type": "seo",
+          "label": "Homepage SEO",
+          "canHide": false,
+          "canReorder": false,
+          "fields": [
+            {
+              "key": "title",
+              "type": "text",
+              "label": "Meta Title",
+              "localized": true,
+              "required": true,
+              "maxLength": 120
+            },
+            {
+              "key": "description",
+              "type": "textarea",
+              "label": "Meta Description",
+              "localized": true,
+              "required": true,
+              "maxLength": 320
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "about",
+      "path": "/about",
+      "label": "About Page",
+      "modules": [
+        {
+          "key": "seo",
+          "type": "seo",
+          "label": "About Page SEO",
+          "canHide": false,
+          "canReorder": false,
+          "fields": [
+            {
+              "key": "title",
+              "type": "text",
+              "label": "Meta Title",
+              "localized": true,
+              "required": true,
+              "maxLength": 120
+            },
+            {
+              "key": "description",
+              "type": "textarea",
+              "label": "Meta Description",
+              "localized": true,
+              "required": true,
+              "maxLength": 320
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "products",
+      "path": "/products",
+      "label": "Products Catalog",
+      "modules": [
+        {
+          "key": "seo",
+          "type": "seo",
+          "label": "Products Page SEO",
+          "canHide": false,
+          "canReorder": false,
+          "fields": [
+            {
+              "key": "title",
+              "type": "text",
+              "label": "Meta Title",
+              "localized": true,
+              "required": true,
+              "maxLength": 120
+            },
+            {
+              "key": "description",
+              "type": "textarea",
+              "label": "Meta Description",
+              "localized": true,
+              "required": true,
+              "maxLength": 320
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cases",
+      "path": "/cases",
+      "label": "Engineering Cases",
+      "modules": [
+        {
+          "key": "seo",
+          "type": "seo",
+          "label": "Cases Page SEO",
+          "canHide": false,
+          "canReorder": false,
+          "fields": [
+            {
+              "key": "title",
+              "type": "text",
+              "label": "Meta Title",
+              "localized": true,
+              "required": true,
+              "maxLength": 120
+            },
+            {
+              "key": "description",
+              "type": "textarea",
+              "label": "Meta Description",
+              "localized": true,
+              "required": true,
+              "maxLength": 320
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "applications",
+      "path": "/applications",
+      "label": "Applications Page",
+      "modules": [
+        {
+          "key": "seo",
+          "type": "seo",
+          "label": "Applications Page SEO",
+          "canHide": false,
+          "canReorder": false,
+          "fields": [
+            {
+              "key": "title",
+              "type": "text",
+              "label": "Meta Title",
+              "localized": true,
+              "required": true,
+              "maxLength": 120
+            },
+            {
+              "key": "description",
+              "type": "textarea",
+              "label": "Meta Description",
+              "localized": true,
+              "required": true,
+              "maxLength": 320
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "quality",
+      "path": "/quality",
+      "label": "Quality & Certificates",
+      "modules": [
+        {
+          "key": "seo",
+          "type": "seo",
+          "label": "Quality Page SEO",
+          "canHide": false,
+          "canReorder": false,
+          "fields": [
+            {
+              "key": "title",
+              "type": "text",
+              "label": "Meta Title",
+              "localized": true,
+              "required": true,
+              "maxLength": 120
+            },
+            {
+              "key": "description",
+              "type": "textarea",
+              "label": "Meta Description",
+              "localized": true,
+              "required": true,
+              "maxLength": 320
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "news",
+      "path": "/news",
+      "label": "News Page",
+      "modules": [
+        {
+          "key": "seo",
+          "type": "seo",
+          "label": "News Page SEO",
+          "canHide": false,
+          "canReorder": false,
+          "fields": [
+            {
+              "key": "title",
+              "type": "text",
+              "label": "Meta Title",
+              "localized": true,
+              "required": true,
+              "maxLength": 120
+            },
+            {
+              "key": "description",
+              "type": "textarea",
+              "label": "Meta Description",
+              "localized": true,
+              "required": true,
+              "maxLength": 320
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "contact",
+      "path": "/contact",
+      "label": "Contact Page",
+      "modules": [
+        {
+          "key": "seo",
+          "type": "seo",
+          "label": "Contact Page SEO",
+          "canHide": false,
+          "canReorder": false,
+          "fields": [
+            {
+              "key": "title",
+              "type": "text",
+              "label": "Meta Title",
+              "localized": true,
+              "required": true,
+              "maxLength": 120
+            },
+            {
+              "key": "description",
+              "type": "textarea",
+              "label": "Meta Description",
+              "localized": true,
+              "required": true,
+              "maxLength": 320
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

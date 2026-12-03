@@ -1,0 +1,18 @@
+{
+  "domain": "ahrunen.vercel.app",
+  "adapterVersion": "1",
+  "capabilities": [
+    "preview",
+    "product_seo",
+    "article_order",
+    "redirects"
+  ],
+  "modules": [
+    "home.navigation",
+    "home.hero",
+    "home.simulator_intro",
+    "home.featured_products",
+    "home.about_intro",
+    "home.seo"
+  ]
+}

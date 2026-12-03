@@ -1,0 +1,336 @@
+{
+  "pages": {
+    "home": {
+      "order": [
+        "navigation",
+        "hero",
+        "simulator_intro",
+        "featured_products",
+        "about_intro",
+        "seo"
+      ],
+      "modules": {
+        "navigation": {
+          "hidden": false,
+          "values": {
+            "items": [
+              {
+                "id": "nav-home",
+                "label": {
+                  "en": "Home"
+                },
+                "href": "/"
+              },
+              {
+                "id": "nav-products",
+                "label": {
+                  "en": "Products"
+                },
+                "href": "/products"
+              },
+              {
+                "id": "nav-cases",
+                "label": {
+                  "en": "Cases"
+                },
+                "href": "/cases"
+              },
+              {
+                "id": "nav-apps",
+                "label": {
+                  "en": "Applications"
+                },
+                "href": "/applications"
+              },
+              {
+                "id": "nav-quality",
+                "label": {
+                  "en": "Quality"
+                },
+                "href": "/quality"
+              },
+              {
+                "id": "nav-about",
+                "label": {
+                  "en": "About"
+                },
+                "href": "/about"
+              },
+              {
+                "id": "nav-news",
+                "label": {
+                  "en": "News"
+                },
+                "href": "/news"
+              },
+              {
+                "id": "nav-contact",
+                "label": {
+                  "en": "Contact"
+                },
+                "href": "/contact"
+              }
+            ]
+          }
+        },
+        "hero": {
+          "hidden": false,
+          "values": {
+            "slides": [
+              {
+                "id": "banner-1",
+                "title": {
+                  "en": "Industrial Evaporator & ZLD Systems Manufacturer"
+                },
+                "cta_label": {
+                  "en": "Explore Evaporator Systems"
+                },
+                "cta_href": "/products",
+                "side": "left",
+                "desktop_image": {
+                  "assetId": "14717766-8f7f-4d09-bc4c-b7e23b3b01a0",
+                  "alt": {
+                    "en": "Modern Runen Environment industrial manufacturing building"
+                  }
+                },
+                "mobile_image": {
+                  "assetId": "14717766-8f7f-4d09-bc4c-b7e23b3b01a0",
+                  "alt": {
+                    "en": "Modern Runen Environment industrial manufacturing building"
+                  }
+                }
+              },
+              {
+                "id": "banner-2",
+                "title": {
+                  "en": "Titanium, Duplex 2205 & 316L Custom Fabrication"
+                },
+                "cta_label": {
+                  "en": "Launch 3D Configurator"
+                },
+                "cta_href": "#interactive-3d-simulator",
+                "side": "right",
+                "desktop_image": {
+                  "assetId": "5232d307-ff1d-43e9-ac92-e935d5048115",
+                  "alt": {
+                    "en": "Stainless steel evaporation tank and welder inside fabrication bay"
+                  }
+                },
+                "mobile_image": {
+                  "assetId": "5232d307-ff1d-43e9-ac92-e935d5048115",
+                  "alt": {
+                    "en": "Stainless steel evaporation tank and welder inside fabrication bay"
+                  }
+                }
+              },
+              {
+                "id": "banner-3",
+                "title": {
+                  "en": "Proven High-Salt Wastewater & Salt Recovery Plants"
+                },
+                "cta_label": {
+                  "en": "View Engineering Cases"
+                },
+                "cta_href": "/cases",
+                "side": "left",
+                "desktop_image": {
+                  "assetId": "b3b44d06-6e6d-48cc-affb-f3531b53302c",
+                  "alt": {
+                    "en": "Multi-effect stainless steel evaporator and crystallizer towers"
+                  }
+                },
+                "mobile_image": {
+                  "assetId": "b3b44d06-6e6d-48cc-affb-f3531b53302c",
+                  "alt": {
+                    "en": "Multi-effect stainless steel evaporator and crystallizer towers"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "simulator_intro": {
+          "hidden": false,
+          "values": {
+            "eyebrow": {
+              "en": "Interactive process simulator"
+            },
+            "title": {
+              "en": "MVR & multi-effect evaporation-crystallization, configured live"
+            },
+            "lead": {
+              "en": "Choose a target evaporation capacity and wetted metallurgy. The plant model, recommended series and corrosion readout update instantly."
+            }
+          }
+        },
+        "featured_products": {
+          "hidden": false,
+          "values": {
+            "primary_product": "3e45e856-26f5-455a-bd77-fb5a05a31f28",
+            "secondary_product": "ab89afd3-9eee-42b0-a9b8-3d9b2466f9b9"
+          }
+        },
+        "about_intro": {
+          "hidden": false,
+          "values": {
+            "title": {
+              "en": "Anhui Runen Environmental Technology Co., Ltd."
+            },
+            "lead": {
+              "en": "Established in 2018 (USCC 91340100MA2RWGTP2B), Runen Environment engineers MVR, multi-effect, TVR and extraction equipment backed by technical collaborations with regional institutes."
+            },
+            "facility_image": {
+              "assetId": "5504d9de-1794-4a6a-9a63-d196e52b3be2",
+              "alt": {
+                "en": "Runen Environment Lu'an industrial facility"
+              }
+            },
+            "workshop_image": {
+              "assetId": "90869521-a0f3-4e82-a796-343b81227574",
+              "alt": {
+                "en": "Technicians rolling and welding evaporator shells in workshop"
+              }
+            }
+          }
+        },
+        "seo": {
+          "hidden": false,
+          "values": {
+            "title": {
+              "en": "Runen Environment (ANRE) | Industrial Evaporator & ZLD Systems Manufacturer"
+            },
+            "description": {
+              "en": "Anhui Runen Environmental Technology Co., Ltd. designs and fabricates MVR, multi-effect and TVR evaporators, crystallizers and concentration systems in titanium, duplex 2205 and 316L."
+            }
+          }
+        }
+      }
+    },
+    "about": {
+      "order": [
+        "seo"
+      ],
+      "modules": {
+        "seo": {
+          "hidden": false,
+          "values": {
+            "title": {
+              "en": "About | Runen Environment (ANRE)"
+            },
+            "description": {
+              "en": "Company profile of Anhui Runen Environmental Technology Co., Ltd., Lu'an workshop, CNC line capacity, and R&D partner institutes."
+            }
+          }
+        }
+      }
+    },
+    "products": {
+      "order": [
+        "seo"
+      ],
+      "modules": {
+        "seo": {
+          "hidden": false,
+          "values": {
+            "title": {
+              "en": "Products | Runen Environment (ANRE)"
+            },
+            "description": {
+              "en": "MVR, Multi-Effect, TVR and extraction/concentration evaporators spanning 50 to 30,000 kg/h."
+            }
+          }
+        }
+      }
+    },
+    "cases": {
+      "order": [
+        "seo"
+      ],
+      "modules": {
+        "seo": {
+          "hidden": false,
+          "values": {
+            "title": {
+              "en": "Engineering Cases | Runen Environment (ANRE)"
+            },
+            "description": {
+              "en": "Reference industrial ZLD installations and Russia export witnessed FAT deliveries."
+            }
+          }
+        }
+      }
+    },
+    "applications": {
+      "order": [
+        "seo"
+      ],
+      "modules": {
+        "seo": {
+          "hidden": false,
+          "values": {
+            "title": {
+              "en": "Applications | Runen Environment (ANRE)"
+            },
+            "description": {
+              "en": "Eight industrial wastewater and salt recovery sectors engineered by Runen Environment."
+            }
+          }
+        }
+      }
+    },
+    "quality": {
+      "order": [
+        "seo"
+      ],
+      "modules": {
+        "seo": {
+          "hidden": false,
+          "values": {
+            "title": {
+              "en": "Quality & Certificates | Runen Environment (ANRE)"
+            },
+            "description": {
+              "en": "15 official credentials including ISO 9001:2015, High-Tech Enterprise, 5 CNIPA utility patents, and 5 software copyrights."
+            }
+          }
+        }
+      }
+    },
+    "news": {
+      "order": [
+        "seo"
+      ],
+      "modules": {
+        "seo": {
+          "hidden": false,
+          "values": {
+            "title": {
+              "en": "News | Runen Environment (ANRE)"
+            },
+            "description": {
+              "en": "Company news and engineering releases from Runen Environment."
+            }
+          }
+        }
+      }
+    },
+    "contact": {
+      "order": [
+        "seo"
+      ],
+      "modules": {
+        "seo": {
+          "hidden": false,
+          "values": {
+            "title": {
+              "en": "Contact | Runen Environment (ANRE)"
+            },
+            "description": {
+              "en": "Request a process proposal for industrial evaporation or high-salt crystallization skids."
+            }
+          }
+        }
+      }
+    }
+  }
+}
