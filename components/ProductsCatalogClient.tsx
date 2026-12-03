@@ -32,14 +32,23 @@ function Pill({ active, onClick, children }: { active: boolean; onClick: () => v
   )
 }
 
+const CAT_ALIASES: Record<string, string> = {
+  'mvr-evaporators': 'mvr',
+  'multi-effect-evaporators': 'multi',
+  'tvr-evaporators': 'tvr',
+  'extraction-concentration': 'extraction',
+}
+
 function Catalog({ categories, products }: { categories: CategoryItem[]; products: ProductItem[] }) {
   const params = useSearchParams()
   const catOptions = [{ id: 'all', slug: 'all', label: 'All Products' }, ...categories]
-  const initial = params.get('category') ?? 'all'
-  const [category, setCategory] = useState<string>(catOptions.some((c) => c.slug === initial) ? initial : 'all')
+  const resolveCat = (raw: string | null) => {
+    const mapped = CAT_ALIASES[raw ?? ''] ?? (raw ?? 'all')
+    return catOptions.some((c) => c.slug === mapped) ? mapped : 'all'
+  }
+  const [category, setCategory] = useState<string>(() => resolveCat(params.get('category')))
   useEffect(() => {
-    const nextCat = params.get('category') ?? 'all'
-    setCategory(categories.some((c) => c.slug === nextCat) ? nextCat : 'all')
+    setCategory(resolveCat(params.get('category')))
   }, [params, categories])
   const [band, setBand] = useState('all')
   const [alloy, setAlloy] = useState<string>('Any')

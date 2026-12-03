@@ -572,7 +572,7 @@ export default function HomePageClient({
       <Hero slides={bundle.slides} legalName={bundle.legalName} heroStyles={bundle.heroStyles} />
       <Simulator capacity={capacity} setCapacity={setCapacity} metal={metal} setMetal={setMetal} intro={bundle.simulatorIntro} />
 
-      <section id="categories" className="border-t border-[#e5e5e5] bg-white py-16 sm:py-20" aria-labelledby="categories-h">
+      <section id="categories" data-section-id="category-taxonomy" className="border-t border-[#e5e5e5] bg-white py-16 sm:py-20" aria-labelledby="categories-h">
         <div className={wrap}>
           <Reveal>
             <div id="categories-h">
@@ -600,7 +600,7 @@ export default function HomePageClient({
         </div>
       </section>
 
-      <section id="products-preview" className="border-t border-[#e5e5e5] bg-white py-20 sm:py-24" aria-labelledby="products-h">
+      <section id="products-preview" data-section-id="featured-products-matrix" className="border-t border-[#e5e5e5] bg-white py-20 sm:py-24" aria-labelledby="products-h">
         <div className={wrap}>
           <Reveal>
             <div className="flex flex-wrap items-end justify-between gap-4">
@@ -639,7 +639,7 @@ export default function HomePageClient({
         </div>
       </section>
 
-      <section id="applications-preview" className="border-t border-[#e5e5e5] bg-white py-20 sm:py-24" aria-labelledby="sectors-h">
+      <section id="applications-preview" data-section-id="industry-applications" className="border-t border-[#e5e5e5] bg-white py-20 sm:py-24" aria-labelledby="sectors-h">
         <div className={wrap}>
           <Reveal>
             <div id="sectors-h">
@@ -663,7 +663,7 @@ export default function HomePageClient({
         </div>
       </section>
 
-      <section id="cases-preview" className="border-t border-[#e5e5e5] bg-white py-20 sm:py-24" aria-labelledby="clients-h">
+      <section id="cases-preview" data-section-id="cases-showcase" className="border-t border-[#e5e5e5] bg-white py-20 sm:py-24" aria-labelledby="clients-h">
         <div className={wrap}>
           <Reveal>
             <div className="flex flex-wrap items-end justify-between gap-4">
@@ -704,7 +704,7 @@ export default function HomePageClient({
         </div>
       </section>
 
-      <section id="manufacturing" className="border-t border-[#e5e5e5] bg-white py-20 sm:py-24" aria-labelledby="capability-h">
+      <section id="manufacturing" data-section-id="factory-capability" className="border-t border-[#e5e5e5] bg-white py-20 sm:py-24" aria-labelledby="capability-h">
         <div className={`${wrap} grid items-center gap-12 lg:grid-cols-2`}>
           <Reveal>
             <div id="capability-h">
@@ -749,7 +749,7 @@ export default function HomePageClient({
         </div>
       </section>
 
-      <section id="certificates-preview" className="border-t border-[#e5e5e5] bg-white py-20 sm:py-24" aria-labelledby="certs-h">
+      <section id="certificates-preview" data-section-id="certifications-wall" className="border-t border-[#e5e5e5] bg-white py-20 sm:py-24" aria-labelledby="certs-h">
         <div className={wrap}>
           <Reveal>
             <div className="flex flex-wrap items-end justify-between gap-4">
