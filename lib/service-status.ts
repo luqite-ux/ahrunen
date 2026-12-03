@@ -1,5 +1,22 @@
 export const SERVICE_GUARD_VERSION = 1
 
+export function isServiceGuardExcludedPath(pathname: string): boolean {
+  return (
+    pathname === '/admin' ||
+    pathname.startsWith('/admin/') ||
+    pathname.startsWith('/api/') ||
+    pathname.startsWith('/_next/') ||
+    pathname.startsWith('/images/') ||
+    pathname === '/favicon.ico' ||
+    pathname === '/icon.png' ||
+    pathname === '/apple-icon.png' ||
+    pathname === '/robots.txt' ||
+    pathname === '/sitemap.xml' ||
+    pathname === '/service-expired' ||
+    /\.(?:png|jpg|jpeg|webp|svg|ico|css|js|map|txt|xml|woff2?)$/i.test(pathname)
+  )
+}
+
 export async function isWebsiteServiceAvailable(): Promise<boolean> {
   const tenantId = process.env.NEXT_PUBLIC_TENANT_ID?.trim()
   const adminUrl = (process.env.NEXT_PUBLIC_ADMIN_URL?.trim() || 'https://admin.globle-trade.com').replace(/\/+$/, '')

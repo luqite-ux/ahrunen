@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 
 export const metadata: Metadata = {
   title: 'Service Notice',
@@ -13,6 +14,12 @@ export default function ServiceExpiredPage() {
       <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
         Website hosting service is currently suspended or under administrative maintenance. Please contact your site administrator.
       </p>
+      <Link
+        href="/admin/login"
+        className="mt-6 inline-flex items-center border border-[#d4d4d4] bg-white px-4 py-2 text-xs font-semibold uppercase tracking-[0.14em] text-ink hover:border-brand hover:text-brand"
+      >
+        Administrator Login
+      </Link>
     </div>
   )
 }
