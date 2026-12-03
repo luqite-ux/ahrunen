@@ -83,6 +83,31 @@ export default async function AboutPage() {
           </ul>
         </section>
       </div>
+
+      {bundle.workshopGallery.length > 0 && (
+        <section aria-label="Production base and fabrication team gallery" className="mt-16 border-t border-[#e5e5e5] pt-12">
+          <p className="tabular text-xs font-medium uppercase tracking-[0.2em] text-fluid">Lu&apos;an Manufacturing Base</p>
+          <h2 className="mt-2 text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+            Production bays, heavy vessel assembly &amp; engineering team
+          </h2>
+          <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {bundle.workshopGallery.map((photo) => (
+              <li key={photo.src} className="flex h-full flex-col border border-[#e5e5e5] bg-white">
+                <div className="relative aspect-[4/3] w-full overflow-hidden border-b border-[#e5e5e5] bg-white">
+                  <Image
+                    src={photo.src}
+                    alt={photo.alt}
+                    fill
+                    sizes="(min-width:1024px) 32vw, (min-width:640px) 48vw, 100vw"
+                    className="object-cover"
+                  />
+                </div>
+                <p className="p-4 text-xs leading-relaxed text-muted-foreground">{photo.caption}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
     </div>
   )
 }

@@ -85,6 +85,7 @@ export interface SiteBundle {
   workshopImage: string
   exportFlatbedImage: string
   russiaFatVesselsImage: string
+  workshopGallery: { src: string; alt: string; caption: string }[]
   cases: CaseStudyItem[]
   certificates: CertItem[]
   clients: string[]
@@ -209,6 +210,9 @@ export const getSiteBundle = cache(async (locale = 'en'): Promise<SiteBundle> =>
       (workshopImgObj?.assetId ? mediaById.get(workshopImgObj.assetId)?.url : undefined) || String(r2Gallery.workshop || ''),
     exportFlatbedImage: String(r2Gallery.export_flatbed || ''),
     russiaFatVesselsImage: String(r2Gallery.russia_fat_vessels || ''),
+    workshopGallery: Array.isArray(r2Gallery.workshop_gallery)
+      ? (r2Gallery.workshop_gallery as { src: string; alt: string; caption: string }[])
+      : [],
     cases: Array.isArray(ex.cases) ? (ex.cases as CaseStudyItem[]) : [],
     certificates: Array.isArray(ex.certificates) ? (ex.certificates as CertItem[]) : [],
     clients: Array.isArray(ex.clients) ? (ex.clients as string[]) : [],
