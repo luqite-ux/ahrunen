@@ -1,0 +1,64 @@
+{
+  "context": {
+    "projectId": "project-b5fe3596-a9cd-4fb1-a5b8-24bc1601adaa",
+    "runId": "run-4146cda5-ad95-4fba-94a7-2b2e7f91dca6",
+    "purpose": "build"
+  },
+  "scope": "current-run-only",
+  "otherRunIds": [],
+  "checkedAt": "2026-12-02T23:55:33.682Z",
+  "complete": false,
+  "issues": [
+    "ADOPTION_UNRECORDED",
+    "DELIVERY_UNRECORDED"
+  ],
+  "pending": 0,
+  "failedQueryCount": 0,
+  "queries": [
+    {
+      "receiptPath": "D:\\Cursor\\Grand\\dulizhan\\ahrunen\\deliverables\\case-query-query-43546ef7-d046-47e7-bd88-9394109261e7.json",
+      "requestId": "query-43546ef7-d046-47e7-bd88-9394109261e7",
+      "request": {
+        "match": "fuzzy",
+        "sort": "relevance",
+        "limit": "10",
+        "query": "cooling"
+      },
+      "status": 200,
+      "traceStatus": "recorded",
+      "decision": "selected",
+      "decisionSent": true,
+      "caseSlugs": [
+        "evapco-industrial-cooling",
+        "spx-cooling-tech",
+        "ensotek-industrial-cooling-towers"
+      ],
+      "reason": "Adopted industrial thermal/evaporation B2B engineering architecture, process-application taxonomy, and duty-based RFQ conventions from Anli Library cooling/evaporative equipment cases while building custom light-theme Three.js MVR simulation for Anhui Runen.",
+      "externalReferences": [
+        "https://condorchem.com/en/vacuum-evaporators/",
+        "https://www.h2o-de.com/en",
+        "https://www.saltworkstech.com/",
+        "https://www.aquatech.com/"
+      ]
+    },
+    {
+      "receiptPath": "D:\\Cursor\\Grand\\dulizhan\\ahrunen\\deliverables\\case-query-query-87ab0cb7-532b-4c65-adf7-9d7bd3010ae0.json",
+      "requestId": "query-87ab0cb7-532b-4c65-adf7-9d7bd3010ae0",
+      "request": {
+        "match": "fuzzy",
+        "sort": "relevance",
+        "limit": "10",
+        "query": "evaporator industrial cooling ZLD equipment"
+      },
+      "status": 200,
+      "traceStatus": "recorded",
+      "decision": "missing",
+      "decisionSent": false,
+      "caseSlugs": [],
+      "reason": "",
+      "externalReferences": []
+    }
+  ],
+  "deliveries": [],
+  "note": "Current run only; other runs are not certified. Adoption is agent-reported, not Owner acceptance or proven design improvement."
+}

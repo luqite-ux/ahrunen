@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-03T07:50:00.000Z",
+  "source": "live headless Playwright Chromium verification",
+  "browserShot": "deliverables/blueprint-evidence/peer-h2o-vacudest-desktop.png",
+  "browserShotSha256": "b9ca5b7cd287082704cbc7bea898d5fa73a422c584f721de6b0233f2b953d00f",
+  "id": "h2o-vacudest",
+  "name": "H2O GmbH (VACUDEST)",
+  "country": "Germany",
+  "home": "https://www.h2o-de.com/en",
+  "products": "https://www.h2o-de.com/en/consulting-and-engineering/vacudest-wastewater-evaporator-with-energy-recycling",
+  "homeSections": [
+    "zld-positioning-hero",
+    "sector-solutions",
+    "engineering-process",
+    "case-studies",
+    "quality-credentials",
+    "rfq"
+  ],
+  "navigation": [
+    "Solutions",
+    "Consulting & Engineering",
+    "Service",
+    "Innovations",
+    "About Us",
+    "Case Studies"
+  ],
+  "productTaxonomy": [
+    "Energy Recycling MVR Evaporators",
+    "Surface Technology Solutions",
+    "Chemicals & Pharma Solutions"
+  ],
+  "observations": [
+    "Homepage leads with Zero Liquid Discharge positioning and structured navigation by downstream industry.",
+    "Mega menu exposes multi-industry applications (electroplating, automotive, electronics, chemical, pharma).",
+    "Engineering workflow balances technical consulting steps alongside equipment pages."
+  ],
+  "adopt": [
+    "Multi-industry application matrix",
+    "Consulting-to-FAT engineering process timeline",
+    "High-contrast modular hierarchy"
+  ],
+  "reject": [
+    "Cookie overlay, VACUDEST brand claims, German factory history and non-Runen certifications."
+  ]
+}

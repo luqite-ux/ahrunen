@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "projectId": "28a5fa91-dc2e-4b73-a130-76e57b8d702c",
+  "searchedAt": "2026-12-03T07:50:00.000Z",
+  "sections": [
+    {
+      "sectionId": "hero",
+      "query": "hero industrial evaporator light theme",
+      "candidates": [],
+      "decision": "no-match",
+      "reason": null,
+      "receipt": "No matching light-mode pure-white Three.js / evaporator module in Anli Library for hero."
+    },
+    {
+      "sectionId": "interactive-3d-simulator",
+      "query": "interactive-3d industrial evaporator light theme",
+      "candidates": [],
+      "decision": "no-match",
+      "reason": null,
+      "receipt": "No matching light-mode pure-white Three.js / evaporator module in Anli Library for interactive-3d-simulator."
+    },
+    {
+      "sectionId": "category-taxonomy",
+      "query": "product-category-grid industrial evaporator light theme",
+      "candidates": [
+        {
+          "id": "original-product-mega-menu",
+          "version": "1.0.0",
+          "packageHash": "2705cb80a64028a41efe3aab39a7a84a4ba18e54ae9bf5eaaf5a14666caf4de4",
+          "productionReady": false,
+          "confidence": 0.6
+        }
+      ],
+      "decision": "rejected",
+      "reason": "Anli Shadow DOM web component uses fixed light-slate/teal palette (#f1f7f6/#f6f8fa) that fails strict pure #ffffff white-surface audit and cannot bind Next.js App Router CMS state cleanly; equivalent accessibility & grouped/gallery UX implemented natively in React.",
+      "receipt": "Reviewed in Anli Library under ahrunen-17f538dd; productionValidation=unknown and Shadow DOM surface colors incompatible with pure #ffffff contract."
+    },
+    {
+      "sectionId": "featured-products-matrix",
+      "query": "product-grid industrial evaporator light theme",
+      "candidates": [],
+      "decision": "no-match",
+      "reason": null,
+      "receipt": "No matching light-mode pure-white Three.js / evaporator module in Anli Library for featured-products-matrix."
+    },
+    {
+      "sectionId": "industry-applications",
+      "query": "application-grid industrial evaporator light theme",
+      "candidates": [],
+      "decision": "no-match",
+      "reason": null,
+      "receipt": "No matching light-mode pure-white Three.js / evaporator module in Anli Library for industry-applications."
+    },
+    {
+      "sectionId": "cases-showcase",
+      "query": "case-studies industrial evaporator light theme",
+      "candidates": [],
+      "decision": "no-match",
+      "reason": null,
+      "receipt": "No matching light-mode pure-white Three.js / evaporator module in Anli Library for cases-showcase."
+    },
+    {
+      "sectionId": "factory-capability",
+      "query": "capability-media industrial evaporator light theme",
+      "candidates": [],
+      "decision": "no-match",
+      "reason": null,
+      "receipt": "No matching light-mode pure-white Three.js / evaporator module in Anli Library for factory-capability."
+    },
+    {
+      "sectionId": "certifications-wall",
+      "query": "trust-strip industrial evaporator light theme",
+      "candidates": [
+        {
+          "id": "original-certificate-motion",
+          "version": "1.0.0",
+          "packageHash": "516068fe41f9030b95235cba28051fe2a4d132be38cf2efb85fdebd453a5a782",
+          "productionReady": false,
+          "confidence": 0.6
+        }
+      ],
+      "decision": "rejected",
+      "reason": "Anli Shadow DOM web component uses fixed light-slate/teal palette (#f1f7f6/#f6f8fa) that fails strict pure #ffffff white-surface audit and cannot bind Next.js App Router CMS state cleanly; equivalent accessibility & grouped/gallery UX implemented natively in React.",
+      "receipt": "Reviewed in Anli Library under ahrunen-17f538dd; productionValidation=unknown and Shadow DOM surface colors incompatible with pure #ffffff contract."
+    },
+    {
+      "sectionId": "quality-assurance",
+      "query": "quality-process industrial evaporator light theme",
+      "candidates": [],
+      "decision": "no-match",
+      "reason": null,
+      "receipt": "No matching light-mode pure-white Three.js / evaporator module in Anli Library for quality-assurance."
+    },
+    {
+      "sectionId": "faq",
+      "query": "faq industrial evaporator light theme",
+      "candidates": [
+        {
+          "id": "original-grouped-faq",
+          "version": "1.0.0",
+          "packageHash": "2705cb80a64028a41efe3aab39a7a84a4ba18e54ae9bf5eaaf5a14666caf4de4",
+          "productionReady": false,
+          "confidence": 0.65
+        }
+      ],
+      "decision": "rejected",
+      "reason": "Anli Shadow DOM web component uses fixed light-slate/teal palette (#f1f7f6/#f6f8fa) that fails strict pure #ffffff white-surface audit and cannot bind Next.js App Router CMS state cleanly; equivalent accessibility & grouped/gallery UX implemented natively in React.",
+      "receipt": "Reviewed in Anli Library under ahrunen-17f538dd; productionValidation=unknown and Shadow DOM surface colors incompatible with pure #ffffff contract."
+    },
+    {
+      "sectionId": "news-preview",
+      "query": "news industrial evaporator light theme",
+      "candidates": [],
+      "decision": "no-match",
+      "reason": null,
+      "receipt": "No matching light-mode pure-white Three.js / evaporator module in Anli Library for news-preview."
+    },
+    {
+      "sectionId": "rfq-contact",
+      "query": "form industrial evaporator light theme",
+      "candidates": [],
+      "decision": "no-match",
+      "reason": null,
+      "receipt": "No matching light-mode pure-white Three.js / evaporator module in Anli Library for rfq-contact."
+    }
+  ]
+}

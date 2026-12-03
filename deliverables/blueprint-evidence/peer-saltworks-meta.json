@@ -1,0 +1,168 @@
+{
+  "id": "peer-saltworks",
+  "requestedUrl": "https://www.saltworkstech.com/",
+  "status": 200,
+  "finalUrl": "https://www.saltworkstech.com/",
+  "metrics": {
+    "title": "Saltworks Technologies | Industrial Water + Lithium",
+    "lang": "en-US",
+    "bodyBg": "rgb(255, 255, 255)",
+    "bodyFont": "\"Open Sans\", sans-serif",
+    "scrollHeight": 2616,
+    "scrollWidth": 1459,
+    "navLinks": [
+      {
+        "text": "PRODUCTS & SYSTEMS",
+        "href": "https://www.saltworkstech.com/technology/"
+      },
+      {
+        "text": "TECHNOLOGY OVERVIEW",
+        "href": "#"
+      },
+      {
+        "text": "Spec Sheets",
+        "href": "https://www.saltworkstech.com/knowledge/"
+      },
+      {
+        "text": "Industrial Desalination Systems",
+        "href": "https://www.saltworkstech.com/systems/"
+      },
+      {
+        "text": "Lithium Refining Systems",
+        "href": "https://www.saltworkstech.com/applications/lithium-extraction-and-refining/"
+      },
+      {
+        "text": "MEMBRANE DESALINATION & BRINE CONCENTRATION",
+        "href": "#"
+      },
+      {
+        "text": "XtremeRO (Reverse Osmosis)",
+        "href": "https://www.saltworkstech.com/technology/xtremero-nf-reverse-osmosis-system/"
+      },
+      {
+        "text": "FusionRO (Hybrid UHP RO/NF)",
+        "href": "https://www.saltworkstech.com/technology/xtremero-nf-reverse-osmosis-system/"
+      },
+      {
+        "text": "SelectNF (Selective Ion Nanofiltration)",
+        "href": "https://www.saltworkstech.com/technology/selectnf-nanofiltration/"
+      },
+      {
+        "text": "MEMBRANE FILTRATION",
+        "href": "#"
+      },
+      {
+        "text": "XtremeUF (Ceramic & Polymeric Ultrafiltration)",
+        "href": "https://www.saltworkstech.com/technology/xtremeuf-ceramic-ultrafiltration/"
+      },
+      {
+        "text": "PHYS-CHEM & REACTORS",
+        "href": "#"
+      },
+      {
+        "text": "BrineRefine (Phys-Chem CSTR)",
+        "href": "https://www.saltworkstech.com/technology/brinerefine/"
+      },
+      {
+        "text": "DIGITAL TECHNOLOGIES",
+        "href": "#"
+      },
+      {
+        "text": "HydraOS (Intelligent Operating System)",
+        "href": "https://www.saltworkstech.com/technology/hydraos/"
+      },
+      {
+        "text": "RoboSense (Ion Selective Sensing)",
+        "href": "https://www.saltworkstech.com/technology/robosense/"
+      },
+      {
+        "text": "EVAPORATORS & CRYSTALLIZERS",
+        "href": "#"
+      },
+      {
+        "text": "SaltMaker MVR (Electric) and MSF (Thermal)",
+        "href": "https://www.saltworkstech.com/technology/saltmaker-mvr-msf/"
+      },
+      {
+        "text": "SaltMake AirBreather (Thermal Single-Effect)",
+        "href": "https://www.saltworkstech.com/technology/saltmaker-airbreather/"
+      },
+      {
+        "text": "SaltMake ChilledCrys (Chilled Crystallizer)",
+        "href": "https://www.saltworkstech.com/technology/saltmaker-chilled-crystallizer/"
+      },
+      {
+        "text": "Compare SaltMakers",
+        "href": "https://www.saltworkstech.com/technology/evaporators-crystallizers/"
+      },
+      {
+        "text": "SELECTIVE ION REMOVAL",
+        "href": "#"
+      },
+      {
+        "text": "Xtract (Ion Exchange & Adsorption)",
+        "href": "https://www.saltworkstech.com/technology/xtract/"
+      }
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Industrial Water + Lithium",
+        "fontSize": "44px",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "H2",
+        "text": "Digital Modular Systems",
+        "fontSize": "34px",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "H2",
+        "text": "Lithium Refining",
+        "fontSize": "34px",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "H2",
+        "text": "Products",
+        "fontSize": "24px",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "H2",
+        "text": "Services",
+        "fontSize": "24px",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "H2",
+        "text": "Applications",
+        "fontSize": "24px",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "H2",
+        "text": "News",
+        "fontSize": "40px",
+        "color": "rgb(0, 120, 174)"
+      },
+      {
+        "tag": "H2",
+        "text": "Articles",
+        "fontSize": "40px",
+        "color": "rgb(0, 120, 174)"
+      },
+      {
+        "tag": "H2",
+        "text": "Join Our Sustainability Mission",
+        "fontSize": "31px",
+        "color": "rgb(255, 255, 255)"
+      }
+    ]
+  },
+  "desktopShot": "D:\\Cursor\\Grand\\dulizhan\\ahrunen\\deliverables\\blueprint-evidence\\peer-saltworks-desktop.png",
+  "desktopShotSha256": "84146202cf2ec928861424a664137ae3a962137d9e8ee1b9db920af0b6da1178",
+  "mobileShot": "D:\\Cursor\\Grand\\dulizhan\\ahrunen\\deliverables\\blueprint-evidence\\peer-saltworks-mobile390.png",
+  "mobileShotSha256": "05d695051c595b75d4a826b00c9fcff1f3129d4e6e7143eef81d817600df35b5"
+}

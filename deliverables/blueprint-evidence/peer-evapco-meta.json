@@ -1,0 +1,22 @@
+{
+  "id": "peer-evapco",
+  "requestedUrl": "https://www.evapco.com/",
+  "status": 500,
+  "finalUrl": "https://www.evapco.com/",
+  "metrics": {
+    "title": "",
+    "lang": "",
+    "bodyBg": "rgba(0, 0, 0, 0)",
+    "bodyFont": "\"Times New Roman\"",
+    "bodySize": "16px",
+    "scrollHeight": 900,
+    "scrollWidth": 1440,
+    "canvases": 0,
+    "forms": 0,
+    "navLinks": [],
+    "headings": [],
+    "sections": []
+  },
+  "desktopShot": "D:\\Cursor\\Grand\\dulizhan\\ahrunen\\deliverables\\blueprint-evidence\\peer-evapco-desktop.png",
+  "desktopShotSha256": "fc78ccdd3bbf8c86d35e92dad60543cf8ee650d71495c3f2d05758830a3c1814"
+}

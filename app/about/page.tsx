@@ -1,0 +1,71 @@
+import type { Metadata } from 'next'
+import Image from 'next/image'
+import { BRAND, CNC_MACHINERY, RND_PARTNERS } from '@/lib/catalog-data'
+
+export const metadata: Metadata = {
+  title: 'About',
+  description:
+    "Company profile of Anhui Runen Environmental Technology Co., Ltd., established 2018 in Lu'an, Anhui: workshop, production lines and R&D partners.",
+}
+
+const FACTS: [string, string][] = [
+  ['Established', BRAND.established],
+  ['Unified Social Credit Code', BRAND.uscc],
+  ['Workshop area', '2,501.7 m²'],
+  ['Production base', '4,500 m²'],
+  ["Bachelor's degree ratio", '96%'],
+  ['Production lines', '1 automated + 2 custom'],
+  ['Annual output', '20 sets / year'],
+  ['Lead time', '60-80 days'],
+]
+
+export default function AboutPage() {
+  return (
+    <div className="mx-auto w-full max-w-7xl bg-white px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
+      <p className="tabular text-xs font-medium uppercase tracking-[0.2em] text-fluid">About</p>
+      <h1 className="mt-3 max-w-3xl text-balance text-4xl font-bold tracking-tight text-ink sm:text-5xl">{BRAND.legalEn}</h1>
+      <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
+        Operating as {BRAND.shortEn} ({BRAND.abbr}), we design and fabricate MVR, multi-effect, TVR and extraction/concentration systems for industrial salt recovery and wastewater treatment.
+      </p>
+
+      <div className="mt-12 grid items-center gap-10 lg:grid-cols-2">
+        <div className="relative aspect-[4/3] w-full border border-[#e5e5e5] bg-white">
+          <Image src="/images/company/facility.png" alt="Runen Environment facility, Building 13, Liando U Valley" fill priority sizes="(min-width:1024px) 50vw, 100vw" className="object-cover" />
+        </div>
+        <dl className="grid grid-cols-2 gap-px border border-[#e5e5e5] bg-[#e5e5e5]">
+          {FACTS.map(([k, v]) => (
+            <div key={k} className="bg-white p-5">
+              <dt className="text-xs text-muted-foreground">{k}</dt>
+              <dd className="tabular mt-1 break-words text-base font-bold text-ink">{v}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+
+      <div className="mt-16 grid gap-10 border-t border-[#e5e5e5] pt-12 md:grid-cols-3">
+        <section>
+          <h2 className="text-lg font-bold text-ink">Location</h2>
+          <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{BRAND.address}</p>
+        </section>
+        <section>
+          <h2 className="text-lg font-bold text-ink">CNC &amp; Welding Fleet</h2>
+          <ul className="mt-3 space-y-1.5 text-sm text-muted-foreground">
+            {CNC_MACHINERY.map((m) => (
+              <li key={m.model} className="tabular">
+                <span className="font-semibold text-ink">{m.model}</span> — {m.function}
+              </li>
+            ))}
+          </ul>
+        </section>
+        <section>
+          <h2 className="text-lg font-bold text-ink">R&amp;D partner institutions</h2>
+          <ul className="mt-3 space-y-1.5 text-sm text-muted-foreground">
+            {RND_PARTNERS.map((m) => (
+              <li key={m}>{m}</li>
+            ))}
+          </ul>
+        </section>
+      </div>
+    </div>
+  )
+}

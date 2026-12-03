@@ -1,0 +1,30 @@
+{
+  "id": "ref-openai-astra",
+  "requestedUrl": "https://openai.com/index/gpt-6-astra/",
+  "status": 403,
+  "finalUrl": "https://openai.com/index/gpt-6-astra/",
+  "metrics": {
+    "title": "Just a moment...",
+    "lang": "en-us",
+    "bodyBg": "rgba(0, 0, 0, 0)",
+    "bodyFont": "Arial, Helvetica, sans-serif",
+    "bodySize": "16px",
+    "scrollHeight": 900,
+    "scrollWidth": 1440,
+    "canvases": 0,
+    "forms": 0,
+    "navLinks": [],
+    "headings": [
+      {
+        "tag": "H2",
+        "text": "",
+        "fontSize": "24px",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "color": "rgb(142, 142, 160)"
+      }
+    ],
+    "sections": []
+  },
+  "desktopShot": "D:\\Cursor\\Grand\\dulizhan\\ahrunen\\deliverables\\blueprint-evidence\\ref-openai-astra-desktop.png",
+  "desktopShotSha256": "7e572e5ffe4ba6a0bcec1b22ff030324dae09611aed65dff4abc018889eb9cf4"
+}

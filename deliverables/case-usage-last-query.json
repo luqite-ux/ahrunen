@@ -1,0 +1,243 @@
+{
+  "context": {
+    "projectId": "project-b5fe3596-a9cd-4fb1-a5b8-24bc1601adaa",
+    "runId": "run-4146cda5-ad95-4fba-94a7-2b2e7f91dca6",
+    "purpose": "build"
+  },
+  "localRequestId": "query-43546ef7-d046-47e7-bd88-9394109261e7",
+  "request": {
+    "match": "fuzzy",
+    "sort": "relevance",
+    "limit": "10",
+    "query": "cooling"
+  },
+  "at": "2026-12-02T23:42:28.390Z",
+  "status": 200,
+  "response": {
+    "total": 5,
+    "limit": 10,
+    "items": [
+      {
+        "slug": "baltimore-aircoil-company",
+        "company": "Baltimore Aircoil Company",
+        "companyEn": "Baltimore Aircoil Company",
+        "website": "https://baltimoreaircoil.com/",
+        "region": "美国",
+        "industry": "机械设备与工业自动化",
+        "subIndustry": "工业制冷与冷却塔设备",
+        "products": [
+          "开式冷却塔",
+          "闭式冷却塔",
+          "逆流冷却塔",
+          "横流冷却塔",
+          "工业冷却塔"
+        ],
+        "summary": "工业蒸发冷却设备制造商官网，以冷却塔、闭式冷却设备、热储能和知识中心为主线，面向暖通、数据中心和工业过程冷却项目。",
+        "overallScore": 86,
+        "designScore": 90,
+        "strengths": [
+          "首页和产品导航直接围绕蒸发冷却解决方案展开",
+          "知识中心集中提供产品手册、视频和行业资料",
+          "产品范围覆盖开式、闭式和混合冷却需求",
+          "企业介绍与品牌历史提供稳定制造商信任"
+        ],
+        "opportunities": [
+          "增加按行业和工况推荐产品的交互式选择器",
+          "形成数据中心、食品、制造等重点行业案例矩阵"
+        ],
+        "recommendations": [
+          "统一产品页的工况参数、认证和下载入口",
+          "加强案例页与相关产品、服务的内部链接"
+        ]
+      },
+      {
+        "slug": "spx-cooling-tech",
+        "company": "SPX Cooling Tech",
+        "companyEn": "SPX Cooling Technologies, Inc.",
+        "website": "https://spxcooling.com/",
+        "region": "美国",
+        "industry": "机械设备与工业自动化",
+        "subIndustry": "工业制冷与冷却塔设备",
+        "products": [
+          "组装式冷却塔",
+          "现场组装冷却塔",
+          "逆流冷却塔",
+          "横流冷却塔",
+          "冷却塔零部件与升级服务"
+        ],
+        "summary": "全球工业冷却塔品牌官网，以 Marley 冷却塔、工程选型、技术资料、零部件和全球服务网络为核心，适合大型工业、能源和暖通项目采购参考。",
+        "overallScore": 86,
+        "designScore": 91,
+        "strengths": [
+          "产品体系按塔型和项目规模组织，工程采购路径清楚",
+          "技术资料库包含手册、规格、白皮书和工程文档",
+          "全球地点与服务入口完整，跨区域交付信任强",
+          "Marley 品牌资产与长期行业经验形成明确专业定位"
+        ],
+        "opportunities": [
+          "增加按工况输入的冷却塔选型入口",
+          "把代表性项目按行业、工况和节能结果形成统一案例模板"
+        ],
+        "recommendations": [
+          "强化产品比较和选型流程",
+          "在核心产品页统一技术下载、服务范围和询价输入"
+        ]
+      },
+      {
+        "slug": "evapco-industrial-cooling",
+        "company": "EVAPCO",
+        "companyEn": "EVAPCO, Inc.",
+        "website": "https://www.evapco.com/",
+        "region": "美国",
+        "industry": "机械设备与工业自动化",
+        "subIndustry": "工业制冷与冷却塔设备",
+        "products": [
+          "工业冷却塔",
+          "闭式冷却设备",
+          "蒸发式冷凝器",
+          "工业过程冷却系统",
+          "水处理系统"
+        ],
+        "summary": "工业冷却与传热设备制造商官网，覆盖蒸发式冷却、工业过程冷却、水处理、产品资料和项目案例，适合复杂工程采购与方案研究。",
+        "overallScore": 84,
+        "designScore": 87,
+        "strengths": [
+          "产品体系覆盖冷却、传热和水处理多个工程环节",
+          "工业过程冷却专题页明确连接行业需求与解决方案",
+          "案例库和资源中心为采购研究提供进一步证据",
+          "全球产品与应用结构适合多区域工程项目"
+        ],
+        "opportunities": [
+          "建立按负荷、气候和水资源条件的选型流程",
+          "强化案例的工况、选型理由和结果数据"
+        ],
+        "recommendations": [
+          "为冷却塔建立更集中一致的产品比较页",
+          "将案例、技术资料和询价输入绑定到具体产品系列"
+        ]
+      },
+      {
+        "slug": "cofinair-jacir-cooling-towers",
+        "company": "Cofinair by Jacir",
+        "companyEn": "Cofinair by Jacir",
+        "website": "https://www.jacir.fr/en/",
+        "region": "法国",
+        "industry": "机械设备与工业自动化",
+        "subIndustry": "工业制冷与冷却塔设备",
+        "products": [
+          "开式冷却塔",
+          "闭式冷却塔",
+          "绝热冷却器",
+          "冷却塔翻新",
+          "维护与租赁服务"
+        ],
+        "summary": "法国工业冷却塔制造商官网，清楚展示开式、闭式和绝热冷却方案，并按行业应用、制造能力、维护、翻新和租赁服务组织工程信息。",
+        "overallScore": 83,
+        "designScore": 88,
+        "strengths": [
+          "冷却塔产品按开式、闭式和绝热方案分类清楚",
+          "制造能力页面直接说明专业定位",
+          "应用内容覆盖食品、化工、材料、机械和核工业",
+          "维护、翻新和租赁服务形成完整生命周期能力"
+        ],
+        "opportunities": [
+          "增加产品系列对比和工况输入工具",
+          "把行业应用页扩展为包含项目挑战和结果的案例"
+        ],
+        "recommendations": [
+          "统一各产品页的性能参数和资料下载结构",
+          "强化国际项目证据与区域服务入口"
+        ]
+      },
+      {
+        "slug": "ensotek-industrial-cooling-towers",
+        "company": "Ensotek",
+        "companyEn": "Ensotek CTP Su Soğutma Kuleleri ve Teknolojileri",
+        "website": "https://www.ensotek.com.tr/en",
+        "region": "土耳其",
+        "industry": "机械设备与工业自动化",
+        "subIndustry": "工业制冷与冷却塔设备",
+        "products": [
+          "开式冷却塔",
+          "闭式冷却塔",
+          "蒸发式冷却系统",
+          "冷却塔备件",
+          "维护与租赁服务"
+        ],
+        "summary": "土耳其工业冷却塔制造商网站，以开放式、闭式和蒸发式冷却系统为核心，通过产品型号、技术参数、应用行业、工厂能力和认证体系承接工程型 B2B 询盘。",
+        "overallScore": 81,
+        "designScore": 84,
+        "strengths": [
+          "首屏直接说明工业冷却方案、40+ 年经验、安装数量和覆盖国家，定位清楚",
+          "产品页覆盖型号、工况、容量、结构与备件，便于工程采购初步选型",
+          "工厂地址、质量体系、行业会员和服务能力构成较完整的制造信任链",
+          "按 HVAC、电力、石化、食品、医药、钢铁等行业解释应用场景",
+          "报价、电话、WhatsApp 与技术咨询入口贯穿页面，转化路径明确"
+        ],
+        "opportunities": [
+          "把代表性项目整理为行业、工况、选型、节能结果和交付范围完整的案例页",
+          "增加按流量、进出水温、湿球温度和空间条件引导的产品选型工具",
+          "围绕冷却塔选型、Legionella 控制、维护周期和总拥有成本建设技术内容集群",
+          "为重点出口区域补充当地标准、服务方式、备件响应和项目联系人"
+        ],
+        "recommendations": [
+          "在首页产品区增加按使用场景选择开式、闭式、逆流和横流方案的决策入口",
+          "将 3000+ 项目和 40+ 国家拆成可核验的代表性案例矩阵",
+          "在产品详情页统一展示选型输入、技术下载、认证、交期与询价所需参数",
+          "优化英文细节并为核心产品建立清晰的型号对比与内部链接结构"
+        ]
+      }
+    ],
+    "meta": {
+      "searchVersion": "fuzzy-v2",
+      "normalizedIndustry": null,
+      "normalizedRegion": null,
+      "normalizedSort": "relevance",
+      "concepts": [
+        "cooling"
+      ],
+      "rawTerms": [
+        "cooling"
+      ],
+      "ignoredGenericTerms": false,
+      "matchDetails": [
+        {
+          "slug": "baltimore-aircoil-company",
+          "matchedConcepts": [
+            "cooling"
+          ]
+        },
+        {
+          "slug": "spx-cooling-tech",
+          "matchedConcepts": [
+            "cooling"
+          ]
+        },
+        {
+          "slug": "evapco-industrial-cooling",
+          "matchedConcepts": [
+            "cooling"
+          ]
+        },
+        {
+          "slug": "cofinair-jacir-cooling-towers",
+          "matchedConcepts": [
+            "cooling"
+          ]
+        },
+        {
+          "slug": "ensotek-industrial-cooling-towers",
+          "matchedConcepts": [
+            "cooling"
+          ]
+        }
+      ],
+      "experimental": true,
+      "requestId": "query-43546ef7-d046-47e7-bd88-9394109261e7",
+      "traceStatus": "recorded",
+      "responseHash": "c1705c22bc42d4f4db97b3a7456abf7b7e5356ad77620e80223c446a03101c52",
+      "contextStatus": "linked",
+      "transport": "mcp"
+    }
+  }
+}

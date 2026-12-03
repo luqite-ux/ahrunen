@@ -1,0 +1,44 @@
+{
+  "id": "peer-spxcooling",
+  "requestedUrl": "https://spxcooling.com/",
+  "status": 403,
+  "finalUrl": "https://spxcooling.com/",
+  "metrics": {
+    "title": "Just a moment...",
+    "lang": "en-us",
+    "bodyBg": "rgba(0, 0, 0, 0)",
+    "bodyFont": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "bodySize": "16px",
+    "scrollHeight": 900,
+    "scrollWidth": 1440,
+    "canvases": 0,
+    "forms": 0,
+    "navLinks": [],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "spxcooling.com",
+        "fontSize": "40px",
+        "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "color": "rgb(49, 49, 49)"
+      },
+      {
+        "tag": "H2",
+        "text": "Performing security verification",
+        "fontSize": "24px",
+        "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "color": "rgb(49, 49, 49)"
+      },
+      {
+        "tag": "H2",
+        "text": "Verification successful. Waiting for spxcooling.com to respond",
+        "fontSize": "24px",
+        "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "color": "rgb(49, 49, 49)"
+      }
+    ],
+    "sections": []
+  },
+  "desktopShot": "D:\\Cursor\\Grand\\dulizhan\\ahrunen\\deliverables\\blueprint-evidence\\peer-spxcooling-desktop.png",
+  "desktopShotSha256": "86ef94bf459a86345bcf5b8bd8c4d82da33061a340562f3d8ba134e681c6dd06"
+}

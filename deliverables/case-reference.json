@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "status": "PLANNED",
+  "caseLibrary": {
+    "projectId": "ahrunen-17f538dd",
+    "selectedSlugs": [
+      "evapco-industrial-cooling",
+      "spx-cooling-tech",
+      "ensotek-industrial-cooling-towers"
+    ]
+  },
+  "selectedPeers": [
+    {
+      "url": "https://condorchem.com/en/",
+      "products": "https://condorchem.com/en/vacuum-evaporators/",
+      "adopt": [
+        "Capacity-range anchor (kg/h)",
+        "Comparative evaporator architecture matrix",
+        "Sector-specific wastewater pathways"
+      ],
+      "reject": [
+        "Brand identity, blue background tinting, Envidest series names, third-party specs and European case photos."
+      ],
+      "evidence": [
+        {
+          "url": "https://condorchem.com/en/",
+          "observation": "Live headless Playwright DOM & visual layout reviewed; zero brand, asset, or copy copied."
+        }
+      ]
+    },
+    {
+      "url": "https://www.h2o-de.com/en",
+      "products": "https://www.h2o-de.com/en/consulting-and-engineering/vacudest-wastewater-evaporator-with-energy-recycling",
+      "adopt": [
+        "Multi-industry application matrix",
+        "Consulting-to-FAT engineering process timeline",
+        "High-contrast modular hierarchy"
+      ],
+      "reject": [
+        "Cookie overlay, VACUDEST brand claims, German factory history and non-Runen certifications."
+      ],
+      "evidence": [
+        {
+          "url": "https://www.h2o-de.com/en",
+          "observation": "Live headless Playwright DOM & visual layout reviewed; zero brand, asset, or copy copied."
+        }
+      ]
+    },
+    {
+      "url": "https://www.saltworkstech.com/",
+      "products": "https://www.saltworkstech.com/technology/evaporators-crystallizers/",
+      "adopt": [
+        "MVR vs Multi-Effect vs Thermal separation taxonomy",
+        "Clean white header bar + direct Contact/Quote CTA",
+        "Modular plant showcase"
+      ],
+      "reject": [
+        "SaltMaker / HydraOS product names, lithium membrane claims, and competitor photography."
+      ],
+      "evidence": [
+        {
+          "url": "https://www.saltworkstech.com/",
+          "observation": "Live headless Playwright DOM & visual layout reviewed; zero brand, asset, or copy copied."
+        }
+      ]
+    },
+    {
+      "url": "https://www.aquatech.com/",
+      "products": "https://www.aquatech.com/",
+      "adopt": [
+        "Clean pure white breathing room and typographic hierarchy",
+        "Our Work / Case Proof integration"
+      ],
+      "reject": [
+        "Swirling curved masks, third-party imagery, mineral security copy, and unsupported global offices."
+      ],
+      "evidence": [
+        {
+          "url": "https://www.aquatech.com/",
+          "observation": "Live headless Playwright DOM & visual layout reviewed; zero brand, asset, or copy copied."
+        }
+      ]
+    }
+  ],
+  "differentiation": "Anhui Runen adopts pure #ffffff modern tech clarity + procedural Three.js 3/4 isometric MVR/Multi-Effect ZLD interactive configurator, full 15 individual certificate gallery, and cooperative client engineering cases using only verified Runen assets."
+}

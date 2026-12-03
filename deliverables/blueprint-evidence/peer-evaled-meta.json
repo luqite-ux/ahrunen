@@ -1,0 +1,51 @@
+{
+  "id": "peer-evaled",
+  "requestedUrl": "https://www.evaled.com/en/",
+  "status": 403,
+  "finalUrl": "https://www.evaled.com/en/",
+  "metrics": {
+    "title": "Attention Required! | Cloudflare",
+    "lang": "en-US",
+    "bodyBg": "rgba(0, 0, 0, 0)",
+    "bodyFont": "\"Times New Roman\"",
+    "bodySize": "16px",
+    "scrollHeight": 1021,
+    "scrollWidth": 1440,
+    "canvases": 0,
+    "forms": 0,
+    "navLinks": [],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Sorry, you have been blocked",
+        "fontSize": "60px",
+        "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, \"Helvetica Neue\", Arial, sans-serif",
+        "color": "rgb(64, 64, 64)"
+      },
+      {
+        "tag": "H2",
+        "text": "You are unable to access evaled.com",
+        "fontSize": "30px",
+        "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, \"Helvetica Neue\", Arial, sans-serif",
+        "color": "rgb(89, 89, 89)"
+      },
+      {
+        "tag": "H2",
+        "text": "Why have I been blocked?",
+        "fontSize": "30px",
+        "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, \"Helvetica Neue\", Arial, sans-serif",
+        "color": "rgb(64, 64, 64)"
+      },
+      {
+        "tag": "H2",
+        "text": "What can I do to resolve this?",
+        "fontSize": "30px",
+        "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, \"Helvetica Neue\", Arial, sans-serif",
+        "color": "rgb(64, 64, 64)"
+      }
+    ],
+    "sections": []
+  },
+  "desktopShot": "D:\\Cursor\\Grand\\dulizhan\\ahrunen\\deliverables\\blueprint-evidence\\peer-evaled-desktop.png",
+  "desktopShotSha256": "0d3b4a36140483a2c794308c962683e0d4011df5bf87fed9f98be04ba4b36eb8"
+}

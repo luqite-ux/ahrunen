@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "customerIndustry": "Industrial MVR, Multi-Effect, TVR Evaporators, Crystallizers & High-Salt Wastewater ZLD Systems",
+  "products": [
+    "MVR Evaporator System (incl. ANRE-MVR1.5T & ANRE-MVR3.5T)",
+    "Double-Effect Evaporator (5,000 kg/h)",
+    "Triple-Effect Evaporator (10,000 kg/h)",
+    "Multi-Effect Forced-Circulation Crystallizer",
+    "TVR Falling-Film Evaporator",
+    "Extraction & Concentration Equipment (50-500 kg/h)"
+  ],
+  "targetBuyers": [
+    {
+      "role": "Chemical / Agrochemical Process Engineer",
+      "basis": "supported"
+    },
+    {
+      "role": "Industrial Wastewater & ZLD Project EPC Procurement",
+      "basis": "supported"
+    },
+    {
+      "role": "Battery / Semiconductor / Pharma Plant Utilities Director",
+      "basis": "supported"
+    }
+  ],
+  "styleAndInteractionReferences": [
+    {
+      "url": "https://antigravity.google/",
+      "status": 200,
+      "adoptedPattern": "Ultra-clean pure #ffffff white breathing room, minimalist hairline dividers, floating spatial typography, sharp pill CTAs (no dark theme)."
+    },
+    {
+      "url": "https://www.hybpack.com/",
+      "status": 200,
+      "adoptedPattern": "Procedural Three.js 3/4 isometric closed-loop machine process visualization on clean feathered stage, 4-step synchronized progress indicator, live duty/material controls driving 3D view, and scroll-to-RFQ prefill CTA (adapted to light #ffffff background with zero black panels)."
+    },
+    {
+      "url": "https://openai.com/index/gpt-6-astra/",
+      "status": 403,
+      "note": "Returned HTTP 403 Cloudflare bot protection during inspection; not bypassed per policy, editorial whitespace principles covered cleanly via antigravity.google."
+    }
+  ],
+  "peers": [
+    {
+      "id": "condorchem",
+      "name": "Condorchem Enviro Solutions",
+      "url": "https://condorchem.com/en/",
+      "source": "web",
+      "normalizedDomain": "condorchem.com",
+      "homeSections": [
+        "wastewater-evaporator-hero",
+        "flow-range-bar",
+        "evaporator-series",
+        "summary-table",
+        "industries",
+        "case-studies",
+        "rfq"
+      ],
+      "navigation": [
+        "Company",
+        "Technologies",
+        "Solutions",
+        "References & Sectors",
+        "Wastewater Evaporators",
+        "Articles & Tools",
+        "Contact"
+      ],
+      "productTaxonomy": [
+        "Vacuum Evaporators",
+        "Crystallizers & ZLD",
+        "Atmospheric Evaporators"
+      ],
+      "adopt": [
+        "Capacity-range anchor (kg/h)",
+        "Comparative evaporator architecture matrix",
+        "Sector-specific wastewater pathways"
+      ],
+      "reject": [
+        "Brand identity, blue background tinting, Envidest series names, third-party specs and European case photos."
+      ],
+      "overseasEvidence": {
+        "country": "Spain",
+        "whyCompetitor": "Overseas industrial evaporation, vacuum distillation, and ZLD crystallizer OEM.",
+        "sourceUrl": "https://condorchem.com/en/"
+      },
+      "pagesReviewed": [
+        {
+          "kind": "home",
+          "url": "https://condorchem.com/en/",
+          "observation": "Lead hero communicates exact capacity span (10 L/h to 10,000 L/h) and ZLD water recovery focus immediately.",
+          "checkedAt": "2026-12-03T07:50:00.000Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/peer-condorchem-desktop.png",
+            "sha256": "61b67213b52647bc7030ee1b9b05a63016152b6e6ad943ed7453a8549d67d5a0"
+          }
+        },
+        {
+          "kind": "navigation",
+          "url": "https://condorchem.com/en/",
+          "observation": "Navigation cleanly separates equipment Technologies, industry Solutions, References, and Contact.",
+          "checkedAt": "2026-12-03T07:50:00.000Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/peer-condorchem-record.json",
+            "sha256": "2c791e307e0ebfd4b006e4ad626db44dc977ff84d5eb313ac9dabd49ca36858b"
+          }
+        },
+        {
+          "kind": "products",
+          "url": "https://condorchem.com/en/vacuum-evaporators/",
+          "observation": "Comparison table aligns thermal vs electric evaporator models with feed characteristics.",
+          "checkedAt": "2026-12-03T07:50:00.000Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/peer-condorchem-record.json",
+            "sha256": "2c791e307e0ebfd4b006e4ad626db44dc977ff84d5eb313ac9dabd49ca36858b"
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://condorchem.com/en/",
+          "observation": "Live headless Playwright DOM & visual layout reviewed; zero brand, asset, or copy copied."
+        }
+      ],
+      "buyerProof": {
+        "file": "deliverables/blueprint-evidence/peer-condorchem-record.json",
+        "sha256": "2c791e307e0ebfd4b006e4ad626db44dc977ff84d5eb313ac9dabd49ca36858b"
+      }
+    },
+    {
+      "id": "h2o-vacudest",
+      "name": "H2O GmbH (VACUDEST)",
+      "url": "https://www.h2o-de.com/en",
+      "source": "web",
+      "normalizedDomain": "h2o-de.com",
+      "homeSections": [
+        "zld-positioning-hero",
+        "sector-solutions",
+        "engineering-process",
+        "case-studies",
+        "quality-credentials",
+        "rfq"
+      ],
+      "navigation": [
+        "Solutions",
+        "Consulting & Engineering",
+        "Service",
+        "Innovations",
+        "About Us",
+        "Case Studies"
+      ],
+      "productTaxonomy": [
+        "Energy Recycling MVR Evaporators",
+        "Surface Technology Solutions",
+        "Chemicals & Pharma Solutions"
+      ],
+      "adopt": [
+        "Multi-industry application matrix",
+        "Consulting-to-FAT engineering process timeline",
+        "High-contrast modular hierarchy"
+      ],
+      "reject": [
+        "Cookie overlay, VACUDEST brand claims, German factory history and non-Runen certifications."
+      ],
+      "overseasEvidence": {
+        "country": "Germany",
+        "whyCompetitor": "Overseas industrial evaporation, vacuum distillation, and ZLD crystallizer OEM.",
+        "sourceUrl": "https://www.h2o-de.com/en"
+      },
+      "pagesReviewed": [
+        {
+          "kind": "home",
+          "url": "https://www.h2o-de.com/en",
+          "observation": "Homepage leads with Zero Liquid Discharge positioning and structured navigation by downstream industry.",
+          "checkedAt": "2026-12-03T07:50:00.000Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/peer-h2o-vacudest-desktop.png",
+            "sha256": "b9ca5b7cd287082704cbc7bea898d5fa73a422c584f721de6b0233f2b953d00f"
+          }
+        },
+        {
+          "kind": "navigation",
+          "url": "https://www.h2o-de.com/en",
+          "observation": "Mega menu exposes multi-industry applications (electroplating, automotive, electronics, chemical, pharma).",
+          "checkedAt": "2026-12-03T07:50:00.000Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/peer-h2o-vacudest-record.json",
+            "sha256": "ffeb0bea2e720e097a4981890a3c2f1f6e4db48e4e4c4923e66d2c95ec892e54"
+          }
+        },
+        {
+          "kind": "products",
+          "url": "https://www.h2o-de.com/en/consulting-and-engineering/vacudest-wastewater-evaporator-with-energy-recycling",
+          "observation": "Engineering workflow balances technical consulting steps alongside equipment pages.",
+          "checkedAt": "2026-12-03T07:50:00.000Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/peer-h2o-vacudest-record.json",
+            "sha256": "ffeb0bea2e720e097a4981890a3c2f1f6e4db48e4e4c4923e66d2c95ec892e54"
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.h2o-de.com/en",
+          "observation": "Live headless Playwright DOM & visual layout reviewed; zero brand, asset, or copy copied."
+        }
+      ],
+      "buyerProof": {
+        "file": "deliverables/blueprint-evidence/peer-h2o-vacudest-record.json",
+        "sha256": "ffeb0bea2e720e097a4981890a3c2f1f6e4db48e4e4c4923e66d2c95ec892e54"
+      }
+    },
+    {
+      "id": "saltworks",
+      "name": "Saltworks Technologies",
+      "url": "https://www.saltworkstech.com/",
+      "source": "web",
+      "normalizedDomain": "saltworkstech.com",
+      "homeSections": [
+        "industrial-brine-hero",
+        "system-finder",
+        "evaporator-crystallizer-portfolio",
+        "applications",
+        "project-showcase",
+        "spec-sheets",
+        "rfq"
+      ],
+      "navigation": [
+        "Products & Systems",
+        "Services",
+        "Applications",
+        "Knowledge",
+        "About",
+        "News",
+        "Contact"
+      ],
+      "productTaxonomy": [
+        "SaltMaker MVR (Electric)",
+        "MSF / Multi-Effect (Thermal)",
+        "Chilled Crystallizers"
+      ],
+      "adopt": [
+        "MVR vs Multi-Effect vs Thermal separation taxonomy",
+        "Clean white header bar + direct Contact/Quote CTA",
+        "Modular plant showcase"
+      ],
+      "reject": [
+        "SaltMaker / HydraOS product names, lithium membrane claims, and competitor photography."
+      ],
+      "overseasEvidence": {
+        "country": "Canada",
+        "whyCompetitor": "Overseas industrial evaporation, vacuum distillation, and ZLD crystallizer OEM.",
+        "sourceUrl": "https://www.saltworkstech.com/"
+      },
+      "pagesReviewed": [
+        {
+          "kind": "home",
+          "url": "https://www.saltworkstech.com/",
+          "observation": "Pure white top navigation pairs Product & Systems mega-menu directly with Applications, Knowledge, News and Contact.",
+          "checkedAt": "2026-12-03T07:50:00.000Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/peer-saltworks-desktop.png",
+            "sha256": "84146202cf2ec928861424a664137ae3a962137d9e8ee1b9db920af0b6da1178"
+          }
+        },
+        {
+          "kind": "navigation",
+          "url": "https://www.saltworkstech.com/",
+          "observation": "Separates MVR electric systems vs thermal single/multi-effect systems in clean comparison structure.",
+          "checkedAt": "2026-12-03T07:50:00.000Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/peer-saltworks-record.json",
+            "sha256": "be9ca6c56e1c5d00afc8e82d258b905ba3df73092c10107b36af12cd7b4aabe6"
+          }
+        },
+        {
+          "kind": "products",
+          "url": "https://www.saltworkstech.com/technology/evaporators-crystallizers/",
+          "observation": "Highlights modular industrial plant photography alongside technical application guides.",
+          "checkedAt": "2026-12-03T07:50:00.000Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/peer-saltworks-record.json",
+            "sha256": "be9ca6c56e1c5d00afc8e82d258b905ba3df73092c10107b36af12cd7b4aabe6"
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.saltworkstech.com/",
+          "observation": "Live headless Playwright DOM & visual layout reviewed; zero brand, asset, or copy copied."
+        }
+      ],
+      "buyerProof": {
+        "file": "deliverables/blueprint-evidence/peer-saltworks-record.json",
+        "sha256": "be9ca6c56e1c5d00afc8e82d258b905ba3df73092c10107b36af12cd7b4aabe6"
+      }
+    },
+    {
+      "id": "aquatech",
+      "name": "Aquatech International",
+      "url": "https://www.aquatech.com/",
+      "source": "web",
+      "normalizedDomain": "aquatech.com",
+      "homeSections": [
+        "process-challenge-hero",
+        "water-technologies",
+        "industries-served",
+        "case-proof",
+        "news",
+        "contact"
+      ],
+      "navigation": [
+        "What We Do",
+        "Industries",
+        "Our Work",
+        "News",
+        "Contact"
+      ],
+      "productTaxonomy": [
+        "Evaporation & Crystallization",
+        "Zero Liquid Discharge",
+        "Brine Concentration"
+      ],
+      "adopt": [
+        "Clean pure white breathing room and typographic hierarchy",
+        "Our Work / Case Proof integration"
+      ],
+      "reject": [
+        "Swirling curved masks, third-party imagery, mineral security copy, and unsupported global offices."
+      ],
+      "overseasEvidence": {
+        "country": "United States",
+        "whyCompetitor": "Overseas industrial evaporation, vacuum distillation, and ZLD crystallizer OEM.",
+        "sourceUrl": "https://www.aquatech.com/"
+      },
+      "pagesReviewed": [
+        {
+          "kind": "home",
+          "url": "https://www.aquatech.com/",
+          "observation": "Clean white canvas paired with bold typographic statements and crisp industry pathways.",
+          "checkedAt": "2026-12-03T07:50:00.000Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/peer-aquatech-desktop.png",
+            "sha256": "c5675ed6183b62e9b9aa328fa7a17d03fc4c5de7ad4383385f66405366a6db63"
+          }
+        },
+        {
+          "kind": "navigation",
+          "url": "https://www.aquatech.com/",
+          "observation": "Navigates directly between What We Do, Industries, Our Work (cases), News, and Contact.",
+          "checkedAt": "2026-12-03T07:50:00.000Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/peer-aquatech-record.json",
+            "sha256": "28cc3307587c8529d36ffc4e4c086d185a9ce8cd772442d8b75cff600da941a7"
+          }
+        },
+        {
+          "kind": "products",
+          "url": "https://www.aquatech.com/",
+          "observation": "Connects evaporation and crystallization capabilities cleanly to downstream industrial challenges.",
+          "checkedAt": "2026-12-03T07:50:00.000Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/peer-aquatech-record.json",
+            "sha256": "28cc3307587c8529d36ffc4e4c086d185a9ce8cd772442d8b75cff600da941a7"
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.aquatech.com/",
+          "observation": "Live headless Playwright DOM & visual layout reviewed; zero brand, asset, or copy copied."
+        }
+      ],
+      "buyerProof": {
+        "file": "deliverables/blueprint-evidence/peer-aquatech-record.json",
+        "sha256": "28cc3307587c8529d36ffc4e4c086d185a9ce8cd772442d8b75cff600da941a7"
+      }
+    }
+  ]
+}

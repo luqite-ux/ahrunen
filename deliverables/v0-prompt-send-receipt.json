@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "chatId": "gqffgvgDaJs",
+  "projectId": "Yu8GGPwV8qt",
+  "messageId": "sELJ3RkB2HGYZrv8OuHwnFR4Lnr64QCO",
+  "sentAt": "2026-12-02T23:59:26.127Z",
+  "bodySha256": "427363591788122fff2ce63c873715d9880519b598d11d946a2a511bf323f6c6",
+  "attachmentCount": 17,
+  "attachments": [
+    {
+      "name": "banner-1",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/903b79d7-83f1-4e80-8cda-2594a0d503c1/v0-input/01-banner-1.jpg",
+      "sha256": "52eb5c8b7ce000dcf67ed432ac095e6328bfd18d089058589440c904e097e3e3"
+    },
+    {
+      "name": "banner-2",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/903b79d7-83f1-4e80-8cda-2594a0d503c1/v0-input/02-banner-2.jpg",
+      "sha256": "167fcf3c7a84b5b1860f6086e8ea4d14b40684ce32b6625c5690321d90be7ba5"
+    },
+    {
+      "name": "banner-3",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/903b79d7-83f1-4e80-8cda-2594a0d503c1/v0-input/03-banner-3.jpg",
+      "sha256": "11261c7be6c2d1a351dd17e49f44205f5dffeb5aa39e4edcdfbee570c3fa6d1b"
+    },
+    {
+      "name": "official-logo",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/903b79d7-83f1-4e80-8cda-2594a0d503c1/v0-input/04-official-logo.png",
+      "sha256": "ce59e4eb714e697f4ed06e440c3c394bb59fddf9b2c82e645fd684c509d2086b"
+    },
+    {
+      "name": "product-mvr",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/903b79d7-83f1-4e80-8cda-2594a0d503c1/v0-input/05-product-mvr.jpg",
+      "sha256": "840b0baaf35f7e9c802d4359c092b161fe2b94107c9c181d120dcccdd8949f38"
+    },
+    {
+      "name": "product-double-effect",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/903b79d7-83f1-4e80-8cda-2594a0d503c1/v0-input/06-product-double-effect.jpg",
+      "sha256": "c52228e83af2740e74be246a0bb83874ba2e943ffec5b9f1195e07c866ca5fbd"
+    },
+    {
+      "name": "product-triple-effect",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/903b79d7-83f1-4e80-8cda-2594a0d503c1/v0-input/07-product-triple-effect.jpg",
+      "sha256": "2f269efd0898110eec5224cfdb66db3fb35729c7b541b7cdffe4afcf70b106fe"
+    },
+    {
+      "name": "product-extraction",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/903b79d7-83f1-4e80-8cda-2594a0d503c1/v0-input/08-product-extraction.jpg",
+      "sha256": "7bf1b90bef4e7f25d7f165be94eeec91b52fe6f0901373c20628698d9d5a734a"
+    },
+    {
+      "name": "product-anre-mvr-3-5t",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/903b79d7-83f1-4e80-8cda-2594a0d503c1/v0-input/09-product-anre-mvr-3-5t.jpg",
+      "sha256": "71a712ca4beacda6748df07f2a74be9b410a520f2cc913ff1b248a44652bdd67"
+    },
+    {
+      "name": "product-tvr-falling-film",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/903b79d7-83f1-4e80-8cda-2594a0d503c1/v0-input/10-product-tvr-falling-film.jpg",
+      "sha256": "991f15abd4aa5e506b18304701cc741b00fbd8b2cbe52a6a02a2949d6eb5a456"
+    },
+    {
+      "name": "factory-building",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/903b79d7-83f1-4e80-8cda-2594a0d503c1/v0-input/11-factory-building.png",
+      "sha256": "477ae90500dcc48911d3af696a6415fad4c01b63dba396cfa4c2cfd8a1dcd079"
+    },
+    {
+      "name": "factory-workshop",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/903b79d7-83f1-4e80-8cda-2594a0d503c1/v0-input/12-factory-workshop.png",
+      "sha256": "1b41b53c7d19d0a4db3b557b12bbee607f75d7d9dd7a5e6c562fa9b9e851c27e"
+    },
+    {
+      "name": "case-russia-export",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/903b79d7-83f1-4e80-8cda-2594a0d503c1/v0-input/13-case-russia-export.jpg",
+      "sha256": "066dcc84969d6e25acac69dcdf1dea2231f5539523c91f79e3ad13e087a1b544"
+    },
+    {
+      "name": "case-foxconn-4effect",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/903b79d7-83f1-4e80-8cda-2594a0d503c1/v0-input/14-case-foxconn-4effect.jpg",
+      "sha256": "36b064fc709bbb70b1ca87aa4f7d00513aa6997bccc66ec44c6bb71d51e1a031"
+    },
+    {
+      "name": "cert-iso9001-en",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/903b79d7-83f1-4e80-8cda-2594a0d503c1/v0-input/15-cert-iso9001-en.jpg",
+      "sha256": "1c7e2a2c0afe9174658e722182082caf0df1cc03e5c5f03085812e501ac957dd"
+    },
+    {
+      "name": "cert-patent-1",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/903b79d7-83f1-4e80-8cda-2594a0d503c1/v0-input/16-cert-patent-1.png",
+      "sha256": "25d02e203a6152b388725d84d0285bc9cda8683e4397bcec4f2ae4d1c08def39"
+    },
+    {
+      "name": "cert-hightech",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/903b79d7-83f1-4e80-8cda-2594a0d503c1/v0-input/17-cert-hightech.jpg",
+      "sha256": "5086fb4963be7a1a76a7cfb4987f789eae9d8376bc47c4e4fb9ca9fa357f7c70"
+    }
+  ]
+}

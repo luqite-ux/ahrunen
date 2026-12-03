@@ -1,0 +1,12 @@
+# Motion & Interactive 3D Engineering Plan — Anhui Runen Environmental Technology Co., Ltd.
+
+Differentiated against recent clients (`motion-usage-log.md`): builds a pure light-surface (`#ffffff`) procedural Three.js MVR evaporation process configurator paired with Count-Up verified engineering metrics and strict per-section `IntersectionObserver` reveals.
+
+1. **AR-M01 — Commercial 3-Banner Crossfade & Mobile Uncropped Reveal**: 500ms opacity transition across the 3 supplied banners, keyboard/touch/pause controls, zero full-frame dark scrim over equipment, instant switching under `prefers-reduced-motion`.
+2. **AR-M02 — Procedural Three.js 3/4 Isometric MVR / Multi-Effect Simulator (`hybpack.com` pattern)**: Interactive WebGL closed-loop thermal process scene (`#ffffff` directional lighting, soft ground shadows, radial CSS `mask-image` edge feathering into `#ffffff`) synchronized to a 4-stage progress rail (`01 Feed Preheating`, `02 Vapor Compression`, `03 Crystallization`, `04 Salt Centrifuge`), capacity scaling slider (`150–10,000 kg/h`), alloy finish switcher (`TA2 / 2205 / 316L / 304`), live architecture recommendation badge, and scroll-to-RFQ prefill button. Non-WebGL & reduced-motion gracefully render a labeled static engineering flow schematic + instant configuration state.
+3. **AR-M03 — Count-Up Verified Metrics & Parametric Catalog Filtering**: Smooth intersection-triggered number progression for verified facility scale (`4,500 m²`, `50–30,000 kg/h`, `15 IP & Quality Credentials`, `96% Bachelor Engineering Ratio`) plus accessible filter pills and horizontal specification comparison.
+4. **AR-M04 — Viewport-Triggered Card & Credential Reveals (No Premature Global Completion)**: Independent `IntersectionObserver` (`threshold: 0.12`) triggers card/section reveal strictly upon entering viewport; no `setTimeout` marks off-screen sections revealed; error fallback only restores `opacity: 1` visually without setting `revealed`.
+
+External & Catalog Candidates Evaluated:
+- `original-cards-motion` & `original-counter-motion` & `original-certificate-motion` (`Anli motion-catalog.json` — reviewed via `motion-use.mjs list`, behavior principles adopted directly in React components so pure `#ffffff` Tailwind tokens and Three.js hooks integrate seamlessly).
+- `Three.js` procedural `WebGLRenderer` (`antialias: true, alpha: true`) + CSS `mask-image` blending (inspired by `https://www.hybpack.com/`).

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "queries": [
+    {
+      "query": "card",
+      "at": "2026-12-02T23:41:09.860Z",
+      "catalogHash": "2d190f64d6275820fc8fb818f19c0f360155d8f4545790b900628e67c200afdd",
+      "ids": [
+        "original-cards-motion",
+        "original-hover-motion"
+      ]
+    },
+    {
+      "query": "card stagger",
+      "at": "2026-12-02T23:43:58.647Z",
+      "catalogHash": "2d190f64d6275820fc8fb818f19c0f360155d8f4545790b900628e67c200afdd",
+      "ids": [
+        "original-cards-motion"
+      ]
+    },
+    {
+      "query": "counter",
+      "at": "2026-12-02T23:43:58.836Z",
+      "catalogHash": "2d190f64d6275820fc8fb818f19c0f360155d8f4545790b900628e67c200afdd",
+      "ids": [
+        "original-counter-motion"
+      ]
+    },
+    {
+      "query": "certificate",
+      "at": "2026-12-02T23:43:59.011Z",
+      "catalogHash": "2d190f64d6275820fc8fb818f19c0f360155d8f4545790b900628e67c200afdd",
+      "ids": [
+        "original-certificate-motion"
+      ]
+    }
+  ],
+  "decision": "undecided",
+  "items": []
+}

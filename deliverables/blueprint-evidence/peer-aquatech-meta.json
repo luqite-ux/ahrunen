@@ -1,0 +1,228 @@
+{
+  "id": "peer-aquatech",
+  "requestedUrl": "https://www.aquatech.com/zero-liquid-discharge",
+  "status": 200,
+  "finalUrl": "https://www.aquatech.com/",
+  "metrics": {
+    "title": "Home | Aquatech",
+    "lang": "en",
+    "bodyBg": "rgb(255, 255, 255)",
+    "bodyFont": "Base, sans-serif",
+    "scrollHeight": 5860,
+    "scrollWidth": 1480,
+    "navLinks": [
+      {
+        "text": "What We Do",
+        "href": "javascript:;"
+      },
+      {
+        "text": "Applications",
+        "href": "javascript:;"
+      },
+      {
+        "text": "Products & Technologies",
+        "href": "javascript:;"
+      },
+      {
+        "text": "Services",
+        "href": "javascript:;"
+      },
+      {
+        "text": "Applications",
+        "href": "/applications"
+      },
+      {
+        "text": "Water Reuse & Zero Liquid Discharge",
+        "href": "/applications/water-reuse-and-zld"
+      },
+      {
+        "text": "Water Reuse & Recycle",
+        "href": "/applications/water-reuse-and-zld/recycle-and-reuse"
+      },
+      {
+        "text": "Minimum Liquid Discharge",
+        "href": "/applications/mininum-and-zero-liquid-discharge"
+      },
+      {
+        "text": "Zero Liquid Discharge",
+        "href": "/applications/mininum-and-zero-liquid-discharge"
+      },
+      {
+        "text": "Critical Minerals & Metals Resource Recovery",
+        "href": "/applications/critical-minerals-and-metals-resource-recovery"
+      },
+      {
+        "text": "Lithium Extraction & Refining",
+        "href": "/industries/metals-and-critical-minerals/lithium-extraction-and-refining"
+      },
+      {
+        "text": "Metals Mining & Recovery",
+        "href": "/industries/metals-and-critical-minerals/metals-mining-and-recovery"
+      },
+      {
+        "text": "Brine Mining & Salt Recovery",
+        "href": "/applications/desalination/brine-mining-salt-recovery"
+      },
+      {
+        "text": "Process Crystallization",
+        "href": "/process-crystallization"
+      },
+      {
+        "text": "Industrial Water Treatment",
+        "href": "/applications/industrial-water-treatment"
+      },
+      {
+        "text": "Process Water Treatment",
+        "href": "/applications/industrial-water-treatment/process-water-treatment"
+      },
+      {
+        "text": "Produced Water Treatment",
+        "href": "/applications/industrial-water-treatment/produced-water-treatment"
+      },
+      {
+        "text": "Wastewater Treatment",
+        "href": "/applications/industrial-water-treatment/wastewater-treatment"
+      },
+      {
+        "text": "Water Island™ Platform",
+        "href": "http://aquatech.com/water-island"
+      },
+      {
+        "text": "Desalination",
+        "href": "/applications/desalination"
+      },
+      {
+        "text": "Membrane Desalination",
+        "href": "/applications/desalination/membrane-desalination"
+      },
+      {
+        "text": "Thermal Desalination",
+        "href": "/applications/desalination/thermal-desalination"
+      }
+    ],
+    "headings": [
+      {
+        "tag": "H2",
+        "text": "Our website uses cookies",
+        "fontSize": "32px",
+        "color": "rgb(31, 61, 124)"
+      },
+      {
+        "tag": "H2",
+        "text": "Applications",
+        "fontSize": "24px",
+        "color": "rgb(31, 61, 124)"
+      },
+      {
+        "tag": "H2",
+        "text": "Products & Technologies",
+        "fontSize": "24px",
+        "color": "rgb(31, 61, 124)"
+      },
+      {
+        "tag": "H2",
+        "text": "Services",
+        "fontSize": "24px",
+        "color": "rgb(31, 61, 124)"
+      },
+      {
+        "tag": "H2",
+        "text": "Energy Transition",
+        "fontSize": "17.92px",
+        "color": "rgb(31, 61, 124)"
+      },
+      {
+        "tag": "H2",
+        "text": "Metals & Critical Minerals",
+        "fontSize": "17.92px",
+        "color": "rgb(31, 61, 124)"
+      },
+      {
+        "tag": "H2",
+        "text": "Technology",
+        "fontSize": "17.92px",
+        "color": "rgb(31, 61, 124)"
+      },
+      {
+        "tag": "H2",
+        "text": "Infrastructure",
+        "fontSize": "17.92px",
+        "color": "rgb(31, 61, 124)"
+      },
+      {
+        "tag": "H2",
+        "text": "Energy & Chemicals",
+        "fontSize": "17.92px",
+        "color": "rgb(31, 61, 124)"
+      },
+      {
+        "tag": "H2",
+        "text": "Manufacturing",
+        "fontSize": "17.92px",
+        "color": "rgb(31, 61, 124)"
+      },
+      {
+        "tag": "H2",
+        "text": "Food & Beverage",
+        "fontSize": "17.92px",
+        "color": "rgb(31, 61, 124)"
+      },
+      {
+        "tag": "H1",
+        "text": "Solving Water Scarcity & Ensuring Critical Minerals Security",
+        "fontSize": "49.92px",
+        "color": "rgb(31, 61, 124)"
+      },
+      {
+        "tag": "H2",
+        "text": "What We Do",
+        "fontSize": "44px",
+        "color": "rgb(31, 61, 124)"
+      },
+      {
+        "tag": "H2",
+        "text": "Sustainable Solutions for Industry",
+        "fontSize": "44px",
+        "color": "rgb(31, 61, 124)"
+      },
+      {
+        "tag": "H2",
+        "text": "Who We Are",
+        "fontSize": "44px",
+        "color": "rgb(31, 61, 124)"
+      },
+      {
+        "tag": "H2",
+        "text": "The Latest from Aquatech",
+        "fontSize": "49.92px",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "H2",
+        "text": "Our Work",
+        "fontSize": "44px",
+        "color": "rgb(31, 61, 124)"
+      },
+      {
+        "tag": "H2",
+        "text": "ACG Revolutionizes Wastewater Treatment with Membrane Distillation Technology for Zero Liquid Discharge",
+        "fontSize": "24px",
+        "color": "rgb(31, 61, 124)"
+      },
+      {
+        "tag": "H2",
+        "text": "Aquatech Supplies Landmark Recycling Project for Kuwait Oil Company's Lower Fars Heavy Oil Development Project",
+        "fontSize": "24px",
+        "color": "rgb(31, 61, 124)"
+      },
+      {
+        "tag": "H2",
+        "text": "International Chemical Manufacturer Reduces Carbon Footprint & Saves $4 Million in Discharge Costs Annually",
+        "fontSize": "24px",
+        "color": "rgb(31, 61, 124)"
+      }
+    ]
+  },
+  "desktopShot": "D:\\Cursor\\Grand\\dulizhan\\ahrunen\\deliverables\\blueprint-evidence\\peer-aquatech-desktop.png",
+  "desktopShotSha256": "c5675ed6183b62e9b9aa328fa7a17d03fc4c5de7ad4383385f66405366a6db63"
+}

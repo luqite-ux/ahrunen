@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-03T07:50:00.000Z",
+  "path": "deliverables/v0-prompt.txt",
+  "sha256": "427363591788122fff2ce63c873715d9880519b598d11d946a2a511bf323f6c6",
+  "inputs": [
+    "peer-research.json",
+    "site-architecture-blueprint.json",
+    "component-adoption.json",
+    "homepage-media-slot-plan.md",
+    "motion-plan.md",
+    "banner-message-plan.json",
+    ".codex-delivery/v0-asset-pack.json"
+  ]
+}

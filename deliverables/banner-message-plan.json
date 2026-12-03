@@ -1,0 +1,41 @@
+[
+  {
+    "banner_id": "banner-1",
+    "message_role": "manufacturer-positioning",
+    "headline": "Industrial Evaporator & ZLD Systems Manufacturer",
+    "supporting_copy": "Direct engineering, CNC rolling and TIG welding for MVR, multi-effect, TVR and solvent concentration systems from 50 to 30,000 kg/h.",
+    "evidence_refs": [
+      "banner图/1.jpg",
+      "公司照片/1.png",
+      "企业资料!C3:C18"
+    ],
+    "primary_cta_label": "Explore Evaporator Systems",
+    "primary_cta_target": "/products"
+  },
+  {
+    "banner_id": "banner-2",
+    "message_role": "custom-engineering-fabrication",
+    "headline": "Titanium, Duplex 2205 & 316L Custom Fabrication",
+    "supporting_copy": "Precision stainless vessels welded on 1 automated and 2 custom lines in Lu'an with pilot testing, third-party inspection and full FAT.",
+    "evidence_refs": [
+      "banner图/2.jpg",
+      "产品信息!G4:G7",
+      "公司照片/人物设备自然精修-2.png"
+    ],
+    "primary_cta_label": "Launch 3D Configurator",
+    "primary_cta_target": "/#interactive-3d-simulator"
+  },
+  {
+    "banner_id": "banner-3",
+    "message_role": "proven-high-salt-delivery",
+    "headline": "Proven High-Salt Wastewater & Salt Recovery Plants",
+    "supporting_copy": "Multi-tower crystallization installations operating across electronics, battery metallurgy, agrochemical, FGD power plants and overseas FAT dispatches.",
+    "evidence_refs": [
+      "banner图/3.jpg",
+      "https://www.ahrunen.com/case/",
+      "detail_116 Russia Export"
+    ],
+    "primary_cta_label": "View Engineering Cases",
+    "primary_cta_target": "/cases"
+  }
+]

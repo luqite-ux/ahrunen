@@ -1,0 +1,210 @@
+{
+  "id": "ref-antigravity",
+  "requestedUrl": "https://antigravity.google/",
+  "status": 200,
+  "finalUrl": "https://antigravity.google/",
+  "metrics": {
+    "title": "Google Antigravity",
+    "lang": "en-US",
+    "bodyBg": "rgba(0, 0, 0, 0)",
+    "bodyFont": "\"Google Sans Flex\", \"Google Sans\", sans-serif",
+    "bodySize": "16px",
+    "scrollHeight": 10560,
+    "scrollWidth": 1440,
+    "canvases": 1,
+    "forms": 1,
+    "navLinks": [
+      {
+        "text": "Press Guidelines",
+        "href": "/press"
+      },
+      {
+        "text": "Pricing",
+        "href": "/pricing"
+      },
+      {
+        "text": "Enterprise",
+        "href": "/use-cases/enterprise"
+      },
+      {
+        "text": "Open web app",
+        "href": "https://antigravity.google.com"
+      },
+      {
+        "text": "Download",
+        "href": "/download"
+      },
+      {
+        "text": "Open web appWeb app",
+        "href": "https://antigravity.google.com"
+      },
+      {
+        "text": "See overview",
+        "href": "/product"
+      },
+      {
+        "text": "Antigravity App",
+        "href": "/product/antigravity-2"
+      },
+      {
+        "text": "Antigravity Extensions",
+        "href": "/docs/ide/extensions"
+      },
+      {
+        "text": "Antigravity CLI",
+        "href": "/product/antigravity-cli"
+      },
+      {
+        "text": "Antigravity IDE",
+        "href": "/product/antigravity-ide"
+      },
+      {
+        "text": "Antigravity SDK",
+        "href": "/product/antigravity-sdk"
+      },
+      {
+        "text": "See overview",
+        "href": "/use-cases"
+      },
+      {
+        "text": "Frontend Development",
+        "href": "/use-cases/frontend"
+      },
+      {
+        "text": "Full-Stack Development",
+        "href": "/use-cases/fullstack"
+      },
+      {
+        "text": "Legacy & Codebase Migrations",
+        "href": "/use-cases/legacy-migrations"
+      },
+      {
+        "text": "Technical Debt & Backlog Burndown",
+        "href": "/use-cases/tech-debt"
+      },
+      {
+        "text": "Automated Testing & QA Verification",
+        "href": "/use-cases/automated-testing"
+      },
+      {
+        "text": "Incident Triage & Root Cause Analysis",
+        "href": "/use-cases/incident-triage"
+      },
+      {
+        "text": "Data Pipelines & SQL Engineering",
+        "href": "/use-cases/data-pipelines"
+      },
+      {
+        "text": "Developer Onboarding & Architecture",
+        "href": "/use-cases/onboarding-architecture"
+      },
+      {
+        "text": "Full-Stack Prototyping",
+        "href": "/use-cases/fullstack-prototyping"
+      },
+      {
+        "text": "Enterprise Architecture & Strategy",
+        "href": "/use-cases/enterprise-architecture"
+      }
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Experience liftoff with the next-gen agent platform Experience liftoff with the next-gen agent platform",
+        "fontSize": "80px",
+        "fontFamily": "\"Google Sans Flex\", \"Google Sans\", sans-serif",
+        "color": "rgb(18, 19, 23)"
+      },
+      {
+        "tag": "H2",
+        "text": "Built for developers for the agent-first era",
+        "fontSize": "42px",
+        "fontFamily": "\"Google Sans Flex\", \"Google Sans\", sans-serif",
+        "color": "rgb(18, 19, 23)"
+      },
+      {
+        "tag": "H2",
+        "text": "Stay in sync with Google Antigravity",
+        "fontSize": "42px",
+        "fontFamily": "\"Google Sans Flex\", \"Google Sans\", sans-serif",
+        "color": "rgb(18, 19, 23)"
+      }
+    ],
+    "sections": [
+      {
+        "id": "",
+        "cls": "welcome-wrapper astro-lcdefpme",
+        "heading": "Experience liftoff with the next-gen agent platform\nExperience liftoff with the ",
+        "bg": "rgba(0, 0, 0, 0)",
+        "padTop": "0px",
+        "padBottom": "0px"
+      },
+      {
+        "id": "youtube-video-section",
+        "cls": "landing-video-section astro-lcdefpme astro-4xhi77lm",
+        "heading": "",
+        "bg": "rgba(0, 0, 0, 0)",
+        "padTop": "0px",
+        "padBottom": "0px"
+      },
+      {
+        "id": "",
+        "cls": "agent-first-section astro-73zxsoak",
+        "heading": "",
+        "bg": "rgba(0, 0, 0, 0)",
+        "padTop": "120px",
+        "padBottom": "88px"
+      },
+      {
+        "id": "",
+        "cls": "feature-explorer-section  astro-hkzvdn3m",
+        "heading": "",
+        "bg": "rgba(0, 0, 0, 0)",
+        "padTop": "120px",
+        "padBottom": "120px"
+      },
+      {
+        "id": "",
+        "cls": "landing-use-case-section astro-gk6ge62r",
+        "heading": "Built for developers\nfor the agent-first era",
+        "bg": "rgba(0, 0, 0, 0)",
+        "padTop": "72px",
+        "padBottom": "120px"
+      },
+      {
+        "id": "",
+        "cls": "try-solutions-section astro-t24vh7ys",
+        "heading": "",
+        "bg": "rgba(0, 0, 0, 0)",
+        "padTop": "55px",
+        "padBottom": "55px"
+      },
+      {
+        "id": "",
+        "cls": "landing-latest-blogs astro-m5y766cv",
+        "heading": "",
+        "bg": "rgba(0, 0, 0, 0)",
+        "padTop": "72px",
+        "padBottom": "0px"
+      },
+      {
+        "id": "newsletter",
+        "cls": "landing-newsletter-section astro-lcdefpme",
+        "heading": "Stay in sync with Google Antigravity",
+        "bg": "rgba(0, 0, 0, 0)",
+        "padTop": "72px",
+        "padBottom": "72px"
+      },
+      {
+        "id": "download-section",
+        "cls": "download-section-container download-section-container--mobile-desktop-only astro",
+        "heading": "",
+        "bg": "rgba(0, 0, 0, 0)",
+        "padTop": "0px",
+        "padBottom": "0px"
+      }
+    ]
+  },
+  "desktopShot": "D:\\Cursor\\Grand\\dulizhan\\ahrunen\\deliverables\\blueprint-evidence\\ref-antigravity-desktop.png",
+  "desktopShotSha256": "2f64703734bee4458cbe63c100d79926f8a825dc067925cf25a7b6082b7ce32c"
+}

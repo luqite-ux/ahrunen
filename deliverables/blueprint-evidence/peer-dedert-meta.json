@@ -1,0 +1,123 @@
+{
+  "id": "peer-dedert",
+  "requestedUrl": "https://www.dedert.com/evaporation/",
+  "status": 200,
+  "finalUrl": "https://www.andritz.com/separation-en",
+  "metrics": {
+    "title": "ANDRITZ Separation",
+    "lang": "en",
+    "bodyBg": "rgb(244, 244, 244)",
+    "bodyFont": "Gilroy-Regular, sans-serif",
+    "scrollHeight": 11070,
+    "scrollWidth": 1440,
+    "navLinks": [],
+    "headings": [
+      {
+        "tag": "H2",
+        "text": "Separation",
+        "fontSize": "144px",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "H1",
+        "text": "The right solution for any separation challenge",
+        "fontSize": "48px",
+        "color": "rgb(0, 58, 112)"
+      },
+      {
+        "tag": "H2",
+        "text": "Increase efficiency",
+        "fontSize": "36px",
+        "color": "rgb(0, 58, 112)"
+      },
+      {
+        "tag": "H2",
+        "text": "Lower costs",
+        "fontSize": "36px",
+        "color": "rgb(0, 58, 112)"
+      },
+      {
+        "tag": "H2",
+        "text": "Waste nothing",
+        "fontSize": "36px",
+        "color": "rgb(0, 58, 112)"
+      },
+      {
+        "tag": "H2",
+        "text": "Solutions for any separation challenge",
+        "fontSize": "72px",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "H2",
+        "text": "Innovation in action",
+        "fontSize": "72px",
+        "color": "rgb(0, 58, 112)"
+      },
+      {
+        "tag": "H2",
+        "text": "Small-scale spray dryer for R&D, scale-up, and small-scale production",
+        "fontSize": "36px",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "H2",
+        "text": "Helix dryer for battery recycling",
+        "fontSize": "36px",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "H2",
+        "text": "The MiningMaster ME4",
+        "fontSize": "36px",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "H2",
+        "text": "ACE for phosphoric acid plants solutions",
+        "fontSize": "36px",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "H2",
+        "text": "ARGOS – AI-based measurements",
+        "fontSize": "36px",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "H2",
+        "text": "Latest updates",
+        "fontSize": "72px",
+        "color": "rgb(0, 58, 112)"
+      },
+      {
+        "tag": "H1",
+        "text": "Real stories. Real impact.",
+        "fontSize": "72px",
+        "color": "rgb(0, 58, 112)"
+      },
+      {
+        "tag": "H2",
+        "text": "The right solution for any separation challenge",
+        "fontSize": "72px",
+        "color": "rgb(0, 58, 112)"
+      },
+      {
+        "tag": "H1",
+        "text": "Hear it from our customers",
+        "fontSize": "72px",
+        "color": "rgb(0, 58, 112)"
+      },
+      {
+        "tag": "H1",
+        "text": "Frequently asked questions",
+        "fontSize": "72px",
+        "color": "rgb(0, 58, 112)"
+      }
+    ]
+  },
+  "desktopShot": "D:\\Cursor\\Grand\\dulizhan\\ahrunen\\deliverables\\blueprint-evidence\\peer-dedert-desktop.png",
+  "desktopShotSha256": "fb134982062cb4fd93ddf962038f84ea21df1aa1a87a086d84122e3c1cb3d998",
+  "mobileShot": "D:\\Cursor\\Grand\\dulizhan\\ahrunen\\deliverables\\blueprint-evidence\\peer-dedert-mobile390.png",
+  "mobileShotSha256": "7363e58f2673a626b28889cf2e8e2f48ce8d7e7eac924f502789da7e695b32cc"
+}

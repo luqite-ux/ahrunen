@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-03T07:50:00.000Z",
+  "source": "live headless Playwright Chromium verification",
+  "browserShot": "deliverables/blueprint-evidence/peer-aquatech-desktop.png",
+  "browserShotSha256": "c5675ed6183b62e9b9aa328fa7a17d03fc4c5de7ad4383385f66405366a6db63",
+  "id": "aquatech",
+  "name": "Aquatech International",
+  "country": "United States",
+  "home": "https://www.aquatech.com/",
+  "products": "https://www.aquatech.com/",
+  "homeSections": [
+    "process-challenge-hero",
+    "water-technologies",
+    "industries-served",
+    "case-proof",
+    "news",
+    "contact"
+  ],
+  "navigation": [
+    "What We Do",
+    "Industries",
+    "Our Work",
+    "News",
+    "Contact"
+  ],
+  "productTaxonomy": [
+    "Evaporation & Crystallization",
+    "Zero Liquid Discharge",
+    "Brine Concentration"
+  ],
+  "observations": [
+    "Clean white canvas paired with bold typographic statements and crisp industry pathways.",
+    "Navigates directly between What We Do, Industries, Our Work (cases), News, and Contact.",
+    "Connects evaporation and crystallization capabilities cleanly to downstream industrial challenges."
+  ],
+  "adopt": [
+    "Clean pure white breathing room and typographic hierarchy",
+    "Our Work / Case Proof integration"
+  ],
+  "reject": [
+    "Swirling curved masks, third-party imagery, mineral security copy, and unsupported global offices."
+  ]
+}

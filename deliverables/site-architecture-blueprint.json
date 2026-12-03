@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 1,
+  "templateFamily": "industrial-machinery",
+  "navigation": [
+    {
+      "label": "Home",
+      "route": "/",
+      "level": 1,
+      "source": "Owner mandate & industrial B2B IA",
+      "referencePeer": "aquatech.com"
+    },
+    {
+      "label": "Products",
+      "route": "/products",
+      "level": 1,
+      "source": "Owner mandate & industrial B2B IA",
+      "referencePeer": "saltworkstech.com"
+    },
+    {
+      "label": "Cases",
+      "route": "/cases",
+      "level": 1,
+      "source": "Owner mandate & industrial B2B IA",
+      "referencePeer": "h2o-de.com"
+    },
+    {
+      "label": "Applications",
+      "route": "/applications",
+      "level": 1,
+      "source": "Owner mandate & industrial B2B IA",
+      "referencePeer": "h2o-de.com"
+    },
+    {
+      "label": "Quality",
+      "route": "/quality",
+      "level": 1,
+      "source": "Owner mandate & industrial B2B IA",
+      "referencePeer": "condorchem.com"
+    },
+    {
+      "label": "About",
+      "route": "/about",
+      "level": 1,
+      "source": "Owner mandate & industrial B2B IA",
+      "referencePeer": "saltworkstech.com"
+    },
+    {
+      "label": "News",
+      "route": "/news",
+      "level": 1,
+      "source": "Owner mandate & industrial B2B IA",
+      "referencePeer": "aquatech.com"
+    },
+    {
+      "label": "Contact",
+      "route": "/contact",
+      "level": 1,
+      "source": "Owner mandate & industrial B2B IA",
+      "referencePeer": "condorchem.com"
+    }
+  ],
+  "productTaxonomy": [
+    {
+      "customerProduct": "MVR Evaporator System & ANRE-MVR1.5T/3.5T",
+      "category": "MVR Evaporators",
+      "route": "/products?category=mvr-evaporators",
+      "source": "企业资料!C8 & www.ahrunen.com/product/11"
+    },
+    {
+      "customerProduct": "Double-Effect, Triple-Effect & Forced-Circulation Crystallizers",
+      "category": "Multi-Effect Evaporators",
+      "route": "/products?category=multi-effect-evaporators",
+      "source": "企业资料!C8 & www.ahrunen.com/product/10"
+    },
+    {
+      "customerProduct": "TVR Four-Effect & Double-Effect Falling-Film Evaporators",
+      "category": "TVR Evaporators",
+      "route": "/products?category=tvr-evaporators",
+      "source": "www.ahrunen.com/product/12"
+    },
+    {
+      "customerProduct": "Extraction & Concentration & Solvent Recovery Units",
+      "category": "Extraction & Concentration Systems",
+      "route": "/products?category=extraction-concentration",
+      "source": "企业资料!C8 & www.ahrunen.com/product/13"
+    }
+  ],
+  "homepageSections": [
+    {
+      "sectionId": "hero",
+      "type": "hero",
+      "informationGain": "Identify Anhui Runen manufacturer positioning across MVR, Multi-Effect, TVR and Extraction Systems using all 3 customer Banner visuals",
+      "purpose": "Resolve buyer procurement question for hero",
+      "factSource": "3 supplied 3840x1600 Banner photos + Count-Up verified metrics",
+      "contentType": "hero",
+      "desktopStrategy": "Per-slide safe-area DOM text (1:left, 2:right w-fit, 3:left) + full image clarity; no dark veil",
+      "mobile390Strategy": "Stack unobscured banner above clean copy + CTA on 390px",
+      "componentDecision": "Custom React/Next.js + pure #ffffff layout; interactive-3d uses procedural Three.js",
+      "referencePeers": [
+        "condorchem.com"
+      ]
+    },
+    {
+      "sectionId": "interactive-3d-simulator",
+      "type": "interactive-3d",
+      "informationGain": "Run procedural Three.js 3/4 isometric MVR/Multi-Effect ZLD process demo with live capacity & alloy controls feeding RFQ prefill",
+      "purpose": "Resolve buyer procurement question for interactive-3d-simulator",
+      "factSource": "Owner 3D requirement + Excel 50-30,000 kg/h & TA2/2205/316L/304 parameters",
+      "contentType": "interactive-3d",
+      "desktopStrategy": "Feathered Three.js canvas seamlessly integrated on pure #ffffff stage + 4-step bar + parameter controls",
+      "mobile390Strategy": "Responsive aspect stage + stacked parameter pills + WebGL/reduced-motion SVG fallback",
+      "componentDecision": "Custom React/Next.js + pure #ffffff layout; interactive-3d uses procedural Three.js",
+      "referencePeers": [
+        "saltworkstech.com"
+      ]
+    },
+    {
+      "sectionId": "category-taxonomy",
+      "type": "product-category-grid",
+      "informationGain": "Compare the 4 evaporation technologies (MVR, Multi-Effect, TVR, Extraction) and enter scoped catalogs",
+      "purpose": "Resolve buyer procurement question for category-taxonomy",
+      "factSource": "Workbook C8 + 产品优化 4 renders + www.ahrunen.com/product/10..13",
+      "contentType": "product-category-grid",
+      "desktopStrategy": "4 pure-white cards with object-contain machinery images + direct category routes",
+      "mobile390Strategy": "2x2 or clean 1-col contain cards linking to real non-empty categories",
+      "componentDecision": "Custom React/Next.js + pure #ffffff layout; interactive-3d uses procedural Three.js",
+      "referencePeers": [
+        "saltworkstech.com"
+      ]
+    },
+    {
+      "sectionId": "featured-products-matrix",
+      "type": "product-grid",
+      "informationGain": "Filter and inspect all 8 equipment models with real kg/h flow rate, weight, alloys and MOQ comparison",
+      "purpose": "Resolve buyer procurement question for featured-products-matrix",
+      "factSource": "Workbook 产品信息 + ANRE-MVR1.5T/3.5T + TVR + Forced-Circulation models",
+      "contentType": "product-grid",
+      "desktopStrategy": "Interactive capacity/alloy filter pills + clean card grid + horizontal engineering comparison table",
+      "mobile390Strategy": "Single-column cards + horizontally scrollable spec matrix on 390px",
+      "componentDecision": "Custom React/Next.js + pure #ffffff layout; interactive-3d uses procedural Three.js",
+      "referencePeers": [
+        "condorchem.com"
+      ]
+    },
+    {
+      "sectionId": "industry-applications",
+      "type": "application-grid",
+      "informationGain": "Map evaporator technologies to 8 evidenced industrial sectors and verified client names",
+      "purpose": "Resolve buyer procurement question for industry-applications",
+      "factSource": "Workbook + www.ahrunen.com cooperative brands (Foxconn, Infineon, Tianneng, Camel, Longking, China Salt)",
+      "contentType": "application-grid",
+      "desktopStrategy": "Editorial multi-industry grid pairing real client scenarios and partner wall strip",
+      "mobile390Strategy": "Clean 1-col/2-col sector cards on pure #ffffff with partner badges",
+      "componentDecision": "Custom React/Next.js + pure #ffffff layout; interactive-3d uses procedural Three.js",
+      "referencePeers": [
+        "h2o-de.com"
+      ]
+    },
+    {
+      "sectionId": "cases-showcase",
+      "type": "case-studies",
+      "informationGain": "Inspect real field installations and Russia FAT & flatbed export deliveries without watermarks",
+      "purpose": "Resolve buyer procurement question for cases-showcase",
+      "factSource": "Clean project photos detail_85, 32, 45, 34, 38, 115, 116",
+      "contentType": "case-studies",
+      "desktopStrategy": "Asymmetric project gallery cards linking to /cases and /cases/[slug]",
+      "mobile390Strategy": "Single-column photo-first project cards with clear capacity & industry tags",
+      "componentDecision": "Custom React/Next.js + pure #ffffff layout; interactive-3d uses procedural Three.js",
+      "referencePeers": [
+        "aquatech.com"
+      ]
+    },
+    {
+      "sectionId": "factory-capability",
+      "type": "capability-media",
+      "informationGain": "Verify in-house machining, welding, 1 automated + 2 custom lines, 20 sets/yr output & R&D institutions",
+      "purpose": "Resolve buyer procurement question for factory-capability",
+      "factSource": "Workbook C15:C18 + 6 retouched workshop PNGs + USTC/HFUT/HFGMRI collaborations",
+      "contentType": "capability-media",
+      "desktopStrategy": "Wide workshop gallery paired with equipment table (W11-20*2200, QC12Y, YC-300TSR)",
+      "mobile390Strategy": "Workshop media above structured fabrication capability list",
+      "componentDecision": "Custom React/Next.js + pure #ffffff layout; interactive-3d uses procedural Three.js",
+      "referencePeers": [
+        "h2o-de.com"
+      ]
+    },
+    {
+      "sectionId": "certifications-wall",
+      "type": "trust-strip",
+      "informationGain": "Display all 15 individual patents, software copyrights, ISO 9001, High-Tech Enterprise & License cleanly",
+      "purpose": "Resolve buyer procurement question for certifications-wall",
+      "factSource": "Local PDFs + 13 clean/cropped certificates from ahrunen.com/about/8",
+      "contentType": "trust-strip",
+      "desktopStrategy": "Uniform 3/5-col crisp document frame grid with certificate number + zoom lightbox (NO expiry claim)",
+      "mobile390Strategy": "2-col crisp grid with full lightbox preview & zero clipping",
+      "componentDecision": "Custom React/Next.js + pure #ffffff layout; interactive-3d uses procedural Three.js",
+      "referencePeers": [
+        "condorchem.com"
+      ]
+    },
+    {
+      "sectionId": "quality-assurance",
+      "type": "quality-process",
+      "informationGain": "Review neutral PMI testing, NDT welding, hydrostatic check and client FAT process without warranty promises",
+      "purpose": "Resolve buyer procurement question for quality-assurance",
+      "factSource": "Workbook FAQ!B26:D29 excluding B30:D30",
+      "contentType": "quality-process",
+      "desktopStrategy": "Four-stage linear engineering QC rail on pure #ffffff canvas",
+      "mobile390Strategy": "Vertical 4-step inspection timeline with neutral post-delivery support",
+      "componentDecision": "Custom React/Next.js + pure #ffffff layout; interactive-3d uses procedural Three.js",
+      "referencePeers": [
+        "condorchem.com"
+      ]
+    },
+    {
+      "sectionId": "faq",
+      "type": "faq",
+      "informationGain": "Answer 22 sourced procurement questions on sizing, lab/pilot skids, lead times and factory inspection",
+      "purpose": "Resolve buyer procurement question for faq",
+      "factSource": "Workbook FAQ!A4:D29 minus row 30",
+      "contentType": "faq",
+      "desktopStrategy": "Two-column sticky intro + 4-group single-open accessible accordion",
+      "mobile390Strategy": "Compact stacked accordion with full keyboard support",
+      "componentDecision": "Custom React/Next.js + pure #ffffff layout; interactive-3d uses procedural Three.js",
+      "referencePeers": [
+        "condorchem.com"
+      ]
+    },
+    {
+      "sectionId": "news-preview",
+      "type": "news",
+      "informationGain": "Expose backend CMS News route strictly labeled 'News' with honest empty state until real releases publish",
+      "purpose": "Resolve buyer procurement question for news-preview",
+      "factSource": "Policy UI-NEWS-LABEL-STANDARD + zero demo news",
+      "contentType": "news",
+      "desktopStrategy": "Minimalist News header + backend CMS status panel linking to /news",
+      "mobile390Strategy": "Compact stacked News card",
+      "componentDecision": "Custom React/Next.js + pure #ffffff layout; interactive-3d uses procedural Three.js",
+      "referencePeers": [
+        "aquatech.com"
+      ]
+    },
+    {
+      "sectionId": "rfq-contact",
+      "type": "form",
+      "informationGain": "Capture parameter-linked RFQ (pre-filled from 3D configurator) with 4 required fields + 4-digit image CAPTCHA",
+      "purpose": "Resolve buyer procurement question for rfq-contact",
+      "factSource": "Contact facts (+86-13605605677, +86-564-3269505, Lu'an Park) + CAPTCHA contract",
+      "contentType": "form",
+      "desktopStrategy": "Split contact coordinates + pure-white parametric RFQ form",
+      "mobile390Strategy": "Full-width stacked form + click-to-call bar",
+      "componentDecision": "Custom React/Next.js + pure #ffffff layout; interactive-3d uses procedural Three.js",
+      "referencePeers": [
+        "condorchem.com"
+      ]
+    }
+  ],
+  "minimumEffectiveSections": 8,
+  "actualEffectiveSections": 12
+}

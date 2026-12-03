@@ -1,0 +1,214 @@
+{
+  "id": "peer-condorchem",
+  "requestedUrl": "https://condorchem.com/en/vacuum-evaporators/",
+  "status": 200,
+  "finalUrl": "https://condorchem.com/en/vacuum-evaporators/",
+  "metrics": {
+    "title": "Industrial vacuum evaporators for wastewater treatment",
+    "lang": "en",
+    "bodyBg": "rgb(255, 255, 255)",
+    "bodyFont": "Helvetica, Arial, sans-serif",
+    "bodySize": "18px",
+    "scrollHeight": 9998,
+    "scrollWidth": 1440,
+    "canvases": 0,
+    "forms": 1,
+    "navLinks": [
+      {
+        "text": "Condorchem Enviro Solutions",
+        "href": "https://condorchem.com/en/"
+      },
+      {
+        "text": "COMPANY",
+        "href": "#"
+      },
+      {
+        "text": "Condorchem Enviro Solutions",
+        "href": "https://condorchem.com/en/company/"
+      },
+      {
+        "text": "R&D Commitment",
+        "href": "https://condorchem.com/en/rd-commitment/"
+      },
+      {
+        "text": "Team",
+        "href": "https://condorchem.com/en/team/"
+      },
+      {
+        "text": "TECHNOLOGIES",
+        "href": "#"
+      },
+      {
+        "text": "Water treatmentTechnologies for industrial wastewater treatments",
+        "href": "#"
+      },
+      {
+        "text": "Industrial vacuum evaporators for wastewater treatment",
+        "href": "https://condorchem.com/en/vacuum-evaporators/"
+      },
+      {
+        "text": "Industrial vacuum crystallizers for wastewater treatment and ZLD",
+        "href": "https://condorchem.com/en/crystallizers-zld/"
+      },
+      {
+        "text": "Atmospheric evaporators for wastewater treatment",
+        "href": "https://condorchem.com/en/vacuum-evaporators/atmospheric/"
+      },
+      {
+        "text": "Screw press",
+        "href": "https://condorchem.com/en/screw-press-sludge-dewatering/"
+      },
+      {
+        "text": "Biological wastewater treatment plants and reactors",
+        "href": "https://condorchem.com/en/biological-wastewater-treatment-plant/"
+      },
+      {
+        "text": "Reverse osmosis system for industrial wastewater treatment",
+        "href": "https://condorchem.com/en/reverse-osmosis/"
+      },
+      {
+        "text": "Microfiltration, ultrafiltration and nanofiltration membranes",
+        "href": "https://condorchem.com/en/micro-filtration-ultra-filtration-nano-filtration/"
+      },
+      {
+        "text": "Physical-chemical wastewater treatment plants",
+        "href": "https://condorchem.com/en/physical-chemical-purificators/"
+      }
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "WASTEWATER EVAPORATOR MANUFACTURER – Envidest series",
+        "fontSize": "36px",
+        "fontFamily": "Helvetica, Arial, sans-serif",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "H2",
+        "text": "OUR RANGE OF WASTEWATER EVAPORATORS",
+        "fontSize": "33px",
+        "fontFamily": "Helvetica, Arial, sans-serif",
+        "color": "rgb(71, 71, 71)"
+      },
+      {
+        "tag": "H2",
+        "text": "Summary table of our models",
+        "fontSize": "33px",
+        "fontFamily": "Helvetica, Arial, sans-serif",
+        "color": "rgb(71, 71, 71)"
+      },
+      {
+        "tag": "H2",
+        "text": "CUSTOM DESIGN",
+        "fontSize": "33px",
+        "fontFamily": "Helvetica, Arial, sans-serif",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "H2",
+        "text": "OUR WASTEWATER EVAPORATOR MODELS",
+        "fontSize": "33px",
+        "fontFamily": "Helvetica, Arial, sans-serif",
+        "color": "rgb(71, 71, 71)"
+      },
+      {
+        "tag": "H2",
+        "text": "VACUUM EVAPORATION IN ZERO-LIQUID-DISCHARGE APPLICATIONS",
+        "fontSize": "33px",
+        "fontFamily": "Helvetica, Arial, sans-serif",
+        "color": "rgb(71, 71, 71)"
+      },
+      {
+        "tag": "H2",
+        "text": "KNOWLEDGE CENTER",
+        "fontSize": "33px",
+        "fontFamily": "Helvetica, Arial, sans-serif",
+        "color": "rgb(71, 71, 71)"
+      }
+    ],
+    "sections": [
+      {
+        "id": "",
+        "cls": "info-block info-block--bg-white",
+        "heading": "OUR RANGE OF WASTEWATER EVAPORATORS",
+        "bg": "rgb(255, 255, 255)",
+        "padTop": "0px",
+        "padBottom": "0px"
+      },
+      {
+        "id": "",
+        "cls": "info-block info-block--bg-white",
+        "heading": "",
+        "bg": "rgb(255, 255, 255)",
+        "padTop": "0px",
+        "padBottom": "0px"
+      },
+      {
+        "id": "",
+        "cls": "info-block info-block--bg-white",
+        "heading": "Summary table of our models",
+        "bg": "rgb(255, 255, 255)",
+        "padTop": "0px",
+        "padBottom": "0px"
+      },
+      {
+        "id": "",
+        "cls": "info-block info-block--bg-blue",
+        "heading": "CUSTOM DESIGN",
+        "bg": "rgb(3, 114, 166)",
+        "padTop": "1px",
+        "padBottom": "55px"
+      },
+      {
+        "id": "",
+        "cls": "info-block info-block--bg-white",
+        "heading": "OUR WASTEWATER EVAPORATOR MODELS",
+        "bg": "rgb(255, 255, 255)",
+        "padTop": "0px",
+        "padBottom": "0px"
+      },
+      {
+        "id": "",
+        "cls": "info-block info-block--bg-white",
+        "heading": "ELECTRIC HEAT PUMP EVAPORATORS",
+        "bg": "rgb(255, 255, 255)",
+        "padTop": "0px",
+        "padBottom": "0px"
+      },
+      {
+        "id": "",
+        "cls": "info-block info-block--bg-gray",
+        "heading": "ELECTRIC EVAPORATORS BY MECHANICAL VAPOR RECOMPRESSION",
+        "bg": "rgb(238, 238, 238)",
+        "padTop": "1px",
+        "padBottom": "55px"
+      },
+      {
+        "id": "",
+        "cls": "info-block info-block--bg-white",
+        "heading": "MULTIPLE-EFFECT THERMAL EVAPORATORS",
+        "bg": "rgb(255, 255, 255)",
+        "padTop": "0px",
+        "padBottom": "0px"
+      },
+      {
+        "id": "",
+        "cls": "info-block info-block--bg-white",
+        "heading": "VACUUM EVAPORATION IN ZERO-LIQUID-DISCHARGE APPLICATIONS",
+        "bg": "rgb(255, 255, 255)",
+        "padTop": "0px",
+        "padBottom": "0px"
+      },
+      {
+        "id": "",
+        "cls": "info-block info-block--bg-white",
+        "heading": "KNOWLEDGE CENTER",
+        "bg": "rgb(255, 255, 255)",
+        "padTop": "0px",
+        "padBottom": "0px"
+      }
+    ]
+  },
+  "desktopShot": "D:\\Cursor\\Grand\\dulizhan\\ahrunen\\deliverables\\blueprint-evidence\\peer-condorchem-desktop.png",
+  "desktopShotSha256": "61b67213b52647bc7030ee1b9b05a63016152b6e6ad943ed7453a8549d67d5a0"
+}

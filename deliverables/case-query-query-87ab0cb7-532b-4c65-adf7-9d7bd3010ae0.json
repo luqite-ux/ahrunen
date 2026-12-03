@@ -1,0 +1,45 @@
+{
+  "context": {
+    "projectId": "project-b5fe3596-a9cd-4fb1-a5b8-24bc1601adaa",
+    "runId": "run-4146cda5-ad95-4fba-94a7-2b2e7f91dca6",
+    "purpose": "build"
+  },
+  "localRequestId": "query-87ab0cb7-532b-4c65-adf7-9d7bd3010ae0",
+  "request": {
+    "match": "fuzzy",
+    "sort": "relevance",
+    "limit": "10",
+    "query": "evaporator industrial cooling ZLD equipment"
+  },
+  "at": "2026-12-02T23:41:09.615Z",
+  "status": 200,
+  "response": {
+    "total": 0,
+    "limit": 10,
+    "items": [],
+    "meta": {
+      "searchVersion": "fuzzy-v2",
+      "normalizedIndustry": null,
+      "normalizedRegion": null,
+      "normalizedSort": "relevance",
+      "concepts": [
+        "evaporator",
+        "cooling",
+        "zld"
+      ],
+      "rawTerms": [
+        "evaporator",
+        "cooling",
+        "zld"
+      ],
+      "ignoredGenericTerms": true,
+      "matchDetails": [],
+      "experimental": true,
+      "requestId": "query-87ab0cb7-532b-4c65-adf7-9d7bd3010ae0",
+      "traceStatus": "recorded",
+      "responseHash": "fdc86dfd27f25115c86b50f9aa564e7a18cce51db27901b96382080afd78d0a3",
+      "contextStatus": "linked",
+      "transport": "mcp"
+    }
+  }
+}

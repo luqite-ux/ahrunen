@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-03T07:50:00.000Z",
+  "source": "live headless Playwright Chromium verification",
+  "browserShot": "deliverables/blueprint-evidence/peer-saltworks-desktop.png",
+  "browserShotSha256": "84146202cf2ec928861424a664137ae3a962137d9e8ee1b9db920af0b6da1178",
+  "id": "saltworks",
+  "name": "Saltworks Technologies",
+  "country": "Canada",
+  "home": "https://www.saltworkstech.com/",
+  "products": "https://www.saltworkstech.com/technology/evaporators-crystallizers/",
+  "homeSections": [
+    "industrial-brine-hero",
+    "system-finder",
+    "evaporator-crystallizer-portfolio",
+    "applications",
+    "project-showcase",
+    "spec-sheets",
+    "rfq"
+  ],
+  "navigation": [
+    "Products & Systems",
+    "Services",
+    "Applications",
+    "Knowledge",
+    "About",
+    "News",
+    "Contact"
+  ],
+  "productTaxonomy": [
+    "SaltMaker MVR (Electric)",
+    "MSF / Multi-Effect (Thermal)",
+    "Chilled Crystallizers"
+  ],
+  "observations": [
+    "Pure white top navigation pairs Product & Systems mega-menu directly with Applications, Knowledge, News and Contact.",
+    "Separates MVR electric systems vs thermal single/multi-effect systems in clean comparison structure.",
+    "Highlights modular industrial plant photography alongside technical application guides."
+  ],
+  "adopt": [
+    "MVR vs Multi-Effect vs Thermal separation taxonomy",
+    "Clean white header bar + direct Contact/Quote CTA",
+    "Modular plant showcase"
+  ],
+  "reject": [
+    "SaltMaker / HydraOS product names, lithium membrane claims, and competitor photography."
+  ]
+}

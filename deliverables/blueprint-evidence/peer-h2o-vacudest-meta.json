@@ -1,0 +1,160 @@
+{
+  "id": "peer-h2o-vacudest",
+  "requestedUrl": "https://www.h2o-de.com/en/",
+  "status": 200,
+  "finalUrl": "https://www.h2o-de.com/en",
+  "metrics": {
+    "title": "Wastewater treatment for the industry - H2O",
+    "lang": "en-gb",
+    "bodyBg": "rgb(255, 255, 255)",
+    "bodyFont": "Arial, sans-serif",
+    "scrollHeight": 6590,
+    "scrollWidth": 1440,
+    "navLinks": [
+      {
+        "text": "SOLUTIONS",
+        "href": "/en/solutions"
+      },
+      {
+        "text": "Surface Technology",
+        "href": "/en/solutions/surface-technology"
+      },
+      {
+        "text": "Painting pre-treatment",
+        "href": "/en/solutions/surface-technology/painting-pre-treatment"
+      },
+      {
+        "text": "Electroplating wastewater",
+        "href": "/en/solutions/surface-technology/electroplating-wastewater"
+      },
+      {
+        "text": "Wastewater from hardening plants",
+        "href": "/en/solutions/surface-technology/hardening-plants"
+      },
+      {
+        "text": "Aviation / MRO",
+        "href": "/en/solutions/aviation"
+      },
+      {
+        "text": "Automotive industry",
+        "href": "/en/solutions/automotive-industry"
+      },
+      {
+        "text": "Waste disposal / Recycling",
+        "href": "/en/solutions/waste-disposal-recycling"
+      },
+      {
+        "text": "Electronic devices",
+        "href": "/en/solutions/electronic-devices"
+      },
+      {
+        "text": "Metal working and processing",
+        "href": "/en/solutions/metalworking-and-processing"
+      },
+      {
+        "text": "Chemicals / Pharmaceuticals / Healthcare",
+        "href": "/en/solutions/chemicals-pharma-healthcare"
+      },
+      {
+        "text": "Energy generation / supply",
+        "href": "/en/solutions/energy"
+      },
+      {
+        "text": "Profitability",
+        "href": "/en/solutions/profitability"
+      },
+      {
+        "text": "Comparison to disposal of industrial wastewater",
+        "href": "/en/solutions/profitability/comparison-to-disposal-of-industrial-wastewater"
+      },
+      {
+        "text": "Comparison to alternative treatment methods",
+        "href": "/en/solutions/profitability/comparison-to-alternative-treatment-methods"
+      },
+      {
+        "text": "CONSULTING & ENGINEERING",
+        "href": "/en/consulting-and-engineering"
+      },
+      {
+        "text": "Wastewater consulting - we find your solution",
+        "href": "/en/consulting-and-engineering/wastewater-consulting"
+      },
+      {
+        "text": "Wastewater Analysis",
+        "href": "/en/consulting-and-engineering/wastewater-consulting/wastewater-analysis"
+      },
+      {
+        "text": "Planning wastewater solutions",
+        "href": "/en/consulting-and-engineering/wastewater-consulting/planning-wastewater-solutions"
+      },
+      {
+        "text": "Process optimisation",
+        "href": "/en/consulting-and-engineering/wastewater-consulting/planning-wastewater-solutions/process-optimisation"
+      },
+      {
+        "text": "VACUDEST wastewater evaporator with energy recycling",
+        "href": "/en/consulting-and-engineering/vacudest-wastewater-evaporator-with-energy-recycling"
+      },
+      {
+        "text": "Rely on German Engineering",
+        "href": "/en/consulting-and-engineering/quality"
+      },
+      {
+        "text": "Lifecycle Management",
+        "href": "/en/consulting-and-engineering/lifecycle-management"
+      },
+      {
+        "text": "Individual financing solutions",
+        "href": "/en/consulting-and-engineering/financing-solutions"
+      }
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "INDUSTRIAL WASTEWATER TREATMENT",
+        "fontSize": "45px",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "H2",
+        "text": "New from H2O",
+        "fontSize": "18px",
+        "color": "rgb(51, 51, 51)"
+      },
+      {
+        "tag": "H2",
+        "text": "INNOVATIVE LEADER IN TECHNOLOGY",
+        "fontSize": "28px",
+        "color": "rgb(0, 81, 146)"
+      },
+      {
+        "tag": "H2",
+        "text": "APPLICATION CENTRE FOR WASTEWATER-FREE PRODUCTION",
+        "fontSize": "28px",
+        "color": "rgb(0, 81, 146)"
+      },
+      {
+        "tag": "H2",
+        "text": "GERMAN ENGINEERING",
+        "fontSize": "28px",
+        "color": "rgb(0, 81, 146)"
+      },
+      {
+        "tag": "H2",
+        "text": "H2O SOLUTIONS: FROM PLANNING TO MAINTENANCE",
+        "fontSize": "28px",
+        "color": "rgb(0, 81, 146)"
+      },
+      {
+        "tag": "H2",
+        "text": "EFFICIENT WASTEWATER TREATMENT FOR YOUR INDUSTRIAL WASTEWATER",
+        "fontSize": "28px",
+        "color": "rgb(0, 81, 146)"
+      }
+    ]
+  },
+  "desktopShot": "D:\\Cursor\\Grand\\dulizhan\\ahrunen\\deliverables\\blueprint-evidence\\peer-h2o-vacudest-desktop.png",
+  "desktopShotSha256": "b9ca5b7cd287082704cbc7bea898d5fa73a422c584f721de6b0233f2b953d00f",
+  "mobileShot": "D:\\Cursor\\Grand\\dulizhan\\ahrunen\\deliverables\\blueprint-evidence\\peer-h2o-vacudest-mobile390.png",
+  "mobileShotSha256": "cd27d7012e24a682210c4fb463c3ce26646d3ddd8ecc7a0bcd639b012869b087"
+}

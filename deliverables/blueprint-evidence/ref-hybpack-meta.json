@@ -1,0 +1,219 @@
+{
+  "id": "ref-hybpack",
+  "requestedUrl": "https://www.hybpack.com/",
+  "status": 200,
+  "finalUrl": "https://www.hybpack.com/",
+  "metrics": {
+    "title": "Fully Automatic Strapping Machine Manufacturer in China | HYB",
+    "lang": "en",
+    "bodyBg": "rgb(255, 255, 255)",
+    "bodyFont": "Archivo, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", \"Noto Sans Devanagari\", system-ui, sans-serif",
+    "bodySize": "16px",
+    "scrollHeight": 9174,
+    "scrollWidth": 1440,
+    "canvases": 1,
+    "forms": 2,
+    "navLinks": [
+      {
+        "text": "Strapping machines since 2010",
+        "href": "/"
+      },
+      {
+        "text": "Machines",
+        "href": "/products"
+      },
+      {
+        "text": "Applications",
+        "href": "/applications"
+      },
+      {
+        "text": "Company",
+        "href": "/about"
+      },
+      {
+        "text": "Patents",
+        "href": "/patents"
+      },
+      {
+        "text": "FAQ",
+        "href": "/faq"
+      },
+      {
+        "text": "Downloads",
+        "href": "/downloads"
+      },
+      {
+        "text": "Contact",
+        "href": "/contact"
+      },
+      {
+        "text": "Get a quote",
+        "href": "/contact"
+      }
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Fully automatic strapping machines from our own factory",
+        "fontSize": "77.76px",
+        "fontFamily": "Archivo, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", \"Noto Sans Devanagari\", system-ui, sans-serif",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "H2",
+        "text": "Three ways to automate strapping",
+        "fontSize": "51.2px",
+        "fontFamily": "Archivo, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", \"Noto Sans Devanagari\", system-ui, sans-serif",
+        "color": "rgb(20, 26, 46)"
+      },
+      {
+        "tag": "H2",
+        "text": "Specifications taken from our own documents",
+        "fontSize": "51.2px",
+        "fontFamily": "Archivo, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", \"Noto Sans Devanagari\", system-ui, sans-serif",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "H2",
+        "text": "See the machines running",
+        "fontSize": "51.2px",
+        "fontFamily": "Archivo, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", \"Noto Sans Devanagari\", system-ui, sans-serif",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "H2",
+        "text": "Two brands, one factory",
+        "fontSize": "48px",
+        "fontFamily": "Archivo, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", \"Noto Sans Devanagari\", system-ui, sans-serif",
+        "color": "rgb(20, 26, 46)"
+      },
+      {
+        "tag": "H2",
+        "text": "Built for end-of-line packing",
+        "fontSize": "48px",
+        "fontFamily": "Archivo, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", \"Noto Sans Devanagari\", system-ui, sans-serif",
+        "color": "rgb(20, 26, 46)"
+      },
+      {
+        "tag": "H2",
+        "text": "Designed in Xiamen. Built in Zhangzhou.",
+        "fontSize": "48px",
+        "fontFamily": "Archivo, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", \"Noto Sans Devanagari\", system-ui, sans-serif",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "H2",
+        "text": "How we trade",
+        "fontSize": "48px",
+        "fontFamily": "Archivo, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", \"Noto Sans Devanagari\", system-ui, sans-serif",
+        "color": "rgb(20, 26, 46)"
+      },
+      {
+        "tag": "H2",
+        "text": "Before you ask",
+        "fontSize": "48px",
+        "fontFamily": "Archivo, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", \"Noto Sans Devanagari\", system-ui, sans-serif",
+        "color": "rgb(20, 26, 46)"
+      },
+      {
+        "tag": "H2",
+        "text": "Send your carton size and daily output",
+        "fontSize": "51.2px",
+        "fontFamily": "Archivo, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", \"Noto Sans Devanagari\", system-ui, sans-serif",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "sections": [
+      {
+        "id": "",
+        "cls": "bg-hero relative -mt-px overflow-hidden text-white",
+        "heading": "Fully automatic\nstrapping machines\nfrom our own factory",
+        "bg": "rgb(7, 11, 34)",
+        "padTop": "0px",
+        "padBottom": "0px"
+      },
+      {
+        "id": "",
+        "cls": "bg-paper pt-16",
+        "heading": "",
+        "bg": "rgb(244, 246, 249)",
+        "padTop": "64px",
+        "padBottom": "0px"
+      },
+      {
+        "id": "",
+        "cls": "bg-paper pb-24 pt-20 lg:pb-28",
+        "heading": "Three ways to automate strapping",
+        "bg": "rgb(244, 246, 249)",
+        "padTop": "80px",
+        "padBottom": "112px"
+      },
+      {
+        "id": "",
+        "cls": "bg-deep py-24 text-white lg:py-28",
+        "heading": "Specifications taken from our own documents",
+        "bg": "rgb(7, 11, 34)",
+        "padTop": "112px",
+        "padBottom": "112px"
+      },
+      {
+        "id": "videos",
+        "cls": "bg-abyss py-24 text-white lg:py-28",
+        "heading": "See the machines running",
+        "bg": "rgb(7, 11, 34)",
+        "padTop": "112px",
+        "padBottom": "112px"
+      },
+      {
+        "id": "",
+        "cls": "py-24 lg:py-28",
+        "heading": "Two brands, one factory",
+        "bg": "rgba(0, 0, 0, 0)",
+        "padTop": "112px",
+        "padBottom": "112px"
+      },
+      {
+        "id": "",
+        "cls": "bg-paper py-24 lg:py-28",
+        "heading": "Built for end-of-line packing",
+        "bg": "rgb(244, 246, 249)",
+        "padTop": "112px",
+        "padBottom": "112px"
+      },
+      {
+        "id": "",
+        "cls": "bg-deep relative overflow-hidden py-24 text-white lg:py-28",
+        "heading": "Designed in Xiamen. Built in Zhangzhou.",
+        "bg": "rgb(7, 11, 34)",
+        "padTop": "112px",
+        "padBottom": "112px"
+      },
+      {
+        "id": "",
+        "cls": "py-24",
+        "heading": "How we trade",
+        "bg": "rgba(0, 0, 0, 0)",
+        "padTop": "96px",
+        "padBottom": "96px"
+      },
+      {
+        "id": "",
+        "cls": "bg-paper py-24",
+        "heading": "Before you ask",
+        "bg": "rgb(244, 246, 249)",
+        "padTop": "96px",
+        "padBottom": "96px"
+      },
+      {
+        "id": "quote",
+        "cls": "bg-hero text-white",
+        "heading": "Send your carton size and daily output",
+        "bg": "rgb(7, 11, 34)",
+        "padTop": "0px",
+        "padBottom": "0px"
+      }
+    ]
+  },
+  "desktopShot": "D:\\Cursor\\Grand\\dulizhan\\ahrunen\\deliverables\\blueprint-evidence\\ref-hybpack-desktop.png",
+  "desktopShotSha256": "c317400807e800f409b922d1187673b5800a97768406d73b2b27cbdab9ed82a3"
+}

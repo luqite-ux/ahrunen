@@ -1,0 +1,61 @@
+Build a complete, high-craft multi-page English B2B engineering website (extensible i18n architecture ready, English-only launch UI with ZERO Chinese text in DOM/metadata) for **Anhui Runen Environmental Technology Co., Ltd.** (brand short name: **Runen Environment** / **ANRE**).
+
+## AESTHETIC & MANDATORY PURE-WHITE SURFACE CONTRACT (ZERO BLACK THEME / ZERO BLUE-GRAY TINTS)
+- **Light, Modern Industrial-Tech Aesthetic**: Ultra-clean spatial breathing room inspired by Google Antigravity (`antigravity.google`), razor-sharp typography, crisp `1px solid #e5e5e5` structural dividers, and zero bloated cookie-cutter card stacks. **Strictly NO dark theme hero/page.**
+- **MANDATORY PURE WHITE SURFACES**: `body` (`--background`), `--card`, `--secondary`, `--muted`, `--surface`, `--sidebar`, EVERY homepage `<section>`, product card, category card, detail image stage, and the 3D Three.js canvas wrapper MUST have pure white **`#ffffff`** background! Use pure neutral `#e5e5e5` borders or `#0A2E2A` contrast dark ink ONLY for header accents/footer band (`© {new Date().getFullYear()} Anhui Runen Environmental Technology Co., Ltd. All rights reserved.`). **NEVER** use blue-gray tints like `#f8fafc`, `#f1f5f9`, `#eef2f7`, `bg-slate-50`, or `bg-blue-50`.
+- **Brand Palette from Official `logo.png`**:
+  - Primary Brand Green: `#007A3D` (hover `#006332`), Vivid Highlight `#009542`
+  - Secondary Fluid Blue: `#006BB7` (strictly for small engineering badges, process stream indicators, links — NEVER blue tinted card backgrounds)
+  - Primary Charcoal/Forest Ink: `#0F172A`, Dark Footer Band: `#0A2E2A`
+  - Clean Geometric Typography: `Plus Jakarta Sans` / `Inter` + `JetBrains Mono` (`tabular-nums`) for engineering metrics (`kg/h`, alloy codes, patent numbers).
+
+## MANDATORY 3D INTERACTIVE SHOWCASE (Three.js — HYBPACK PARADIGM ON PURE #FFFFFF STAGE)
+Right below the Hero (section `#interactive-3d-simulator`), create a signature procedural **Three.js** (`three`) 3/4 isometric interactive **MVR & Multi-Effect Evaporation-Crystallization Process Simulator** (inspired by hybpack.com's business-bound 3D interaction, strictly adapted onto our pure **`#ffffff`** stage — ZERO dark backdrop, ZERO particle/glow gimmicks):
+1. **Business-Bound Procedural 3D Plant (`components/MvrProcess3D.tsx`)**: Build realistic 3/4 isometric stainless-steel vertical calandria heater, separator cyclone, Roots/centrifugal mechanical vapor compressor (`#007A3D` motor housing + rotating impeller accent), heat-exchanger plate skid, forced-circulation leg, salt crystal centrifuge, and animated color-coded vapor/concentrate/condensate flow spheres flowing through translucent piping.
+2. **Light Fusion & Edge Feathering**: Use soft `#ffffff`-matched ambient + directional lighting with crisp floor shadow on pure white, AND apply radial CSS `mask-image: radial-gradient(ellipse 88% 84% at 50% 50%, #000 62%, transparent 100%)` so the 3D scene melts seamlessly into the `#ffffff` page canvas with zero hard rectangular border. Include clean initial skeleton + graceful static SVG process schematic fallback for non-WebGL / `prefers-reduced-motion`.
+3. **4-Step Process Bar**: Interactive / cycling step bar beneath the 3D stage:
+   - `01 Feed Preheating` -> `02 MVR / Multi-Effect Vaporization` -> `03 Forced-Circulation Crystallization` -> `04 Centrifugal Salt & Condensate Recovery` + Replay button.
+4. **Live Parameter Controls + Auto-Prefill RFQ Button**:
+   - Control 1: **Target Evaporation Capacity** pills / slider (`150` / `500` / `1,500` / `3,500` / `5,000` / `10,000` kg/h) -> dynamically switches visible 3D vessel train geometry (`Compact Single/Concentration`, `ANRE-MVR1.5T`, `Dual-Tower ANRE-MVR3.5T`, `Double-Effect 5T`, `Triple-Effect 10T`) and live recommendation pill.
+   - Control 2: **Wetted Metallurgy & Process** selector (`TA2 Titanium` / `Duplex 2205` / `316L` / `304`) -> dynamically updates 3D vessel metallic tone & corrosion suitability readout.
+   - CTA Button: **"Request Quote for This Configuration ->"** smoothly scrolls to the RFQ section `#rfq-contact` and pre-populates selected capacity, metallurgy, and model!
+
+## REQUIRED MULTI-PAGE ROUTES & NAVIGATION (EXACT STRUCTURE)
+- **Sticky Clean Header** (`bg-white/95 border-b border-[#e5e5e5]`): Official RE `logo.png` (`object-contain`, links to `/`), explicit **`Home`** link, **`Products`** mega-menu dropdown listing all 4 categories cleanly (`MVR Evaporators`, `Multi-Effect Evaporators`, `TVR Evaporators`, `Extraction & Concentration Systems`), **`Cases`**, **`Applications`**, **`Quality`**, **`About`**, **`News`** (MUST say strictly `News` — NEVER `Insights`), **`Contact`**, plus primary **`Request a Quote`** pill button. Clean hamburger drawer on 390px mobile.
+- **Separate Pages**:
+  - `/` (`Home`): 12 distinct effective sections listed below
+  - `/products` & `/products/[slug]`: Category filter, interactive capacity/alloy filter pills, horizontal comparison table, and rich detail pages (image gallery, complete spec table, industrial stream fit, inline RFQ with CAPTCHA placeholder)
+  - `/cases`: Dedicated Engineering Case Studies & Export Delivery Showcase (Foxconn, Infineon, Tianneng, Camel, Longking, China Salt Red Square, Agile, Tongling Zhengyuan, Jiuyi, Fengle, Russia FAT & Flatbed Shipping)
+  - `/applications`: 8 target sectors (Semiconductor & Electronics RO, Battery & Metallurgy, Agrochemical & Salt Separation, Power FGD Desulfurization, Hazardous Leachate, Fine Chemicals, Pharmaceuticals & Bio-Extracts, Overseas Complete Skids)
+  - `/quality`: Dedicated **15 Individual Certificates & IP Gallery** (clickable lightbox per certificate) + 4-stage Quality & Witnessed FAT Workflow + CNC Workshop Capabilities
+  - `/about`: Verified Company Profile (Est. 2018, USCC `91340100MA2RWGTP2B`, Lu'an Liando U Valley Building 13, 2,501.7 m² workshop / 4,500 m² base, 96% bachelor's degree ratio, `1 automated + 2 custom lines`, `20 sets/yr`, `60-80 days lead time`, machine inventory `W11-20*2200`, `YC-300TSR` etc., R&D institutions HFGMRI/USTC/HFUT/Hefei Chemical Design Institute)
+  - `/news` & `/news/[slug]`: Clean `News` page with backend-ready empty state (ZERO fabricated demo articles!)
+  - `/contact`: Low-friction Inquiry Form (4 required fields: Name, Business Email, Product Series, Message + optional Capacity kg/h, Feed Composition, Alloy, Company, Phone) with visible 4-digit Graphic CAPTCHA container slot, and verified phone (`+86-13605605677`, `+86-564-3269505`), Lu'an address (`No. 13 Building, Liando U Valley Lu'an Smart Manufacturing Industrial Park, Lu'an Economic & Technological Development Zone, Anhui, China`), and legacy portal note `www.ahrunen.com` (formal email field omitted/placeholder slot ready for owner supply — NO QQ email!).
+
+## VERIFIED BANNER ASSETS & COPY SAFE AREAS (ALL 3 ATTACHED BANNERS REQUIRED IN CAROUSEL)
+Use ALL THREE attached high-res Banner photos full-bleed inside the Hero Carousel (`1.jpg`, `2.jpg`, `3.jpg`):
+- **Banner 1 (`banner-1`)**: Architectural factory on right -> place clean white/high-contrast DOM H1 & CTA **strictly LEFT** (`text-left` in left negative space, `object-right`). Headline: *"Industrial Evaporator & ZLD Systems Manufacturer"*. CTA: `Explore Evaporator Systems` -> `/products`.
+- **Banner 2 (`banner-2`)**: Tank & welder on left -> place DOM headline & CTA **strictly RIGHT** (`w-fit ml-auto` near right edge cleanly, NO over-wide gap, `object-left`). Headline: *"Titanium, Duplex 2205 & 316L Custom Fabrication"*. CTA: `Launch 3D Configurator` -> `#interactive-3d-simulator`.
+- **Banner 3 (`banner-3`)**: Tower array on right -> place DOM headline & CTA **strictly LEFT** (`object-right`). Headline: *"Proven High-Salt Wastewater & Salt Recovery Plants"*. CTA: `View Engineering Cases` -> `/cases`.
+- **ZERO Full-Screen Grey/Black Scrim**: Never dim equipment or factory surfaces; rely on natural dark-blue negative space on banner edges, and on 390px mobile render the uncropped Banner image stacked cleanly ABOVE a crisp pure-white `#ffffff` text block.
+
+## VERIFIED 8 PRODUCTS & REPRESENTATIVES (EXTENSIBLE DATA STRUCTURE, ZERO HARDCODED CEILING)
+1. **MVR Evaporator System** (`1,500 kg/h`, `20 t`, Salt-Sulfate Separation: Evaporation, Crystallization, Centrifugation & Drying, `TA2 / 2205 / 316L / 304`, clean `产品优化/MVR蒸发器.jpg`)
+2. **Double-Effect Evaporator** (`5,000 kg/h`, `30 t`, Ammonium Sulfate & Leachate Concentration, clean `产品优化/双效蒸发器.jpg`)
+3. **Triple-Effect Evaporator** (`10,000 kg/h`, `100 t`, Ammonium Chloride / High-Salt Crystallization, clean `产品优化/三效蒸发器.jpg`)
+4. **Extraction & Concentration Equipment** (`50-500 kg/h`, `5 t`, Solvent Recovery & Botanical Concentration, clean `产品优化/蒸发浓缩设备.jpg`)
+5. **ANRE-MVR1.5T Compact MVR Skid** (`1,500 kg/h`, Integrated Skid with Salt Centrifuge, clean `anre-mvr-1-5t-centrifuge-station.jpg`)
+6. **ANRE-MVR3.5T Twin-Tower MVR Evaporator** (`3,500 kg/h`, Falling Film + Forced Circulation, clean `anre-mvr-3-5t-twin-tower.jpg`)
+7. **Multi-Effect Forced-Circulation Crystallizer** (1-4 Effects for Scaling/Solid Brines, clean `multi-effect-nh4-2so4-4effect.jpg`)
+8. **TVR Falling-Film Evaporator** (Dual & Four-Effect Steam Ejector Vapor Recompression, clean `tvr-four-effect-falling-film.jpg`)
+
+## COOPERATIVE CLIENT LOGOS / NAMES & 15 INDIVIDUAL CERTIFICATES
+- Showcase cooperative partners cleanly (typography/badge wall): **Foxconn**, **Infineon**, **Tianneng Group**, **Camel Group**, **Longking Environment**, **China Salt Red Square**, **Agile Environmental**, **Jiuyi Agrochemical**, **Fengle Agrochemical**, **Huilong Rimeifu**, **Tongling Zhengyuan**, **Fengri Metallurgy**, **Libo Pharma**, **Bokang Biotech**, **JiuHong Chemical**.
+- Showcase all **15** individual certificates separately on both Homepage preview & `/quality` with crisp `object-contain` frames + lightbox modal (attached representative Business License, Logo Copyright `国作登字-2025-F-00322249`, High-Tech Enterprise `GR202134004788`, ISO 9001:2015 EN/CN `117 19 QU 0267-03 R0S`, 5 CNIPA Utility Patents `ZL201920783786.7` / `800.3` / `724.4` / `723.X` / `725.9`, and 5 Software Copyrights `2021SR0934915` / `4865` / `4884` / `4883` / `3090`).
+
+## STRICT PROHIBITIONS & NON-NEGOTIABLE GUARDRAILS
+1. **ZERO WARRANTY / GUARANTEE CLAIMS**: NEVER include the words `warranty`, `warranties`, `guarantee`, `guaranteed`, `quality guarantee`, or `after-sales warranty` ANYWHERE in copy, FAQ, specs, or schema! Replace support mentions strictly with neutral phrasing such as *"Order-specific post-delivery technical engineering support & factory acceptance testing"*.
+2. **ZERO `B2B` TERM IN PUBLIC COPY**: Never write `B2B` in nav, headings, CTAs, footer, or metadata. Use `Industrial Engineering`, `Plant Procurement`, `Turnkey Skid Supply`.
+3. **ZERO CHINESE TEXT IN PUBLIC UI/METADATA**: Public English site must contain zero CJK characters in rendered HTML/metadata/descriptions (real physical seals on uploaded cert images stay authentic inside `object-contain` frames, while ALL captions and titles are 100% English!).
+4. **ZERO PRICES / CHECKOUT / DEMO NEWS / FAKE COMPLIANCE**: No pricing numbers, cart, fake email (`834298315@qq.com`), video players, or internal source notes (`"sourced from workbook"`). Leave crisp placeholder structure for formal domain/email propagation.
+5. **PROPER MOTION REVEALS**: Use `IntersectionObserver` cleanly per section/card; NEVER set global `setTimeout` timers marking below-fold elements completed! Ensure zero horizontal overflow at `1440px`, `1920px`, and `390px`.

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-03T07:50:00.000Z",
+  "source": "live headless Playwright Chromium verification",
+  "browserShot": "deliverables/blueprint-evidence/peer-condorchem-desktop.png",
+  "browserShotSha256": "61b67213b52647bc7030ee1b9b05a63016152b6e6ad943ed7453a8549d67d5a0",
+  "id": "condorchem",
+  "name": "Condorchem Enviro Solutions",
+  "country": "Spain",
+  "home": "https://condorchem.com/en/",
+  "products": "https://condorchem.com/en/vacuum-evaporators/",
+  "homeSections": [
+    "wastewater-evaporator-hero",
+    "flow-range-bar",
+    "evaporator-series",
+    "summary-table",
+    "industries",
+    "case-studies",
+    "rfq"
+  ],
+  "navigation": [
+    "Company",
+    "Technologies",
+    "Solutions",
+    "References & Sectors",
+    "Wastewater Evaporators",
+    "Articles & Tools",
+    "Contact"
+  ],
+  "productTaxonomy": [
+    "Vacuum Evaporators",
+    "Crystallizers & ZLD",
+    "Atmospheric Evaporators"
+  ],
+  "observations": [
+    "Lead hero communicates exact capacity span (10 L/h to 10,000 L/h) and ZLD water recovery focus immediately.",
+    "Navigation cleanly separates equipment Technologies, industry Solutions, References, and Contact.",
+    "Comparison table aligns thermal vs electric evaporator models with feed characteristics."
+  ],
+  "adopt": [
+    "Capacity-range anchor (kg/h)",
+    "Comparative evaporator architecture matrix",
+    "Sector-specific wastewater pathways"
+  ],
+  "reject": [
+    "Brand identity, blue background tinting, Envidest series names, third-party specs and European case photos."
+  ]
+}
