@@ -54,9 +54,9 @@ export default function QualityPageClient({
 
       <section id="certificates" className="mt-14" aria-labelledby="cert-h">
         <h2 id="cert-h" className="text-2xl font-bold tracking-tight text-ink">15 individual certificates &amp; IP records</h2>
-        <ul className="mt-6 grid grid-cols-2 gap-px border border-[#e5e5e5] bg-[#e5e5e5] sm:grid-cols-3 lg:grid-cols-5">
+        <ul className="mt-6 grid grid-cols-2 gap-3 bg-white sm:grid-cols-3 lg:grid-cols-5">
           {certificates.map((c) => (
-            <li key={c.id} className="bg-white">
+            <li key={c.id} className="border border-[#e5e5e5] bg-white">
               <button
                 type="button"
                 onClick={() => setOpen(c)}

@@ -49,9 +49,9 @@ export default async function CasesPage() {
         <h2 id="partners-list-h" className="text-2xl font-bold tracking-tight text-ink">
           Cooperative clients &amp; reference deployments
         </h2>
-        <ul className="mt-8 grid grid-cols-2 gap-px border border-[#e5e5e5] bg-[#e5e5e5] sm:grid-cols-3 lg:grid-cols-5">
+        <ul className="mt-8 grid grid-cols-2 gap-3 bg-white sm:grid-cols-3 lg:grid-cols-5">
           {bundle.clients.map((c) => (
-            <li key={c} className="flex min-h-16 items-center justify-center bg-white px-4 text-center text-sm font-semibold text-ink">
+            <li key={c} className="flex min-h-16 items-center justify-center border border-[#e5e5e5] bg-white px-4 text-center text-sm font-semibold text-ink">
               {c}
             </li>
           ))}

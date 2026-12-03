@@ -122,7 +122,7 @@ export function InquiryCaptchaField({
           onChange={onAnswerChange ? (e) => onAnswerChange(e.target.value) : undefined}
           placeholder="4 characters"
           aria-describedby={error ? `${scope}-${answerName}-error` : undefined}
-          className="tabular h-11 w-36 rounded-md border border-[#e5e5e5] bg-white px-3 text-sm uppercase tracking-[0.22em] text-ink outline-none focus:border-brand focus:ring-1 focus:ring-brand disabled:cursor-not-allowed disabled:bg-white disabled:opacity-60"
+          className="tabular h-11 w-44 rounded-md border border-[#e5e5e5] bg-white px-3 text-sm uppercase tracking-[0.18em] text-ink placeholder:normal-case placeholder:tracking-normal outline-none focus:border-brand focus:ring-1 focus:ring-brand disabled:cursor-not-allowed disabled:bg-white disabled:opacity-60"
         />
       </div>
       {error && (

@@ -694,9 +694,9 @@ export default function HomePageClient({
             ))}
           </ul>
 
-          <ul className="mt-8 grid grid-cols-2 gap-px border border-[#e5e5e5] bg-[#e5e5e5] sm:grid-cols-4 lg:grid-cols-5">
+          <ul className="mt-8 grid grid-cols-2 gap-3 bg-white sm:grid-cols-4 lg:grid-cols-5">
             {bundle.clients.slice(0, 15).map((c) => (
-              <li key={c} className="flex min-h-16 items-center justify-center bg-white px-3 text-center text-sm font-semibold tracking-tight text-ink">
+              <li key={c} className="flex min-h-16 items-center justify-center border border-[#e5e5e5] bg-white px-3 text-center text-sm font-semibold tracking-tight text-ink">
                 {c}
               </li>
             ))}
@@ -761,9 +761,9 @@ export default function HomePageClient({
               </Link>
             </div>
           </Reveal>
-          <ul className="mt-10 grid grid-cols-2 gap-px border border-[#e5e5e5] bg-[#e5e5e5] sm:grid-cols-3 lg:grid-cols-5">
+          <ul className="mt-10 grid grid-cols-2 gap-3 bg-white sm:grid-cols-3 lg:grid-cols-5">
             {bundle.certificates.map((c) => (
-              <li key={c.id} className="bg-white">
+              <li key={c.id} className="border border-[#e5e5e5] bg-white">
                 <button
                   type="button"
                   onClick={() => setLightbox(c)}

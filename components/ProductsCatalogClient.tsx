@@ -96,9 +96,9 @@ function Catalog({ categories, products }: { categories: CategoryItem[]; product
           No models match the active filters. Reset category or capacity, or contact engineering for a bespoke flowsheet.
         </p>
       ) : (
-        <ul className="mt-10 grid gap-px border border-[#e5e5e5] bg-[#e5e5e5] sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="mt-10 grid gap-4 bg-white sm:grid-cols-2 lg:grid-cols-4">
           {list.map((p) => (
-            <li key={p.slug} className="flex flex-col bg-white">
+            <li key={p.slug} className="flex flex-col border border-[#e5e5e5] bg-white">
               <Link href={detailHref(p.slug)} className="relative aspect-[5/4] w-full overflow-hidden bg-white">
                 <Image
                   src={p.img}

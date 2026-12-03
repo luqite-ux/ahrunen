@@ -19,6 +19,7 @@ export default function HeaderNav({
   const [open, setOpen] = useState(false)
   const containerRef = useRef<HTMLDivElement>(null)
   const triggerRef = useRef<HTMLButtonElement>(null)
+  const hoverOpenedAtRef = useRef<number>(0)
   const pathname = usePathname()
   const searchParams = useSearchParams()
   const searchKey = searchParams?.toString() ?? ''
@@ -66,7 +67,12 @@ export default function HeaderNav({
       <div
         ref={containerRef}
         className="relative"
-        onMouseEnter={() => setOpen(true)}
+        onMouseEnter={() => {
+          if (!open) {
+            hoverOpenedAtRef.current = Date.now()
+            setOpen(true)
+          }
+        }}
         onMouseLeave={() => setOpen(false)}
       >
         <button
@@ -75,7 +81,10 @@ export default function HeaderNav({
           aria-expanded={open}
           aria-haspopup="menu"
           aria-controls="desktop-products-menu"
-          onClick={() => setOpen((v) => !v)}
+          onClick={() => {
+            if (open && Date.now() - hoverOpenedAtRef.current < 450) return
+            setOpen((v) => !v)
+          }}
           style={getTypoStyle(navStyles, `items.${productsItem.id}.label`)}
           className="hq-typography flex items-center gap-1 rounded-md px-3 py-2 text-sm font-medium text-ink transition-colors hover:text-brand"
         >
