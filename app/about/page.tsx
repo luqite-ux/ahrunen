@@ -45,6 +45,8 @@ export default async function AboutPage() {
             alt="Runen Environment facility, Building 13, Liando U Valley"
             fill
             priority
+            loading="eager"
+            fetchPriority="high"
             sizes="(min-width:1024px) 50vw, 100vw"
             className="object-cover"
           />

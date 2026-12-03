@@ -55,7 +55,7 @@ export default function QualityPageClient({
       <section id="certificates" className="mt-14" aria-labelledby="cert-h">
         <h2 id="cert-h" className="text-2xl font-bold tracking-tight text-ink">15 individual certificates &amp; IP records</h2>
         <ul className="mt-6 grid grid-cols-2 gap-3 bg-white sm:grid-cols-3 lg:grid-cols-5">
-          {certificates.map((c) => (
+          {certificates.map((c, idx) => (
             <li key={c.id} className="border border-[#e5e5e5] bg-white">
               <button
                 type="button"
@@ -64,7 +64,16 @@ export default function QualityPageClient({
                 className="flex h-full w-full flex-col bg-white text-left transition-colors hover:text-brand"
               >
                 <div className="relative flex aspect-[3/4] w-full items-center justify-center bg-white">
-                  <Image src={c.img} alt={`${c.title} ${c.ref}`} fill sizes="(min-width:1024px) 20vw, 50vw" className="object-contain p-3" />
+                  <Image
+                    src={c.img}
+                    alt={`${c.title} ${c.ref}`}
+                    fill
+                    priority={idx === 0}
+                    loading={idx === 0 ? 'eager' : undefined}
+                    fetchPriority={idx === 0 ? 'high' : undefined}
+                    sizes="(min-width:1024px) 20vw, 50vw"
+                    className="object-contain p-3"
+                  />
                 </div>
                 <div className="border-t border-[#e5e5e5] bg-white p-3">
                   <p className="tabular text-[10px] uppercase tracking-[0.14em] text-fluid">{c.kind}</p>

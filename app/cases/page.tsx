@@ -30,10 +30,19 @@ export default async function CasesPage() {
       </p>
 
       <ul className="mt-12 grid gap-px border border-[#e5e5e5] bg-[#e5e5e5] md:grid-cols-2 lg:grid-cols-3">
-        {bundle.cases.map((cs) => (
+        {bundle.cases.map((cs, idx) => (
           <li key={cs.id} className="flex flex-col bg-white">
             <div className="relative aspect-[4/3] w-full bg-white">
-              <Image src={cs.img} alt={cs.alt} fill sizes="(min-width:1024px) 33vw, 50vw" className="object-cover" />
+              <Image
+                src={cs.img}
+                alt={cs.alt}
+                fill
+                priority={idx === 0}
+                loading={idx === 0 ? 'eager' : undefined}
+                fetchPriority={idx === 0 ? 'high' : undefined}
+                sizes="(min-width:1024px) 33vw, 50vw"
+                className="object-cover"
+              />
             </div>
             <div className="flex flex-1 flex-col border-t border-[#e5e5e5] bg-white p-6">
               <p className="tabular text-xs font-medium text-fluid">{cs.sector}</p>

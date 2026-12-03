@@ -106,13 +106,16 @@ function Catalog({ categories, products }: { categories: CategoryItem[]; product
         </p>
       ) : (
         <ul className="mt-10 grid gap-4 bg-white sm:grid-cols-2 lg:grid-cols-4">
-          {list.map((p) => (
+          {list.map((p, idx) => (
             <li key={p.slug} className="flex flex-col border border-[#e5e5e5] bg-white">
               <Link href={detailHref(p.slug)} className="relative aspect-[5/4] w-full overflow-hidden bg-white">
                 <Image
                   src={p.img}
                   alt={p.name}
                   fill
+                  priority={idx === 0}
+                  loading={idx === 0 ? 'eager' : undefined}
+                  fetchPriority={idx === 0 ? 'high' : undefined}
                   sizes="(min-width:1024px) 25vw, (min-width:640px) 50vw, 100vw"
                   className="object-cover transition-transform duration-500 hover:scale-[1.03]"
                 />

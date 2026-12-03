@@ -196,6 +196,8 @@ function Hero({
           width={2576}
           height={1073}
           priority={i === 0}
+          loading="eager"
+          fetchPriority={i === 0 ? 'high' : 'auto'}
           sizes="100vw"
           className={`h-auto w-full md:absolute md:inset-0 md:h-full md:object-cover ${
             s.side === 'right' ? 'md:object-left' : 'md:object-right'
