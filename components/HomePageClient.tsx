@@ -908,30 +908,47 @@ export default function HomePageClient({
       </section>
 
       <section id="rfq-contact" className="border-t border-[#e5e5e5] bg-white py-20 sm:py-24">
-        <div className={`${wrap} grid gap-12 lg:grid-cols-[1fr_1.2fr]`}>
-          <Reveal>
-            <SectionHead
-              eyebrow="Request for quotation"
-              title="Tell us about your stream"
-              lead="Share the feed composition, target evaporation capacity and wetted alloy. Our engineers respond with a matched series outline."
-            />
-            <dl className="mt-8 space-y-4 text-sm">
-              <div>
-                <dt className="tabular text-xs uppercase tracking-[0.18em] text-muted-foreground">Phone</dt>
-                <dd className="tabular mt-1 text-ink">
-                  {bundle.mobilePhone} / {bundle.landlinePhone}
-                </dd>
-              </div>
-              <div>
-                <dt className="tabular text-xs uppercase tracking-[0.18em] text-muted-foreground">Address</dt>
-                <dd className="mt-1 max-w-md text-ink">{bundle.address}</dd>
-              </div>
-              <div>
-                <dt className="tabular text-xs uppercase tracking-[0.18em] text-muted-foreground">Email</dt>
-                <dd className="mt-1 text-muted-foreground">{bundle.email || 'Dedicated corporate email pending formal domain provisioning'}</dd>
-              </div>
-            </dl>
-          </Reveal>
+        <div className={`${wrap} grid items-start gap-12 lg:grid-cols-[1fr_1.2fr]`}>
+          <div className="lg:sticky lg:top-24 lg:self-start">
+            <Reveal>
+              <SectionHead
+                eyebrow="Request for quotation"
+                title="Tell us about your stream"
+                lead="Share the feed composition, target evaporation capacity and wetted alloy. Our engineers respond with a matched series outline."
+              />
+              <dl className="mt-8 space-y-4 text-sm">
+                <div>
+                  <dt className="tabular text-xs uppercase tracking-[0.18em] text-muted-foreground">Phone</dt>
+                  <dd className="tabular mt-1 text-ink">
+                    {bundle.mobilePhone} / {bundle.landlinePhone}
+                  </dd>
+                </div>
+                <div>
+                  <dt className="tabular text-xs uppercase tracking-[0.18em] text-muted-foreground">Address</dt>
+                  <dd className="mt-1 max-w-md text-ink">{bundle.address}</dd>
+                </div>
+                <div>
+                  <dt className="tabular text-xs uppercase tracking-[0.18em] text-muted-foreground">Email</dt>
+                  <dd className="mt-1 text-muted-foreground">{bundle.email || 'Dedicated corporate email pending formal domain provisioning'}</dd>
+                </div>
+              </dl>
+              <figure className="mt-8 overflow-hidden border border-[#e5e5e5] bg-white">
+                <div className="relative aspect-[16/10] w-full bg-white">
+                  <Image
+                    src={bundle.facilityImage || '/images/company/facility.png'}
+                    alt="Anhui Runen Lu'an manufacturing base at Building 13, Liando U Valley"
+                    fill
+                    sizes="(min-width:1024px) 42vw, 100vw"
+                    className="object-cover"
+                  />
+                </div>
+                <figcaption className="flex flex-wrap items-center justify-between gap-2 border-t border-[#e5e5e5] bg-white px-4 py-3 text-xs text-muted-foreground">
+                  <span className="font-semibold text-ink">Lu&apos;an Manufacturing Base</span>
+                  <span className="tabular">4,500 m² base · 2,501.7 m² workshop · 60–80 day lead</span>
+                </figcaption>
+              </figure>
+            </Reveal>
+          </div>
           <Reveal delay={100}>
             <InquiryRfqForm
               formId="home-rfq"

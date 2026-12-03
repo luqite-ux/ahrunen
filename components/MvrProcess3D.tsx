@@ -12,11 +12,42 @@ interface MvrProcess3DProps {
   forceStatic?: boolean
 }
 
+const METAL_FINISH: Record<Metallurgy, { color: string; metalness: number; roughness: number; accent: string; summary: string }> = {
+  'TA2 Titanium': {
+    color: '#7d8a98',
+    metalness: 0.72,
+    roughness: 0.28,
+    accent: '#2c5282',
+    summary: 'Vacuum stiffening rings · Dual 6-plate Ti preheater · Bolted chloride-resistant demister collar',
+  },
+  'Duplex 2205': {
+    color: '#aeb8c2',
+    metalness: 0.62,
+    roughness: 0.34,
+    accent: '#006bb7',
+    summary: 'External forced-circulation axial pump · Overhead CIP anti-scaling loop · Twin salt-discharge manifold',
+  },
+  '316L': {
+    color: '#dce2e8',
+    metalness: 0.82,
+    roughness: 0.16,
+    accent: '#007a3d',
+    summary: 'Mirror-polished sanitary shells · Compact skid frame · Tri-clamp distribution manifold & buffer tank',
+  },
+  '304': {
+    color: '#e1e5e9',
+    metalness: 0.34,
+    roughness: 0.54,
+    accent: '#475569',
+    summary: 'Segmented thermal insulation cladding · Horizontal shell-and-tube preheater · Standard exhaust silencer',
+  },
+}
+
 const METAL_COLORS: Record<Metallurgy, string> = {
-  'TA2 Titanium': '#8f9aa6',
-  'Duplex 2205': '#bfc6cd',
-  '316L': '#d3d8dd',
-  '304': '#e4e7ea',
+  'TA2 Titanium': METAL_FINISH['TA2 Titanium'].color,
+  'Duplex 2205': METAL_FINISH['Duplex 2205'].color,
+  '316L': METAL_FINISH['316L'].color,
+  '304': METAL_FINISH['304'].color,
 }
 
 const FLOW_COLORS = { feed: '#0f172a', vapor: '#006bb7', concentrate: '#009542', condensate: '#5b6b7a' } as const
@@ -54,14 +85,41 @@ function hasWebGL() {
 }
 
 function StaticSchematic({ metallurgy }: { metallurgy: Metallurgy }) {
+  const fin = METAL_FINISH[metallurgy]
   return (
-    <svg viewBox="0 0 720 360" role="img" aria-label="Process schematic: feed preheater, calandria, separator, vapor compressor and salt centrifuge" className="h-full w-full">
+    <svg viewBox="0 0 720 360" role="img" aria-label={`Process schematic (${metallurgy}): feed preheater, calandria, separator, vapor compressor and salt centrifuge`} className="h-full w-full">
       <rect width="720" height="360" fill="#ffffff" />
       <g stroke="#e5e5e5" fill="#ffffff" strokeWidth="2">
-        <rect x="40" y="220" width="90" height="60" rx="6" />
-        <rect x="190" y="110" width="70" height="170" rx="10" fill={METAL_COLORS[metallurgy]} />
-        <rect x="330" y="80" width="110" height="140" rx="14" fill={METAL_COLORS[metallurgy]} />
-        <path d="M330 220 L440 220 L400 270 L370 270 Z" fill={METAL_COLORS[metallurgy]} />
+        {metallurgy === '304' ? (
+          <rect x="35" y="232" width="104" height="44" rx="20" fill={fin.color} />
+        ) : (
+          <rect x="40" y="220" width="90" height="60" rx="6" />
+        )}
+        <rect x="190" y="110" width="70" height="170" rx="10" fill={fin.color} />
+        <rect x="330" y="80" width="110" height="140" rx="14" fill={fin.color} />
+        <path d="M330 220 L440 220 L400 270 L370 270 Z" fill={fin.color} />
+        {metallurgy === 'TA2 Titanium' && (
+          <g stroke={fin.accent} strokeWidth="3">
+            <line x1="326" y1="115" x2="444" y2="115" />
+            <line x1="326" y1="150" x2="444" y2="150" />
+            <line x1="326" y1="185" x2="444" y2="185" />
+          </g>
+        )}
+        {metallurgy === 'Duplex 2205' && (
+          <g fill="none" stroke={fin.accent} strokeWidth="3">
+            <path d="M260 140 H315 V255 H260" />
+            <circle cx="290" cy="255" r="12" fill={fin.accent} />
+          </g>
+        )}
+        {metallurgy === '316L' && (
+          <rect x="176" y="284" width="320" height="8" rx="4" fill="#334155" />
+        )}
+        {metallurgy === '304' && (
+          <g stroke="#94a3b8" strokeWidth="2" strokeDasharray="6 4">
+            <line x1="332" y1="125" x2="438" y2="125" />
+            <line x1="332" y1="175" x2="438" y2="175" />
+          </g>
+        )}
         <rect x="330" y="290" width="120" height="44" rx="8" fill="#007a3d" />
         <rect x="590" y="220" width="90" height="60" rx="30" fill="#007a3d" />
       </g>
@@ -86,8 +144,9 @@ export default function MvrProcess3D({ capacity, metallurgy, step, forceStatic =
   const mountRef = useRef<HTMLDivElement>(null)
   const stepRef = useRef(step)
   const metalRef = useRef(metallurgy)
-  const rebuildRef = useRef<((cap: number) => void) | null>(null)
+  const rebuildRef = useRef<((cap: number, metal: Metallurgy) => void) | null>(null)
   const metalMaterialRef = useRef<THREE.MeshStandardMaterial | null>(null)
+  const accentMaterialRef = useRef<THREE.MeshStandardMaterial | null>(null)
   const [mode, setMode] = useState<'loading' | 'webgl' | 'static'>('loading')
 
   useEffect(() => {
@@ -96,12 +155,19 @@ export default function MvrProcess3D({ capacity, metallurgy, step, forceStatic =
 
   useEffect(() => {
     metalRef.current = metallurgy
-    metalMaterialRef.current?.color.set(METAL_COLORS[metallurgy])
-  }, [metallurgy])
-
-  useEffect(() => {
-    rebuildRef.current?.(capacity)
-  }, [capacity])
+    const fin = METAL_FINISH[metallurgy]
+    if (metalMaterialRef.current) {
+      metalMaterialRef.current.color.set(fin.color)
+      metalMaterialRef.current.metalness = fin.metalness
+      metalMaterialRef.current.roughness = fin.roughness
+      metalMaterialRef.current.needsUpdate = true
+    }
+    if (accentMaterialRef.current) {
+      accentMaterialRef.current.color.set(fin.accent)
+      accentMaterialRef.current.needsUpdate = true
+    }
+    rebuildRef.current?.(capacity, metallurgy)
+  }, [capacity, metallurgy])
 
   useEffect(() => {
     const mount = mountRef.current
@@ -143,8 +209,20 @@ export default function MvrProcess3D({ capacity, metallurgy, step, forceStatic =
     floor.receiveShadow = true
     scene.add(floor)
 
-    const metalMat = new THREE.MeshStandardMaterial({ color: METAL_COLORS[metalRef.current], metalness: 0.45, roughness: 0.38 })
+    const initFinish = METAL_FINISH[metalRef.current]
+    const metalMat = new THREE.MeshStandardMaterial({
+      color: initFinish.color,
+      metalness: initFinish.metalness,
+      roughness: initFinish.roughness,
+    })
     metalMaterialRef.current = metalMat
+    const accentMat = new THREE.MeshStandardMaterial({
+      color: initFinish.accent,
+      metalness: 0.45,
+      roughness: 0.35,
+    })
+    accentMaterialRef.current = accentMat
+    const claddingMat = new THREE.MeshStandardMaterial({ color: '#cbd5e1', metalness: 0.22, roughness: 0.62 })
     const greenMat = new THREE.MeshStandardMaterial({ color: '#007a3d', metalness: 0.2, roughness: 0.5 })
     const darkMat = new THREE.MeshStandardMaterial({ color: '#334155', metalness: 0.3, roughness: 0.6 })
     const pipeMat = new THREE.MeshStandardMaterial({ color: '#cfd6dc', metalness: 0.2, roughness: 0.3, transparent: true, opacity: 0.38 })
@@ -193,7 +271,7 @@ export default function MvrProcess3D({ capacity, metallurgy, step, forceStatic =
       flows.push({ curve, kind, meshes, offsets })
     }
 
-    const build = (cap: number) => {
+    const build = (cap: number, metal: Metallurgy) => {
       disposeGroup(plant)
       plant = new THREE.Group()
       flows = []
@@ -226,6 +304,95 @@ export default function MvrProcess3D({ capacity, metallurgy, step, forceStatic =
         const leg = cyl(0.18, 0.5, darkMat)
         leg.position.set(x + 0.95, 0.65, 0)
         unitGroup.add(leg)
+
+        // Metallurgy-specific engineering hardware on each vessel pair
+        if (metal === 'TA2 Titanium') {
+          // 3 external vacuum stiffening rings around separator + heavy bolted demister collar
+          ;[2.15, 2.75, 3.35].forEach((ry) => {
+            const ring = cast(new THREE.Mesh(new THREE.TorusGeometry(0.9, 0.055, 12, 36), accentMat))
+            ring.rotation.x = Math.PI / 2
+            ring.position.set(x + 0.95, ry, 0)
+            unitGroup.add(ring)
+          })
+          const collar = cyl(0.42, 0.28, accentMat, 28)
+          collar.position.set(x + 0.95, 4.58, 0)
+          unitGroup.add(collar)
+          const calMidFlange = cyl(0.66, 0.09, accentMat, 32)
+          calMidFlange.position.set(x - 0.95, 1.35, 0)
+          unitGroup.add(calMidFlange)
+        } else if (metal === 'Duplex 2205') {
+          // External forced-circulation axial pump + heavy bypass recirculation leg + overhead CIP header
+          const fcPump = cyl(0.28, 0.72, accentMat, 24)
+          fcPump.rotation.z = Math.PI / 2
+          fcPump.position.set(x + 0.02, 0.45, 0.72)
+          unitGroup.add(fcPump)
+          const fcBase = box(0.9, 0.14, 0.55, darkMat)
+          fcBase.position.set(x + 0.02, 0.08, 0.72)
+          unitGroup.add(fcBase)
+          addPipe(
+            unitGroup,
+            [
+              [x + 0.95, 1.05, 0.55],
+              [x + 0.45, 0.45, 0.72],
+              [x - 0.45, 0.45, 0.72],
+              [x - 0.95, 0.95, 0.55],
+            ],
+            'concentrate',
+            6,
+          )
+          const cipHeader = cyl(0.08, 2.0, accentMat, 16)
+          cipHeader.rotation.z = Math.PI / 2
+          cipHeader.position.set(x, 3.85, 0.95)
+          unitGroup.add(cipHeader)
+          const saltBox = box(0.55, 0.36, 0.55, accentMat)
+          saltBox.position.set(x + 0.95, 0.52, 0)
+          unitGroup.add(saltBox)
+        } else if (metal === '316L') {
+          // Compact structural skid frame + sanitary tri-clamp manifold + sight-glass port
+          const frameW = 3.2
+          const railFront = box(frameW, 0.1, 0.12, darkMat)
+          railFront.position.set(x, 0.08, 1.05)
+          unitGroup.add(railFront)
+          const railBack = box(frameW, 0.1, 0.12, darkMat)
+          railBack.position.set(x, 0.08, -1.05)
+          unitGroup.add(railBack)
+          ;[
+            [x - 1.55, 1.05],
+            [x + 1.55, 1.05],
+            [x - 1.55, -1.05],
+            [x + 1.55, -1.05],
+          ].forEach(([px, pz]) => {
+            const post = box(0.09, 1.65, 0.09, darkMat)
+            post.position.set(px, 0.88, pz)
+            unitGroup.add(post)
+          })
+          // Tri-clamp sanitary manifold on calandria side
+          ;[0.8, 1.35, 1.9].forEach((my) => {
+            const clamp = cyl(0.16, 0.24, accentMat, 20)
+            clamp.rotation.z = Math.PI / 2
+            clamp.position.set(x - 1.55, my, 0.25)
+            unitGroup.add(clamp)
+          })
+          const sightGlass = cyl(0.22, 0.08, accentMat, 24)
+          sightGlass.rotation.x = Math.PI / 2
+          sightGlass.position.set(x + 0.95, 2.8, 0.86)
+          unitGroup.add(sightGlass)
+        } else {
+          // 304: Segmented thermal insulation cladding bands + standard vent silencer
+          ;[2.05, 2.75, 3.45].forEach((by) => {
+            const band = cyl(0.89, 0.12, claddingMat, 36)
+            band.position.set(x + 0.95, by, 0)
+            unitGroup.add(band)
+          })
+          ;[0.75, 1.85].forEach((by) => {
+            const cband = cyl(0.59, 0.1, claddingMat, 32)
+            cband.position.set(x - 0.95, by, 0)
+            unitGroup.add(cband)
+          })
+          const silencer = cyl(0.22, 0.75, darkMat, 20)
+          silencer.position.set(x - 0.95, 3.1, -0.3)
+          unitGroup.add(silencer)
+        }
 
         addPipe(unitGroup, [[x - 0.95, 2.5, 0], [x - 0.95, 2.9, 0], [x + 0.1, 3.0, 0], [x + 0.1, 3.0, 0.01], [x + 0.1, 3.0, 0], [x + 0.1, 2.9, 0]], 'concentrate', 4)
         addPipe(unitGroup, [[x + 0.95, 0.6, 0], [x + 0.95, 0.3, 0], [x - 0.95, 0.3, 0], [x - 0.95, 0.2, 0], [x - 0.95, 0.4, 0]], 'concentrate', 6)
@@ -262,14 +429,40 @@ export default function MvrProcess3D({ capacity, metallurgy, step, forceStatic =
 
       const left = xs[0] - 2.6
       const right = xs[xs.length - 1] + 2.8
-      for (let i = 0; i < 4; i++) {
-        const plate = box(0.1, 1.0, 0.9, metalMat)
-        plate.position.set(left - 0.3 + i * 0.17, 0.6, -1.4)
-        plant.add(plate)
+      if (metal === '304') {
+        // Horizontal shell-and-tube preheater for standard 304 utility duty
+        const shellPre = cyl(0.36, 1.7, metalMat, 28)
+        shellPre.rotation.z = Math.PI / 2
+        shellPre.position.set(left, 0.62, -1.4)
+        plant.add(shellPre)
+        ;[-0.55, 0.55].forEach((ox) => {
+          const saddle = box(0.16, 0.48, 0.65, darkMat)
+          saddle.position.set(left + ox, 0.28, -1.4)
+          plant.add(saddle)
+        })
+      } else {
+        const plateCount = metal === 'TA2 Titanium' ? 6 : 4
+        const plateGap = metal === 'TA2 Titanium' ? 0.14 : 0.17
+        for (let i = 0; i < plateCount; i++) {
+          const plate = box(0.09, metal === 'TA2 Titanium' ? 1.25 : 1.0, 0.95, i % 2 === 0 ? metalMat : accentMat)
+          plate.position.set(left - 0.35 + i * plateGap, metal === 'TA2 Titanium' ? 0.72 : 0.6, -1.4)
+          plant.add(plate)
+        }
+        const frame = box(metal === 'TA2 Titanium' ? 1.35 : 1.1, 0.1, 1.15, darkMat)
+        frame.position.set(left + 0.05, 0.05, -1.4)
+        plant.add(frame)
       }
-      const frame = box(1.1, 0.1, 1.1, darkMat)
-      frame.position.set(left + 0.05, 0.05, -1.4)
-      plant.add(frame)
+      if (metal === 'Duplex 2205') {
+        // Overhead CIP dosing tank on feed side
+        const cipTank = cyl(0.42, 1.25, accentMat, 24)
+        cipTank.position.set(left - 0.2, 0.75, 0.65)
+        plant.add(cipTank)
+      } else if (metal === '316L') {
+        // Sanitary polished buffer tank beside centrifuge
+        const bufTank = cyl(0.44, 1.35, metalMat, 28)
+        bufTank.position.set(right + 0.15, 0.85, -1.35)
+        plant.add(bufTank)
+      }
       addPipe(plant, [[left - 2.2, 0.35, -1.4], [left, 0.35, -1.4], [xs[0] - 1.6, 0.35, -0.7], [xs[0] - 0.95, 0.35, -0.3]], 'feed', 8)
 
       const centrifuge = cyl(0.55, 1.1, greenMat)
@@ -306,7 +499,7 @@ export default function MvrProcess3D({ capacity, metallurgy, step, forceStatic =
     }
 
     rebuildRef.current = build
-    build(capacity)
+    build(capacity, metalRef.current)
     setMode('webgl')
 
     const ro = new ResizeObserver(resize)
@@ -365,8 +558,12 @@ export default function MvrProcess3D({ capacity, metallurgy, step, forceStatic =
         ref={mountRef}
         className={mode === 'static' ? 'hidden' : 'h-full w-full'}
         role="img"
-        aria-label="Interactive 3D model of an MVR evaporation and crystallization plant"
+        aria-label={`Interactive 3D model of an MVR evaporation plant in ${metallurgy}`}
       />
+      <div className="pointer-events-none absolute inset-x-3 bottom-2 flex flex-wrap items-center justify-between gap-2 border-t border-[#e5e5e5] bg-white/95 pt-2 text-[11px] text-muted-foreground">
+        <span className="tabular font-semibold uppercase tracking-[0.14em] text-ink">{metallurgy}</span>
+        <span className="truncate">{METAL_FINISH[metallurgy].summary}</span>
+      </div>
     </div>
   )
 }
