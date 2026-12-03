@@ -73,7 +73,10 @@ export default function HeaderNav({
             setOpen(true)
           }
         }}
-        onMouseLeave={() => setOpen(false)}
+        onMouseLeave={() => {
+          hoverOpenedAtRef.current = 0
+          setOpen(false)
+        }}
       >
         <button
           ref={triggerRef}
@@ -82,7 +85,7 @@ export default function HeaderNav({
           aria-haspopup="menu"
           aria-controls="desktop-products-menu"
           onClick={() => {
-            if (open && Date.now() - hoverOpenedAtRef.current < 450) return
+            if (Date.now() - hoverOpenedAtRef.current < 450) return
             setOpen((v) => !v)
           }}
           style={getTypoStyle(navStyles, `items.${productsItem.id}.label`)}
