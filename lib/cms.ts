@@ -53,7 +53,7 @@ export function resolveI18n(
 }
 
 export function publicOriginFromHost(): string {
-  const dom = process.env.SITE_CONTENT_DOMAIN?.trim().replace(/\/+$/, '') || 'ahrunen.vercel.app'
+  const dom = process.env.SITE_CONTENT_DOMAIN?.trim().replace(/\/+$/, '') || 'runenevaporator.com'
   return /^https?:\/\//i.test(dom) ? dom : `https://${dom}`
 }
 
@@ -202,7 +202,7 @@ export const getSiteBundle = cache(async (locale = 'en'): Promise<SiteBundle> =>
     seoTitle: resolveI18n(tenant.seo_title_i18n, locale, defaultLang),
     seoDescription: resolveI18n(tenant.seo_description_i18n, locale, defaultLang),
     seoKeywords: resolveI18n(tenant.seo_keywords_i18n, locale, defaultLang),
-    domain: String(tenant.domain || 'ahrunen.vercel.app'),
+    domain: String(tenant.domain || 'runenevaporator.com'),
     slides,
     facilityImage:
       (aboutImgObj?.assetId ? mediaById.get(aboutImgObj.assetId)?.url : undefined) || String(r2Gallery.facility || ''),

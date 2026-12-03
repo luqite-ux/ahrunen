@@ -929,7 +929,11 @@ export default function HomePageClient({
                 </div>
                 <div>
                   <dt className="tabular text-xs uppercase tracking-[0.18em] text-muted-foreground">Email</dt>
-                  <dd className="mt-1 text-muted-foreground">{bundle.email || 'Dedicated corporate email pending formal domain provisioning'}</dd>
+                  <dd className="mt-1 text-ink">
+                    <a href={`mailto:${bundle.email || 'info@runenevaporator.com'}`} className="hover:text-brand hover:underline">
+                      {bundle.email || 'info@runenevaporator.com'}
+                    </a>
+                  </dd>
                 </div>
               </dl>
               <figure className="mt-8 overflow-hidden border border-[#e5e5e5] bg-white">

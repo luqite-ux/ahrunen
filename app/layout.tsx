@@ -177,7 +177,11 @@ export default async function RootLayout({ children }: { children: React.ReactNo
                 <p className="tabular">
                   {bundle.mobilePhone} &nbsp;/&nbsp; {bundle.landlinePhone}
                 </p>
-                <p>{bundle.email || 'Dedicated corporate email pending formal domain provisioning'}</p>
+                <p>
+                  <a href={`mailto:${bundle.email || 'info@runenevaporator.com'}`} className="hover:text-white hover:underline">
+                    {bundle.email || 'info@runenevaporator.com'}
+                  </a>
+                </p>
                 {bundle.legacySite && <p>Legacy portal: {bundle.legacySite}</p>}
               </address>
             </div>

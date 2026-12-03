@@ -52,7 +52,11 @@ export default async function ContactPage({
             </div>
             <div>
               <h2 className="tabular text-xs uppercase tracking-[0.18em] text-muted-foreground">Email</h2>
-              <p className="mt-2 text-muted-foreground">{bundle.email || 'Dedicated corporate email pending formal domain provisioning'}</p>
+              <p className="mt-2 text-ink">
+                <a href={`mailto:${bundle.email || 'info@runenevaporator.com'}`} className="hover:text-brand hover:underline">
+                  {bundle.email || 'info@runenevaporator.com'}
+                </a>
+              </p>
             </div>
             {bundle.legacySite && (
               <div>
