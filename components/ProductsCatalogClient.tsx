@@ -67,7 +67,7 @@ function Catalog({ categories, products }: { categories: CategoryItem[]; product
   const quoteHref = (slug: string) => `/contact?product=${slug}${alloy !== 'Any' ? `&alloy=${encodeURIComponent(alloy)}` : ''}`
 
   return (
-    <div className="mx-auto w-full max-w-7xl bg-white px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
+    <div className="mx-auto w-full max-w-7xl bg-white px-4 py-6 sm:px-6 sm:py-20 lg:px-8">
       <p className="tabular text-xs font-medium uppercase tracking-[0.2em] text-fluid">Products</p>
       <h1 className="mt-3 max-w-3xl text-balance text-4xl font-bold tracking-tight text-ink sm:text-5xl">
         Evaporators, crystallizers and concentration systems
@@ -76,7 +76,7 @@ function Catalog({ categories, products }: { categories: CategoryItem[]; product
         Filter by technology series, evaporation rate, and wetted alloy. Click any model card for full parametric specs.
       </p>
 
-      <div className="mt-10 space-y-5 border-y border-[#e5e5e5] py-6">
+      <div className="mt-5 space-y-3 border-y border-[#e5e5e5] py-3.5 sm:mt-10 sm:space-y-5 sm:py-6">
         <div className="flex flex-wrap gap-2" role="group" aria-label="Category">
           {catOptions.map((c) => (
             <Pill key={c.slug} active={category === c.slug} onClick={() => setCategory(c.slug)}>
@@ -105,7 +105,7 @@ function Catalog({ categories, products }: { categories: CategoryItem[]; product
           No models match the active filters. Reset category or capacity, or contact engineering for a bespoke flowsheet.
         </p>
       ) : (
-        <ul className="mt-10 grid gap-4 bg-white sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="mt-5 grid gap-4 bg-white sm:mt-10 sm:grid-cols-2 lg:grid-cols-4">
           {list.map((p, idx) => (
             <li key={p.slug} className="flex flex-col border border-[#e5e5e5] bg-white">
               <Link href={detailHref(p.slug)} className="relative aspect-[5/4] w-full overflow-hidden bg-white">
