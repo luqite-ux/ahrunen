@@ -607,7 +607,7 @@ export default function HomePageClient({
           <Reveal>
             <div className="flex flex-wrap items-end justify-between gap-4">
               <div id="products-h">
-                <SectionHead eyebrow="Product range" title="Eight evaporator and crystallizer platforms" />
+                <SectionHead eyebrow="Product range" title="Four evaporator and crystallizer platforms" />
               </div>
               <Link href="/products" className="inline-flex items-center gap-2 text-sm font-semibold text-fluid hover:underline">
                 Compare all products <ArrowRight className="size-4" aria-hidden />

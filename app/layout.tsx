@@ -3,6 +3,7 @@ import type { Metadata, Viewport } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import Script from 'next/script'
+import { Mail, MapPin, Phone } from 'lucide-react'
 import { Plus_Jakarta_Sans, JetBrains_Mono } from 'next/font/google'
 import AnalyticsEventsListener from '@/components/AnalyticsEventsListener'
 import HeaderNav from '@/components/HeaderNav'
@@ -156,8 +157,8 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <main>{children}</main>
 
         <footer className="bg-band text-white">
-          <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-4 lg:px-8">
-            <div className="md:col-span-2">
+          <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 lg:grid-cols-12 lg:gap-8 lg:px-8">
+            <div className="lg:col-span-4">
               <Link href="/" className="inline-flex items-center gap-3">
                 <Image
                   src={bundle.logoUrl || '/logo.png'}
@@ -166,28 +167,17 @@ export default async function RootLayout({ children }: { children: React.ReactNo
                   height={42}
                   className="h-9 w-auto rounded bg-white p-1 object-contain"
                 />
-                <span className="text-lg font-bold tracking-tight text-white">{bundle.legalName}</span>
+                <span className="text-base font-bold leading-snug tracking-tight text-white">{bundle.legalName}</span>
               </Link>
-              <p className="mt-4 max-w-md text-sm leading-relaxed text-white/75">
+              <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/75">
                 {bundle.siteDescription ||
                   "Industrial evaporator, crystallizer and concentration systems engineered and fabricated in Lu'an, Anhui for high-salt wastewater treatment and salt recovery."}
               </p>
-              <address className="mt-6 space-y-1 text-sm not-italic text-white/75">
-                <p>{bundle.address}</p>
-                <p className="tabular">
-                  {bundle.mobilePhone} &nbsp;/&nbsp; {bundle.landlinePhone}
-                </p>
-                <p>
-                  <a href={`mailto:${bundle.email || 'info@runenevaporator.com'}`} className="hover:text-white hover:underline">
-                    {bundle.email || 'info@runenevaporator.com'}
-                  </a>
-                </p>
-                {bundle.legacySite && <p>Legacy portal: {bundle.legacySite}</p>}
-              </address>
             </div>
-            <div>
+
+            <div className="lg:col-span-2">
               <p className="text-xs font-semibold uppercase tracking-[0.18em] text-white/55">Products</p>
-              <ul className="mt-4 space-y-2 text-sm">
+              <ul className="mt-4 space-y-2.5 text-sm">
                 {categories.map((c) => (
                   <li key={c.href}>
                     <Link href={c.href} className="text-white/80 transition-colors hover:text-white">
@@ -197,9 +187,10 @@ export default async function RootLayout({ children }: { children: React.ReactNo
                 ))}
               </ul>
             </div>
-            <div>
+
+            <div className="lg:col-span-2">
               <p className="text-xs font-semibold uppercase tracking-[0.18em] text-white/55">Company</p>
-              <ul className="mt-4 space-y-2 text-sm">
+              <ul className="mt-4 space-y-2.5 text-sm">
                 {secondaryNav.map((l) => (
                   <li key={l.href}>
                     <Link href={l.href} className="text-white/80 transition-colors hover:text-white">
@@ -208,6 +199,28 @@ export default async function RootLayout({ children }: { children: React.ReactNo
                   </li>
                 ))}
               </ul>
+            </div>
+
+            <div className="lg:col-span-4">
+              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-white/55">Contact</p>
+              <address className="mt-4 space-y-3 text-sm not-italic text-white/80">
+                <p className="flex items-start gap-2.5 leading-relaxed">
+                  <MapPin className="mt-0.5 size-4 shrink-0 text-emerald-400" aria-hidden />
+                  <span>{bundle.address}</span>
+                </p>
+                <p className="flex items-center gap-2.5 tabular">
+                  <Phone className="size-4 shrink-0 text-emerald-400" aria-hidden />
+                  <span>
+                    {bundle.mobilePhone} &nbsp;/&nbsp; {bundle.landlinePhone}
+                  </span>
+                </p>
+                <p className="flex items-center gap-2.5">
+                  <Mail className="size-4 shrink-0 text-emerald-400" aria-hidden />
+                  <a href={`mailto:${bundle.email || 'info@runenevaporator.com'}`} className="hover:text-white hover:underline">
+                    {bundle.email || 'info@runenevaporator.com'}
+                  </a>
+                </p>
+              </address>
             </div>
           </div>
           <div className="border-t border-white/15">

@@ -82,7 +82,9 @@ export default function MobileNav({
               href={homeItem.href}
               onClick={() => setOpen(false)}
               style={getTypoStyle(navStyles, `items.${homeItem.id}.label`)}
-              className="hq-typography border-b border-[#e5e5e5] py-3 text-base font-medium text-ink"
+              className={`hq-typography border-b border-[#e5e5e5] py-3 text-base ${
+                pathname === '/' ? 'font-semibold text-brand' : 'font-medium text-ink'
+              }`}
             >
               {homeItem.label}
             </Link>
@@ -90,7 +92,9 @@ export default function MobileNav({
               href={productsItem.href}
               onClick={() => setOpen(false)}
               style={getTypoStyle(navStyles, `items.${productsItem.id}.label`)}
-              className="hq-typography border-b border-[#e5e5e5] py-3 text-base font-medium text-ink"
+              className={`hq-typography border-b border-[#e5e5e5] py-3 text-base ${
+                pathname.startsWith('/products') ? 'font-semibold text-brand' : 'font-medium text-ink'
+              }`}
             >
               {productsItem.label}
             </Link>
@@ -107,17 +111,22 @@ export default function MobileNav({
                 </li>
               ))}
             </ul>
-            {otherItems.map((l) => (
-              <Link
-                key={l.id || l.href}
-                href={l.href}
-                onClick={() => setOpen(false)}
-                style={getTypoStyle(navStyles, `items.${l.id}.label`)}
-                className="hq-typography border-b border-[#e5e5e5] py-3 text-base font-medium text-ink"
-              >
-                {l.label}
-              </Link>
-            ))}
+            {otherItems.map((l) => {
+              const active = pathname === l.href || pathname.startsWith(`${l.href}/`)
+              return (
+                <Link
+                  key={l.id || l.href}
+                  href={l.href}
+                  onClick={() => setOpen(false)}
+                  style={getTypoStyle(navStyles, `items.${l.id}.label`)}
+                  className={`hq-typography border-b border-[#e5e5e5] py-3 text-base ${
+                    active ? 'font-semibold text-brand' : 'font-medium text-ink'
+                  }`}
+                >
+                  {l.label}
+                </Link>
+              )
+            })}
             <Link
               href="/contact"
               onClick={() => setOpen(false)}

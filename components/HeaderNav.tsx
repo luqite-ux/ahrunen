@@ -54,12 +54,23 @@ export default function HeaderNav({
   const productsItem = navItems.find((n) => n.href === '/products') || { id: 'nav-products', label: 'Products', href: '/products' }
   const secondaryNav = navItems.filter((n) => n.href !== '/' && n.href !== '/products')
 
+  const isNavActive = (href: string) => {
+    if (href === '/') return pathname === '/'
+    return pathname === href || pathname.startsWith(`${href}/`)
+  }
+  const productsActive = isNavActive('/products')
+
   return (
     <nav aria-label="Primary" className="hidden items-center gap-1 lg:flex">
       <Link
         href={homeItem.href}
+        aria-current={isNavActive(homeItem.href) ? 'page' : undefined}
         style={getTypoStyle(navStyles, `items.${homeItem.id}.label`)}
-        className="hq-typography rounded-md px-3 py-2 text-sm font-medium text-ink transition-colors hover:text-brand"
+        className={`hq-typography rounded-md px-3 py-2 text-sm transition-colors ${
+          isNavActive(homeItem.href)
+            ? 'bg-brand/10 font-semibold text-brand'
+            : 'font-medium text-ink hover:text-brand'
+        }`}
       >
         {homeItem.label}
       </Link>
@@ -84,15 +95,20 @@ export default function HeaderNav({
           aria-expanded={open}
           aria-haspopup="menu"
           aria-controls="desktop-products-menu"
+          aria-current={productsActive ? 'page' : undefined}
           onClick={() => {
             if (Date.now() - hoverOpenedAtRef.current < 450) return
             setOpen((v) => !v)
           }}
           style={getTypoStyle(navStyles, `items.${productsItem.id}.label`)}
-          className="hq-typography flex items-center gap-1 rounded-md px-3 py-2 text-sm font-medium text-ink transition-colors hover:text-brand"
+          className={`hq-typography flex items-center gap-1 rounded-md px-3 py-2 text-sm transition-colors ${
+            productsActive || open
+              ? 'bg-brand/10 font-semibold text-brand'
+              : 'font-medium text-ink hover:text-brand'
+          }`}
         >
           <span>{productsItem.label}</span>
-          <ChevronDown className={`size-3.5 transition-transform ${open ? 'rotate-180 text-brand' : ''}`} aria-hidden />
+          <ChevronDown className={`size-3.5 transition-transform ${open ? 'rotate-180 text-brand' : productsActive ? 'text-brand' : ''}`} aria-hidden />
         </button>
 
         {open && (
@@ -130,16 +146,24 @@ export default function HeaderNav({
         )}
       </div>
 
-      {secondaryNav.map((l) => (
-        <Link
-          key={l.id || l.href}
-          href={l.href}
-          style={getTypoStyle(navStyles, `items.${l.id}.label`)}
-          className="hq-typography rounded-md px-3 py-2 text-sm font-medium text-ink transition-colors hover:text-brand"
-        >
-          {l.label}
-        </Link>
-      ))}
+      {secondaryNav.map((l) => {
+        const active = isNavActive(l.href)
+        return (
+          <Link
+            key={l.id || l.href}
+            href={l.href}
+            aria-current={active ? 'page' : undefined}
+            style={getTypoStyle(navStyles, `items.${l.id}.label`)}
+            className={`hq-typography rounded-md px-3 py-2 text-sm transition-colors ${
+              active
+                ? 'bg-brand/10 font-semibold text-brand'
+                : 'font-medium text-ink hover:text-brand'
+            }`}
+          >
+            {l.label}
+          </Link>
+        )
+      })}
     </nav>
   )
 }

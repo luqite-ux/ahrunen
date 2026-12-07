@@ -110,8 +110,7 @@ export interface NavItem {
 
 export function modelForCapacity(cap: number): string {
   if (cap <= 500) return 'Extraction & Concentration Equipment'
-  if (cap <= 1500) return 'ANRE-MVR1.5T Compact MVR Skid'
-  if (cap <= 3500) return 'ANRE-MVR3.5T Twin-Tower MVR Evaporator'
+  if (cap <= 3500) return 'MVR Evaporator System'
   if (cap <= 5000) return 'Double-Effect Evaporator'
   return 'Triple-Effect Evaporator'
 }
