@@ -92,19 +92,10 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
       </Link>
 
       <div className="mt-8 grid gap-12 lg:grid-cols-[1.05fr_1fr]">
-        <div className="space-y-4">
-          <div className="relative aspect-[4/3] w-full border border-[#e5e5e5] bg-white">
-            <Image src={product.img} alt={product.name} fill priority loading="eager" fetchPriority="high" sizes="(min-width:1024px) 50vw, 100vw" className="object-contain p-4" />
+        <div>
+          <div className="relative aspect-square w-full overflow-hidden border border-[#e5e5e5] bg-white">
+            <Image src={product.img} alt={product.name} fill priority loading="eager" fetchPriority="high" sizes="(min-width:1024px) 50vw, 100vw" className="object-cover" />
           </div>
-          {product.gallery.length > 1 && (
-            <ul className="grid grid-cols-3 gap-3">
-              {product.gallery.map((g, idx) => (
-                <li key={idx} className="relative aspect-[4/3] border border-[#e5e5e5] bg-white">
-                  <Image src={g.src} alt={g.alt || product.name} fill sizes="180px" className="object-contain p-2" />
-                </li>
-              ))}
-            </ul>
-          )}
         </div>
 
         <div>
